@@ -1,0 +1,70 @@
+{
+  "label": "glove25_q1_k10",
+  "all_modes": [
+    7,
+    121
+  ],
+  "kept": [
+    7
+  ],
+  "strategy": "coarse",
+  "coarse": {
+    "raw": [
+      {
+        "repeat": 0,
+        "method": 121,
+        "ms": 22.281611
+      },
+      {
+        "repeat": 0,
+        "method": 7,
+        "ms": 9.082775
+      },
+      {
+        "repeat": 1,
+        "method": 121,
+        "ms": 22.221089
+      },
+      {
+        "repeat": 1,
+        "method": 7,
+        "ms": 8.933673
+      }
+    ],
+    "medians": {
+      "7": 9.008224,
+      "121": 22.251350000000002
+    },
+    "validation": {
+      "7": {
+        "correct": true,
+        "exact": false,
+        "max_distance_error": 2.4002259735311782e-08,
+        "id_recall": 1.0
+      },
+      "121": {
+        "correct": true,
+        "exact": false,
+        "max_distance_error": 2.819488148508853e-08,
+        "id_recall": 1.0
+      }
+    }
+  },
+  "oracle": {
+    "cache_hits": 1,
+    "queries": 1,
+    "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "query_indices": [
+    5836
+  ],
+  "parameters": {
+    "name": "halving_cross_k_v1",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2
+  }
+}

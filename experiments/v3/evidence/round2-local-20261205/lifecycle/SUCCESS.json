@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "label": "initial",
+      "newly_calibrated": 1,
+      "reused": 0
+    },
+    {
+      "label": "reuse",
+      "newly_calibrated": 0,
+      "reused": 1
+    },
+    {
+      "label": "extend",
+      "newly_calibrated": 1,
+      "reused": 1
+    },
+    {
+      "label": "query-change",
+      "newly_calibrated": 2,
+      "reused": 0
+    },
+    {
+      "label": "corrupt-recovery",
+      "newly_calibrated": 1,
+      "reused": 0
+    }
+  ],
+  "scope": "Actual calibration process and filesystem cache lifecycle; changed query row excluded from training, so invalidation follows the complete query-file hash."
+}

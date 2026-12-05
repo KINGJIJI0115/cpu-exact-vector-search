@@ -6,6 +6,8 @@
 
 本轮结果见 [RESULTS.md](RESULTS.md)，运行环境、原始记录对应关系与 AI 辅助说明见 [EVIDENCE.md](EVIDENCE.md)。当前为开发原型，根目录复现入口继续运行已发布 v2。
 
+第二轮已完成组合接口，见 [使用说明](INTEGRATION.md) 与 [四组对照结果](ROUND2_RESULTS.md)。新增的 `calibrate_integrated.py` 支持完整 26 配置或按需校准，`integrated.SearchIndex` 负责复用选择并执行搜索；`run_round2.py` 自动运行本轮六配置消融与校准重复实验。
+
 ## 第一阶段工具
 
 - `blas_gate.py`：固定 Haswell 与默认 BLAS 分别用新进程运行，保存实际 threadpool 库与架构名称。重放对应机器的 v2 选择，检查数据库键和生成内核源码哈希。三个 SIFT 大批量配置，加可选 SIFT 小批量与 GloVe 控制项；每项做独立 float64 答案校验和三轮随机交错计时。属于前置摸底，不替代正式 78 项确认。
@@ -42,7 +44,7 @@ python3 experiments/v3/profile_v2.py --data /path/to/data \
 - `native_safety.cpp`：独立 C++ AddressSanitizer/UndefinedBehaviorSanitizer 检查。
 - `memory_compact.py`：三次独立进程的构建、载荷、采样峰值和稳态 RSS 测量，包含 Faiss Flat/SQ8 对照。
 - `compare_compact.py`：六项代表配置，在相同所选模式下进行 v2/紧凑索引的公开搜索接口对照。
-- `halving_policy.py`：短测筛选与同数据库/Q 的跨 K 先验。通过 `calibration_costs.py --strategy halving` 启用；目前独立测量原 v2 布局上的校准消融。
+- `halving_policy.py`：短测筛选与同数据库/Q 的跨 K 先验。第一轮通过 `calibration_costs.py --strategy halving` 独立测量原 v2 布局上的校准消融；第二轮复用同一策略接入组合版。
 - `compare_profiles.py`：26 配置正确性检查；对于选择发生变化的配置，使用未参与校准的历史确认批次做七次交错计时。
 - `summarize_progress.py`：从已归档 JSON 生成 [RESULTS.md](RESULTS.md)，不运行实验。
 - `audit_round1.py`：核对双机记录的配置覆盖、计时分项、源码哈希、正确性、内存及校准选择比较，不重复执行性能测量。

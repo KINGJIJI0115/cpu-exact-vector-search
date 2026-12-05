@@ -1,0 +1,92 @@
+{
+  "configs": [
+    [
+      "glove25",
+      1,
+      10
+    ],
+    [
+      "glove25",
+      128,
+      10
+    ],
+    [
+      "sift1m",
+      1,
+      10
+    ],
+    [
+      "sift1m",
+      8,
+      10
+    ],
+    [
+      "sift1m",
+      8,
+      100
+    ],
+    [
+      "sift1m",
+      128,
+      100
+    ]
+  ],
+  "arms": {
+    "A": {
+      "layout": "legacy",
+      "strategy": "full"
+    },
+    "B": {
+      "layout": "compact",
+      "strategy": "full"
+    },
+    "C": {
+      "layout": "legacy",
+      "strategy": "halving"
+    },
+    "D": {
+      "layout": "compact",
+      "strategy": "halving"
+    }
+  },
+  "order": [
+    "B",
+    "A",
+    "D",
+    "C"
+  ],
+  "stability_repetitions": 3,
+  "cold_configs": [
+    [
+      "sift1m",
+      1,
+      10
+    ],
+    [
+      "glove25",
+      8,
+      10
+    ]
+  ],
+  "cpu": 0,
+  "sources": {
+    "integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762",
+    "halving_policy.py": "ca4bd9089990895fd56520555c75dd4123ae2a5d37e995874b1351312900bae5",
+    "memory_compact.py": "b3605c307e4edc4aad6e8ec0d913ade2430a242b951199d329066dfff8d52896",
+    "calibrate_integrated.py": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+    "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+    "integrated.py": "a233abeacb984a123f5c55f0b5ab3c6cc6d2b1ec18265d1c9f9951e6e127ebff",
+    "test_compact.py": "e09827bac0d189bde33528b1c1bac36c3d0cd145dc6cd63b6d25bd8007a6e369",
+    "formal_compact.py": "e0a70c6400ee89d72bbce9d0ebca747f7e0ea21a7828fceef3a1109104ec73a9",
+    "compare_integrated.py": "75e5cf008f4bad36e94ef8b78b92adabef1e3f62e36dd7da47c2c13cb18d006f",
+    "compare_profiles.py": "1b52224ab27cfb41e9611ae24af9b83602c2d6d56c3c1bb4f407ca7d40c04724",
+    "compare_compact.py": "c0d71fb32943f80a2068216d13cdf347a7b7a89aa2bcff8884987488f9b6475e",
+    "profile_v2.py": "df8d86b0386bded35a692dc78d6eaf1d3d3780fa6d2fb19d75c0c5890ab598e6",
+    "calibration_costs.py": "59b9d5d3f6dbb6bc821d3f7e5a6ce39b159df5167e449c4fdcde79efd019d17b",
+    "run_round2.py": "9831b815bf52d65f0423a5cd727e34c732b689d3aee53d6b705e7cdf290922f7",
+    "blas_gate.py": "cd7a0ac8023431867d90a5a0ef5e4675acea568f0010c28d6d820b9d40fd42c1",
+    "build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+    "test_integrated.py": "c1284d3e8ab2fc186bb7ea085ab879a63024f2311f88cf527362a474e228f55d"
+  },
+  "scope": "Six-config full-database development ablation; A preserves v2 layout/full selection using common v3 driver. All arms share policy/query splits and cached builds. Independent cold probes cover two configs only."
+}

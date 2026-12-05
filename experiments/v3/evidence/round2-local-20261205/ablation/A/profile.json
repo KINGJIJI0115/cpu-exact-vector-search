@@ -1,0 +1,416 @@
+{
+  "payload": {
+    "schema": 2,
+    "identity": {
+      "schema": 2,
+      "layout": "legacy",
+      "strategy": {
+        "name": "full_v2_candidates"
+      },
+      "protocol": {
+        "version": 1,
+        "repeats": 5,
+        "threshold": 1.03,
+        "split_seed": 2026122501,
+        "train_seed": 202600,
+        "validation_seed": 202700
+      },
+      "legacy": {
+        "machine": "x86_64",
+        "kernel": "6.18.33.2-microsoft-standard-WSL2",
+        "cpu": {
+          "vendor_id": "GenuineIntel",
+          "cpu family": "6",
+          "model": "198",
+          "model name": "Intel(R) Core(TM) Ultra 9 275HX",
+          "stepping": "2",
+          "microcode": "0xffffffff",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities"
+        },
+        "affinity": [
+          0
+        ],
+        "caches": [
+          {
+            "level": "1",
+            "type": "Data",
+            "size": "48K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "1",
+            "type": "Instruction",
+            "size": "64K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "2",
+            "type": "Unified",
+            "size": "3072K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "3",
+            "type": "Unified",
+            "size": "36864K",
+            "coherency_line_size": "64"
+          }
+        ],
+        "threads": 1,
+        "numpy": "2.2.6",
+        "python": [
+          3,
+          10
+        ],
+        "src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "build/libautotune.so": "81a128e83d3ee2679e5954c69b3cbdf01892716f21d835d9d307b8c6d4c7c9ba",
+        "adaptive.py": "e0b323d0e4b829dc65c8bd3fc0fb584a2c68b31f987002a5cc007778e32241cb",
+        "build": {
+          "source_sha256": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+          "flags": [
+            "-std=c++17",
+            "-O3",
+            "-mavx2",
+            "-mfma",
+            "-ffp-contract=off",
+            "-shared",
+            "-fPIC"
+          ],
+          "no_blas_faiss_symbols": true,
+          "scope": "D=128 byte-integer norm/dot identity with original fallback; extra norm array included in index construction",
+          "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+          "library_sha256": "81a128e83d3ee2679e5954c69b3cbdf01892716f21d835d9d307b8c6d4c7c9ba",
+          "candidate_modes": {
+            "200": {
+              "native": 200,
+              "block": 128
+            },
+            "201": {
+              "native": 200,
+              "block": 256
+            },
+            "202": {
+              "native": 200,
+              "block": 512
+            },
+            "203": {
+              "native": 201,
+              "block": 256
+            }
+          }
+        }
+      },
+      "sources": {
+        "integrated.py": "a233abeacb984a123f5c55f0b5ab3c6cc6d2b1ec18265d1c9f9951e6e127ebff",
+        "calibrate_integrated.py": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+        "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+        "build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179"
+      },
+      "compact_library": "49367c2cc6ff2bdce5fd44b8f9fe880c6797014be31474fe03704a86cc26252d",
+      "scope_source": "3f429ab26836b066444f29c49685a0da30dc2abf348cf3653103589a7f881f9e",
+      "validation_source": "379487572d7472cdb5c113424a69122666db8ca624b197289c956a9c6b9e78e5",
+      "oracle_source": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28"
+    },
+    "entries": {
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:1:10:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 1,
+        "k": 10,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q1_k10",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7,
+          121
+        ],
+        "training_medians": [
+          {
+            "7": 5.117483,
+            "121": 6.113005
+          },
+          {
+            "7": 4.901116,
+            "121": 5.876842
+          }
+        ],
+        "validation_gains": [
+          0.9945486825172626,
+          1.0206232829360904
+        ],
+        "evidence": "/tmp/vector-v3-20261205-01/round2/ablation/A/calibration/glove25_q1_k10_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:128:10:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 128,
+        "k": 10,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q128_k10",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7,
+          120
+        ],
+        "training_medians": [
+          {
+            "7": 81.826962,
+            "120": 105.947967
+          },
+          {
+            "7": 81.633726,
+            "120": 105.890167
+          }
+        ],
+        "validation_gains": [
+          1.0023608860352746,
+          1.005175579194128
+        ],
+        "evidence": "/tmp/vector-v3-20261205-01/round2/ablation/A/calibration/glove25_q128_k10_validation.json"
+      },
+      "legacy:ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6:1000000:128:1:10:byte": {
+        "layout": "legacy",
+        "database_hash": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 1,
+        "k": 10,
+        "kind": "byte",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q1_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100
+        ],
+        "training_medians": [
+          {
+            "7": 5.890673,
+            "100": 8.625696
+          },
+          {
+            "7": 5.734299,
+            "100": 8.419505
+          }
+        ],
+        "validation_gains": [
+          0.9996277983518936,
+          1.0266504890077601
+        ],
+        "evidence": "/tmp/vector-v3-20261205-01/round2/ablation/A/calibration/sift1m_q1_k10_validation.json"
+      },
+      "legacy:ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6:1000000:128:8:10:byte": {
+        "layout": "legacy",
+        "database_hash": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 8,
+        "k": 10,
+        "kind": "byte",
+        "mode": 201,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q8_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100,
+          110,
+          101,
+          111,
+          102,
+          112,
+          103,
+          200,
+          201,
+          202,
+          203
+        ],
+        "training_medians": [
+          {
+            "7": 12.31917,
+            "100": 22.187374,
+            "110": 18.930466,
+            "101": 23.200038,
+            "111": 16.788174,
+            "102": 25.599661,
+            "112": 13.629194,
+            "103": 21.540333,
+            "200": 9.833012,
+            "201": 9.616661,
+            "202": 9.712913,
+            "203": 11.71216
+          },
+          {
+            "7": 12.508075,
+            "100": 22.02769,
+            "110": 18.659574,
+            "101": 22.563957,
+            "111": 16.579827,
+            "102": 25.473113,
+            "112": 13.650727,
+            "103": 20.125177,
+            "200": 9.689583,
+            "201": 9.643851,
+            "202": 9.630738,
+            "203": 11.558703
+          }
+        ],
+        "validation_gains": [
+          1.2929309140679957,
+          1.2826998262043297
+        ],
+        "evidence": "/tmp/vector-v3-20261205-01/round2/ablation/A/calibration/sift1m_q8_k10_validation.json"
+      },
+      "legacy:ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6:1000000:128:8:100:byte": {
+        "layout": "legacy",
+        "database_hash": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 8,
+        "k": 100,
+        "kind": "byte",
+        "mode": 202,
+        "block": 512,
+        "validated": true,
+        "label": "sift1m_q8_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100,
+          110,
+          101,
+          111,
+          102,
+          112,
+          103,
+          200,
+          201,
+          202,
+          203
+        ],
+        "training_medians": [
+          {
+            "7": 12.787278,
+            "100": 24.480904,
+            "110": 19.315571,
+            "101": 23.470318,
+            "111": 17.082489,
+            "102": 25.696637,
+            "112": 14.022646,
+            "103": 21.302262,
+            "200": 10.034995,
+            "201": 10.03826,
+            "202": 9.945713,
+            "203": 11.884936
+          },
+          {
+            "7": 12.872598,
+            "100": 24.20746,
+            "110": 19.127824,
+            "101": 23.278579,
+            "111": 17.115119,
+            "102": 25.665779,
+            "112": 14.102749,
+            "103": 22.214752,
+            "200": 10.016659,
+            "201": 9.967194,
+            "202": 10.00606,
+            "203": 11.903576
+          }
+        ],
+        "validation_gains": [
+          1.2808447196330592,
+          1.2946244667456455
+        ],
+        "evidence": "/tmp/vector-v3-20261205-01/round2/ablation/A/calibration/sift1m_q8_k100_validation.json"
+      },
+      "legacy:ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6:1000000:128:128:100:byte": {
+        "layout": "legacy",
+        "database_hash": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 100,
+        "kind": "byte",
+        "mode": 201,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q128_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100,
+          110,
+          101,
+          111,
+          102,
+          112,
+          103,
+          200,
+          201,
+          202,
+          203
+        ],
+        "training_medians": [
+          {
+            "7": 193.196207,
+            "100": 279.63994,
+            "110": 253.559365,
+            "101": 287.557227,
+            "111": 234.336326,
+            "102": 261.378966,
+            "112": 205.464223,
+            "103": 263.524963,
+            "200": 150.947996,
+            "201": 150.907094,
+            "202": 151.391791,
+            "203": 169.277193
+          },
+          {
+            "7": 193.221946,
+            "100": 278.334812,
+            "110": 253.435735,
+            "101": 287.708987,
+            "111": 233.956248,
+            "102": 258.469573,
+            "112": 205.682957,
+            "103": 264.809805,
+            "200": 151.311168,
+            "201": 151.106631,
+            "202": 151.034592,
+            "203": 169.534869
+          }
+        ],
+        "validation_gains": [
+          1.280822494708506,
+          1.2798398783057967
+        ],
+        "evidence": "/tmp/vector-v3-20261205-01/round2/ablation/A/calibration/sift1m_q128_k100_validation.json"
+      }
+    },
+    "complete": true,
+    "coverage": [
+      "glove25_q128_k10",
+      "glove25_q1_k10",
+      "sift1m_q128_k100",
+      "sift1m_q1_k10",
+      "sift1m_q8_k10",
+      "sift1m_q8_k100"
+    ]
+  },
+  "sha256": "245735dbea52240339986255ae9865032a642ca022ffa8d3abbbcd0f9857f24a"
+}

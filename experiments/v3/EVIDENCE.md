@@ -54,4 +54,10 @@
 
 ## 当前阶段
 
-已完成的开发测量与实现见 [RESULTS.md](RESULTS.md)。完整校准和快速校准目前在 v2 布局上独立对照；紧凑索引单独测量。组合版、重复校准稳定性、端到端成本回收、双机正式 78 项确认和新提交包验收随后按 [PLAN.md](PLAN.md) 推进。
+第一轮的开发测量与实现见 [RESULTS.md](RESULTS.md)。该轮将布局与校准策略分别测量，所有原始记录继续保留。
+
+第二轮已接入组合版，记录位于 `evidence/round2-local-20261205/` 与 `evidence/round2-server-20261205/`，详见 [ROUND2_RESULTS.md](ROUND2_RESULTS.md)。`ablation/` 保存六配置四组实验、三次 D 组校准、选择缓存复用和独立空答案缓存；`comparison/` 与 `comparison-shared/` 分别保留独立索引测量及同布局索引复查。`lifecycle/` 保存真实按需校准、扩充配置、查询变化与缓存损坏恢复。为避免重复保存原始负载，生命周期检查中的临时查询副本和可重新生成的答案缓存未归档，脚本会在独立目录重建。
+
+本机第二轮另外归档 `full26/`、`full26-reuse/` 与 `combined26/`，分别对应完整组合校准、全部缓存命中和原版 v2 对照。SIFT Q128/K100 初测触发 3% 复查线，三轮固定选择复查位于 `recheck/`，初测结果保留原值。第二轮没有修改原生距离计算与 Top-K 实现。
+
+组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。端到端成本回收、完整网格扩展、双机正式 78 项 Faiss 确认和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。

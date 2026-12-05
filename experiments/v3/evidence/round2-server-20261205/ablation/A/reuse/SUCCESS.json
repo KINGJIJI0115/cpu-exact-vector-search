@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "layout": "legacy",
+  "strategy": "full",
+  "configs": [
+    [
+      "glove25",
+      1,
+      10
+    ],
+    [
+      "glove25",
+      128,
+      10
+    ],
+    [
+      "sift1m",
+      1,
+      10
+    ],
+    [
+      "sift1m",
+      8,
+      10
+    ],
+    [
+      "sift1m",
+      8,
+      100
+    ],
+    [
+      "sift1m",
+      128,
+      100
+    ]
+  ],
+  "full_scope": false,
+  "elapsed_seconds": 4.673136483877897,
+  "exclusive_seconds": {
+    "compilation": 0.004399552941322327,
+    "index_and_data_load": 4.413750655949116
+  },
+  "other_seconds": 0.2549862749874592,
+  "build": {
+    "reused": true,
+    "manifest": {
+      "inputs": {
+        "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+        "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+        "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+        "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+        "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+        "experiments/v3/integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762"
+      },
+      "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "products": {
+        "autotune_v2/build/libautotune.so": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+        "autotune_v2/build/build.json": "96f8dce548a00aed126a7123a9d7eb306ab907da848acb710c0b28fb70d641fc",
+        "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "experiments/v3/build/compact.so": "fdcf46985b6addb71a0129835ca735fd6755e202e611a569251904b1ec76ffa1",
+        "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+        "experiments/v3/build/build.json": "af1017af03f81436447d1f0ec2cdc14b99eb2783eed10b57c8cff3090b5fa5ca"
+      }
+    }
+  },
+  "newly_calibrated": 0,
+  "reused": 6,
+  "results": [
+    {
+      "label": "glove25_q1_k10",
+      "status": "reused",
+      "mode": 7,
+      "actual_layout": "legacy"
+    },
+    {
+      "label": "glove25_q128_k10",
+      "status": "reused",
+      "mode": 7,
+      "actual_layout": "legacy"
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "status": "reused",
+      "mode": 100,
+      "actual_layout": "legacy"
+    },
+    {
+      "label": "sift1m_q8_k10",
+      "status": "reused",
+      "mode": 200,
+      "actual_layout": "legacy"
+    },
+    {
+      "label": "sift1m_q8_k100",
+      "status": "reused",
+      "mode": 202,
+      "actual_layout": "legacy"
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "status": "reused",
+      "mode": 200,
+      "actual_layout": "legacy"
+    }
+  ],
+  "oracle_calls": [],
+  "source_sha256": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+  "screening_counts": {
+    "coarse": 0,
+    "cross_k": 0
+  },
+  "scope": "Common v3 driver; legacy/compact layout crossed with full/halving strategy. Reference float data retained only during calibration. Timings exclude interpreter/import startup; caller may record process wall time separately."
+}

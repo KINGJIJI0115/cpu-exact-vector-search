@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "hosts": [
+    {
+      "host": "local",
+      "calibration_seconds": {
+        "A": 50.164811959000076,
+        "B": 50.61804237700005,
+        "C": 29.130657603999907,
+        "D": 28.417237322999995,
+        "D2": 28.43489842500003,
+        "D3": 28.36198995099994,
+        "cold-A": 9.12246784399997,
+        "cold-D": 8.227967903000035
+      },
+      "A_over_D_range": [
+        0.9900192099782913,
+        1.017133778536968
+      ],
+      "max_D_repeat_spread": 1.0291626577162396
+    },
+    {
+      "host": "server",
+      "calibration_seconds": {
+        "A": 216.73292666859925,
+        "B": 215.09190774708986,
+        "C": 137.28810511156917,
+        "D": 134.6911081727594,
+        "D2": 134.98661951720715,
+        "D3": 135.10427315346897,
+        "cold-A": 22.946779979392886,
+        "cold-D": 22.580990010872483
+      },
+      "A_over_D_range": [
+        0.9928886154012967,
+        1.0262885406984688
+      ],
+      "max_D_repeat_spread": 1.0126750382837566
+    }
+  ],
+  "local_full26_seconds": 149.1854272999999,
+  "local_full26_reuse_seconds": 1.1134723259999646,
+  "scope": "Round-two integration and development evidence; final Faiss confirmation and end-to-end study remain separate."
+}

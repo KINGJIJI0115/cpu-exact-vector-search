@@ -1,0 +1,196 @@
+{
+  "selected": {
+    "layout": "compact",
+    "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+    "n": 1000000,
+    "d": 128,
+    "nq": 1,
+    "k": 10,
+    "kind": "byte",
+    "mode": 7,
+    "block": 256,
+    "validated": false,
+    "label": "sift1m_q1_k10",
+    "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+    "trained_modes": [
+      7,
+      100
+    ],
+    "training_medians": [
+      {
+        "7": 6.007489,
+        "100": 8.793005
+      },
+      {
+        "7": 5.780063,
+        "100": 8.730398
+      }
+    ]
+  },
+  "batches": [
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 100,
+          "ms": 9.33641
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 6.172475
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 6.19085
+        },
+        {
+          "repeat": 1,
+          "method": 100,
+          "ms": 8.793005
+        },
+        {
+          "repeat": 2,
+          "method": 100,
+          "ms": 8.656597
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 5.872101
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 5.652569
+        },
+        {
+          "repeat": 3,
+          "method": 100,
+          "ms": 8.990041
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 6.007489
+        },
+        {
+          "repeat": 4,
+          "method": 100,
+          "ms": 8.734382
+        }
+      ],
+      "medians": {
+        "7": 6.007489,
+        "100": 8.793005
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "100": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        5836
+      ],
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    },
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 100,
+          "ms": 8.730398
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 5.883588
+        },
+        {
+          "repeat": 1,
+          "method": 100,
+          "ms": 8.680176
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 5.893538
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 5.681335
+        },
+        {
+          "repeat": 2,
+          "method": 100,
+          "ms": 8.750744
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 5.780063
+        },
+        {
+          "repeat": 3,
+          "method": 100,
+          "ms": 8.818277
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 5.684802
+        },
+        {
+          "repeat": 4,
+          "method": 100,
+          "ms": 8.277225
+        }
+      ],
+      "medians": {
+        "7": 5.780063,
+        "100": 8.730398
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "100": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        8359
+      ],
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    }
+  ]
+}

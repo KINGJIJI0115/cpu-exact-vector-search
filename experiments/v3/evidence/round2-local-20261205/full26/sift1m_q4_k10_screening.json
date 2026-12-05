@@ -1,0 +1,145 @@
+{
+  "label": "sift1m_q4_k10",
+  "all_modes": [
+    7,
+    100,
+    110,
+    101,
+    111,
+    102
+  ],
+  "kept": [
+    7
+  ],
+  "strategy": "coarse",
+  "coarse": {
+    "raw": [
+      {
+        "repeat": 0,
+        "method": 111,
+        "ms": 9.800246
+      },
+      {
+        "repeat": 0,
+        "method": 102,
+        "ms": 19.225321
+      },
+      {
+        "repeat": 0,
+        "method": 110,
+        "ms": 11.428416
+      },
+      {
+        "repeat": 0,
+        "method": 101,
+        "ms": 16.854469
+      },
+      {
+        "repeat": 0,
+        "method": 100,
+        "ms": 16.516328
+      },
+      {
+        "repeat": 0,
+        "method": 7,
+        "ms": 7.801909
+      },
+      {
+        "repeat": 1,
+        "method": 111,
+        "ms": 9.589213
+      },
+      {
+        "repeat": 1,
+        "method": 110,
+        "ms": 10.881719
+      },
+      {
+        "repeat": 1,
+        "method": 102,
+        "ms": 18.438256
+      },
+      {
+        "repeat": 1,
+        "method": 100,
+        "ms": 14.748436
+      },
+      {
+        "repeat": 1,
+        "method": 7,
+        "ms": 7.806122
+      },
+      {
+        "repeat": 1,
+        "method": 101,
+        "ms": 17.540084
+      }
+    ],
+    "medians": {
+      "7": 7.8040155,
+      "100": 15.632382,
+      "110": 11.155067500000001,
+      "101": 17.1972765,
+      "111": 9.694729500000001,
+      "102": 18.831788500000002
+    },
+    "validation": {
+      "7": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "100": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "110": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "101": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "111": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "102": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      }
+    }
+  },
+  "oracle": {
+    "cache_hits": 4,
+    "queries": 4,
+    "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "query_indices": [
+    5836,
+    217,
+    421,
+    208
+  ],
+  "parameters": {
+    "name": "halving_cross_k_v1",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2
+  }
+}
