@@ -1,0 +1,306 @@
+{
+  "selected": {
+    "mode": 200,
+    "block": 128,
+    "n": 1000000,
+    "d": 128,
+    "nq": 32,
+    "k": 1,
+    "kind": "byte",
+    "validated": false,
+    "label": "sift1m_q32_k1",
+    "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+  },
+  "batches": [
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 200,
+          "ms": 181.606618
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 217.806999
+        },
+        {
+          "repeat": 0,
+          "method": 201,
+          "ms": 186.925954
+        },
+        {
+          "repeat": 1,
+          "method": 201,
+          "ms": 187.088866
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 219.504085
+        },
+        {
+          "repeat": 1,
+          "method": 200,
+          "ms": 182.70927
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 219.149976
+        },
+        {
+          "repeat": 2,
+          "method": 201,
+          "ms": 187.382259
+        },
+        {
+          "repeat": 2,
+          "method": 200,
+          "ms": 181.523905
+        },
+        {
+          "repeat": 3,
+          "method": 200,
+          "ms": 182.358724
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 218.951911
+        },
+        {
+          "repeat": 3,
+          "method": 201,
+          "ms": 186.495188
+        },
+        {
+          "repeat": 4,
+          "method": 201,
+          "ms": 187.775603
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 218.367141
+        },
+        {
+          "repeat": 4,
+          "method": 200,
+          "ms": 182.095308
+        }
+      ],
+      "medians": {
+        "7": 218.951911,
+        "200": 182.095308,
+        "201": 187.088866
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "200": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "201": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        5836,
+        217,
+        421,
+        208,
+        4186,
+        5875,
+        5935,
+        9589,
+        6097,
+        9275,
+        1101,
+        882,
+        3751,
+        4353,
+        5581,
+        9910,
+        8712,
+        6452,
+        9541,
+        8684,
+        2066,
+        8268,
+        8287,
+        1296,
+        4036,
+        499,
+        2922,
+        2141,
+        5478,
+        5139,
+        9369,
+        7403
+      ],
+      "oracle": {
+        "cache_hits": 32,
+        "queries": 32,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    },
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 200,
+          "ms": 182.466715
+        },
+        {
+          "repeat": 0,
+          "method": 201,
+          "ms": 186.333533
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 218.257674
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 218.71148
+        },
+        {
+          "repeat": 1,
+          "method": 200,
+          "ms": 181.665918
+        },
+        {
+          "repeat": 1,
+          "method": 201,
+          "ms": 187.488867
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 225.790848
+        },
+        {
+          "repeat": 2,
+          "method": 201,
+          "ms": 187.580692
+        },
+        {
+          "repeat": 2,
+          "method": 200,
+          "ms": 182.349569
+        },
+        {
+          "repeat": 3,
+          "method": 200,
+          "ms": 181.749079
+        },
+        {
+          "repeat": 3,
+          "method": 201,
+          "ms": 188.916902
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 220.556896
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 219.225606
+        },
+        {
+          "repeat": 4,
+          "method": 201,
+          "ms": 187.324468
+        },
+        {
+          "repeat": 4,
+          "method": 200,
+          "ms": 181.844341
+        }
+      ],
+      "medians": {
+        "7": 219.225606,
+        "200": 181.844341,
+        "201": 187.488867
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "200": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "201": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        8359,
+        6319,
+        2972,
+        4414,
+        8447,
+        3309,
+        9537,
+        4580,
+        4368,
+        6800,
+        484,
+        3919,
+        737,
+        4809,
+        743,
+        7172,
+        9897,
+        9531,
+        7788,
+        8299,
+        6306,
+        9207,
+        5337,
+        6399,
+        2375,
+        6718,
+        2766,
+        2885,
+        4549,
+        8143,
+        883,
+        2461
+      ],
+      "oracle": {
+        "cache_hits": 32,
+        "queries": 32,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    }
+  ]
+}

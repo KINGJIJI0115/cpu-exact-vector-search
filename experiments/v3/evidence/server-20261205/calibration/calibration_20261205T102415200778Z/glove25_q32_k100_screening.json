@@ -1,0 +1,19 @@
+{
+  "label": "glove25_q32_k100",
+  "all_modes": [
+    7,
+    120
+  ],
+  "kept": [
+    7
+  ],
+  "strategy": "cross_k",
+  "parent_label": "glove25_q32_k10",
+  "parameters": {
+    "name": "halving_cross_k_v1",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2
+  }
+}

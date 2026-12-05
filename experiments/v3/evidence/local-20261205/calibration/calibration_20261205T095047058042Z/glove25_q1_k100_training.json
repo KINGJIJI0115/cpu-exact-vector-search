@@ -1,0 +1,180 @@
+{
+  "selected": {
+    "mode": 7,
+    "block": 256,
+    "n": 1183514,
+    "d": 25,
+    "nq": 1,
+    "k": 100,
+    "kind": "float",
+    "validated": false,
+    "label": "glove25_q1_k100",
+    "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+  },
+  "batches": [
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 121,
+          "ms": 6.186049
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 5.005718
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 5.292264
+        },
+        {
+          "repeat": 1,
+          "method": 121,
+          "ms": 6.286583
+        },
+        {
+          "repeat": 2,
+          "method": 121,
+          "ms": 6.211128
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 5.024274
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 4.960714
+        },
+        {
+          "repeat": 3,
+          "method": 121,
+          "ms": 6.150422
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 5.02378
+        },
+        {
+          "repeat": 4,
+          "method": 121,
+          "ms": 6.083145
+        }
+      ],
+      "medians": {
+        "7": 5.02378,
+        "121": 6.186049
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": false,
+          "max_distance_error": 3.8400304713803735e-08,
+          "id_recall": 1.0
+        },
+        "121": {
+          "correct": true,
+          "exact": false,
+          "max_distance_error": 9.038971204855528e-08,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        5836
+      ],
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    },
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 121,
+          "ms": 6.283808
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 5.053242
+        },
+        {
+          "repeat": 1,
+          "method": 121,
+          "ms": 6.06664
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 4.818091
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 4.938379
+        },
+        {
+          "repeat": 2,
+          "method": 121,
+          "ms": 6.045089
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 4.808185
+        },
+        {
+          "repeat": 3,
+          "method": 121,
+          "ms": 6.008174
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 4.808871
+        },
+        {
+          "repeat": 4,
+          "method": 121,
+          "ms": 6.001682
+        }
+      ],
+      "medians": {
+        "7": 4.818091,
+        "121": 6.045089
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": false,
+          "max_distance_error": 4.0090811337378796e-08,
+          "id_recall": 1.0
+        },
+        "121": {
+          "correct": true,
+          "exact": false,
+          "max_distance_error": 6.193174612034724e-08,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        8359
+      ],
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "paranoid": "4",
+  "scope": "per-process user-space perf_event_open access probe; no system changes",
+  "events": {
+    "cycles": {
+      "accessible": false,
+      "errno": 13,
+      "error": "Permission denied"
+    },
+    "instructions": {
+      "accessible": false,
+      "errno": 13,
+      "error": "Permission denied"
+    },
+    "L1-icache-load-misses": {
+      "accessible": false,
+      "errno": 13,
+      "error": "Permission denied"
+    },
+    "L1-dcache-load-misses": {
+      "accessible": false,
+      "errno": 13,
+      "error": "Permission denied"
+    },
+    "dTLB-load-misses": {
+      "accessible": false,
+      "errno": 13,
+      "error": "Permission denied"
+    },
+    "page-faults": {
+      "accessible": false,
+      "errno": 13,
+      "error": "Permission denied"
+    }
+  }
+}

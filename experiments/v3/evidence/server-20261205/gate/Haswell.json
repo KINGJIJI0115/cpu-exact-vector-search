@@ -1,0 +1,1028 @@
+{
+  "blas_setting": "Haswell",
+  "cpu": 19,
+  "identity": {
+    "machine": "x86_64",
+    "kernel": "5.19.0-32-generic",
+    "cpu": {
+      "vendor_id": "GenuineIntel",
+      "cpu family": "6",
+      "model": "85",
+      "model name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+      "stepping": "4",
+      "microcode": "0x2006e05",
+      "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single pti intel_ppin ssbd mba ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts pku ospke md_clear flush_l1d arch_capabilities"
+    },
+    "affinity": [
+      19
+    ],
+    "caches": [
+      {
+        "level": "1",
+        "type": "Data",
+        "size": "32K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "1",
+        "type": "Instruction",
+        "size": "32K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "2",
+        "type": "Unified",
+        "size": "1024K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "3",
+        "type": "Unified",
+        "size": "28160K",
+        "coherency_line_size": "64"
+      }
+    ],
+    "threads": 1,
+    "numpy": "2.2.6",
+    "python": [
+      3,
+      10
+    ]
+  },
+  "faiss_version": "1.15.1",
+  "faiss_compile_options": "OPTIMIZE DD AVX2 AVX512 ",
+  "profile_sha256": "0488b005c5ea4a8d4edb4dee85fa447e1745c5beb9c4cbf94c2f7629e3f5e1da",
+  "query_indices": [
+    2508,
+    4318,
+    2627,
+    4058,
+    3373,
+    2897,
+    1269,
+    1564,
+    3991,
+    2483,
+    5555,
+    770,
+    7771,
+    3062,
+    1759,
+    5258,
+    2886,
+    9193,
+    9494,
+    5677,
+    9430,
+    4366,
+    6783,
+    7988,
+    9884,
+    9986,
+    1910,
+    8730,
+    6267,
+    9389,
+    7534,
+    591,
+    4599,
+    5373,
+    3179,
+    7268,
+    709,
+    6861,
+    5867,
+    3112,
+    5283,
+    8356,
+    2149,
+    2745,
+    8620,
+    6454,
+    5570,
+    6815,
+    3160,
+    3664,
+    8726,
+    3013,
+    4668,
+    6903,
+    7068,
+    4046,
+    9272,
+    9912,
+    2272,
+    9177,
+    4922,
+    7943,
+    896,
+    3930,
+    5420,
+    2078,
+    1451,
+    9014,
+    9594,
+    5580,
+    9055,
+    3404,
+    5724,
+    1860,
+    5654,
+    8033,
+    9773,
+    2062,
+    7586,
+    4243,
+    4418,
+    8941,
+    9775,
+    7750,
+    3685,
+    7717,
+    4135,
+    4387,
+    1864,
+    3097,
+    3555,
+    2140,
+    8329,
+    512,
+    3414,
+    7344,
+    1394,
+    1637,
+    5534,
+    5802,
+    8160,
+    9752,
+    8313,
+    5792,
+    2470,
+    3270,
+    4120,
+    1741,
+    1677,
+    4937,
+    1231,
+    9077,
+    8380,
+    5209,
+    791,
+    7654,
+    9107,
+    9108,
+    7520,
+    9083,
+    8918,
+    8272,
+    760,
+    7383,
+    3364,
+    7396,
+    4286,
+    4132,
+    6780,
+    6393,
+    4327,
+    8694,
+    5611,
+    2269,
+    6086,
+    5066,
+    1487,
+    3885,
+    6318,
+    654,
+    4556,
+    447,
+    8962,
+    4871,
+    5233,
+    6091,
+    6678,
+    2590,
+    4507,
+    4485,
+    8515,
+    1162,
+    1486,
+    3483,
+    7044,
+    1912,
+    5676,
+    9252,
+    5703,
+    4389,
+    8211,
+    8816,
+    6571,
+    9607,
+    4838,
+    7011,
+    7671,
+    9213,
+    9629,
+    6628,
+    7977,
+    7321,
+    2270,
+    1263,
+    365,
+    2043,
+    8756,
+    313,
+    6154,
+    8336,
+    4845,
+    9245,
+    2002,
+    3245,
+    9123,
+    7159,
+    7985,
+    5824,
+    9889,
+    6559,
+    4196,
+    6391,
+    3266,
+    1972,
+    2150,
+    1790,
+    9179,
+    5499,
+    7770,
+    6553,
+    8281,
+    8521,
+    8621,
+    9151,
+    3387,
+    9204,
+    5281,
+    2513,
+    5521,
+    9194,
+    5994,
+    6239,
+    6122,
+    287,
+    892,
+    6301,
+    3065,
+    3499,
+    1976,
+    2907,
+    7189,
+    2498,
+    1348,
+    3715,
+    5366,
+    4269,
+    6871,
+    1590,
+    2916,
+    9502,
+    9799,
+    5051,
+    2753,
+    7682,
+    5130,
+    1108,
+    1207,
+    1477,
+    916,
+    1103,
+    3369,
+    5604,
+    2618,
+    2400,
+    6057,
+    4082,
+    4704,
+    8868,
+    6664,
+    583,
+    4552,
+    4784,
+    3070,
+    2252,
+    5842,
+    4613
+  ],
+  "repeats": 3,
+  "selection": "replay archived selection on matching host model, database key and kernel source; no recalibration",
+  "cases": [
+    {
+      "label": "sift1m_q128_k1",
+      "mode": 200,
+      "index_build_seconds": 3.3085617665201426,
+      "medians_ms": {
+        "v2": 695.82963,
+        "faiss_flat": 5537.468105,
+        "faiss_direct": 5550.368186,
+        "faiss_blas": 754.382553,
+        "faiss_sq8_direct": 1933.502079
+      },
+      "best_faiss": "faiss_blas",
+      "gain": 1.0841483611440923,
+      "checks": {
+        "v2": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_flat": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_blas": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_sq8_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        }
+      },
+      "oracle": {
+        "cache_hits": 128,
+        "queries": 128,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      },
+      "raw": [
+        {
+          "repeat": 0,
+          "method": "faiss_direct",
+          "ms": 5577.560371
+        },
+        {
+          "repeat": 0,
+          "method": "v2",
+          "ms": 695.82963
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_sq8_direct",
+          "ms": 1933.502079
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_blas",
+          "ms": 761.124782
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_flat",
+          "ms": 5582.786955
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_direct",
+          "ms": 5522.839709
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_blas",
+          "ms": 741.341087
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_flat",
+          "ms": 5537.468105
+        },
+        {
+          "repeat": 1,
+          "method": "v2",
+          "ms": 690.421351
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_sq8_direct",
+          "ms": 1943.361391
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_direct",
+          "ms": 5550.368186
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_sq8_direct",
+          "ms": 1915.436718
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_blas",
+          "ms": 754.382553
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_flat",
+          "ms": 5526.216888
+        },
+        {
+          "repeat": 2,
+          "method": "v2",
+          "ms": 696.306598
+        }
+      ]
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "mode": 200,
+      "index_build_seconds": 3.3085617665201426,
+      "medians_ms": {
+        "v2": 717.964466,
+        "faiss_flat": 5548.760796,
+        "faiss_direct": 5538.94758,
+        "faiss_blas": 841.436746,
+        "faiss_sq8_direct": 1940.701334
+      },
+      "best_faiss": "faiss_blas",
+      "gain": 1.1719754748976672,
+      "checks": {
+        "v2": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_flat": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_blas": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_sq8_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        }
+      },
+      "oracle": {
+        "cache_hits": 128,
+        "queries": 128,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      },
+      "raw": [
+        {
+          "repeat": 0,
+          "method": "faiss_direct",
+          "ms": 5601.280276
+        },
+        {
+          "repeat": 0,
+          "method": "v2",
+          "ms": 717.964466
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_sq8_direct",
+          "ms": 1940.701334
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_blas",
+          "ms": 840.771394
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_flat",
+          "ms": 5548.760796
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_direct",
+          "ms": 5535.871022
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_blas",
+          "ms": 844.131875
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_flat",
+          "ms": 5540.410666
+        },
+        {
+          "repeat": 1,
+          "method": "v2",
+          "ms": 710.282467
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_sq8_direct",
+          "ms": 1955.266855
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_direct",
+          "ms": 5538.94758
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_sq8_direct",
+          "ms": 1934.307755
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_blas",
+          "ms": 841.436746
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_flat",
+          "ms": 5553.93983
+        },
+        {
+          "repeat": 2,
+          "method": "v2",
+          "ms": 726.738094
+        }
+      ]
+    },
+    {
+      "label": "sift1m_q256_k100",
+      "mode": 200,
+      "index_build_seconds": 3.3085617665201426,
+      "medians_ms": {
+        "v2": 1412.862612,
+        "faiss_flat": 11073.920715,
+        "faiss_direct": 11086.316531,
+        "faiss_blas": 1512.972462,
+        "faiss_sq8_direct": 3841.011282
+      },
+      "best_faiss": "faiss_blas",
+      "gain": 1.0708560401766793,
+      "checks": {
+        "v2": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_flat": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_blas": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_sq8_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        }
+      },
+      "oracle": {
+        "cache_hits": 256,
+        "queries": 256,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      },
+      "raw": [
+        {
+          "repeat": 0,
+          "method": "faiss_direct",
+          "ms": 11140.099132
+        },
+        {
+          "repeat": 0,
+          "method": "v2",
+          "ms": 1448.410071
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_sq8_direct",
+          "ms": 3852.562315
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_blas",
+          "ms": 1521.441131
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_flat",
+          "ms": 11064.445789
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_direct",
+          "ms": 11041.057342
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_blas",
+          "ms": 1512.972462
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_flat",
+          "ms": 11073.920715
+        },
+        {
+          "repeat": 1,
+          "method": "v2",
+          "ms": 1411.479386
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_sq8_direct",
+          "ms": 3841.011282
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_direct",
+          "ms": 11086.316531
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_sq8_direct",
+          "ms": 3840.162198
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_blas",
+          "ms": 1511.196946
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_flat",
+          "ms": 11079.732416
+        },
+        {
+          "repeat": 2,
+          "method": "v2",
+          "ms": 1412.862612
+        }
+      ]
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "mode": 100,
+      "index_build_seconds": 3.3085617665201426,
+      "medians_ms": {
+        "v2": 11.882872,
+        "faiss_flat": 41.575331,
+        "faiss_direct": 41.510298,
+        "faiss_blas": 129.31592,
+        "faiss_sq8_direct": 14.951649
+      },
+      "best_faiss": "faiss_sq8_direct",
+      "gain": 1.2582521296198426,
+      "checks": {
+        "v2": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_flat": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_blas": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        },
+        "faiss_sq8_direct": {
+          "passed": true,
+          "max_rank_gap": 0.0
+        }
+      },
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      },
+      "raw": [
+        {
+          "repeat": 0,
+          "method": "faiss_direct",
+          "ms": 41.510298
+        },
+        {
+          "repeat": 0,
+          "method": "v2",
+          "ms": 11.962637
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_sq8_direct",
+          "ms": 14.968864
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_blas",
+          "ms": 129.31592
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_flat",
+          "ms": 41.554912
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_direct",
+          "ms": 41.264957
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_blas",
+          "ms": 131.699904
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_flat",
+          "ms": 41.575331
+        },
+        {
+          "repeat": 1,
+          "method": "v2",
+          "ms": 11.849625
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_sq8_direct",
+          "ms": 14.951649
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_direct",
+          "ms": 41.609687
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_sq8_direct",
+          "ms": 14.923755
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_blas",
+          "ms": 128.999479
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_flat",
+          "ms": 41.647494
+        },
+        {
+          "repeat": 2,
+          "method": "v2",
+          "ms": 11.882872
+        }
+      ]
+    },
+    {
+      "label": "glove25_q1_k10",
+      "mode": 7,
+      "index_build_seconds": 0.5994600132107735,
+      "medians_ms": {
+        "v2": 9.690406,
+        "faiss_flat": 14.53497,
+        "faiss_direct": 15.341058,
+        "faiss_blas": 36.304285
+      },
+      "best_faiss": "faiss_flat",
+      "gain": 1.4999340584904286,
+      "checks": {
+        "v2": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        },
+        "faiss_flat": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        },
+        "faiss_direct": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        },
+        "faiss_blas": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        }
+      },
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      },
+      "raw": [
+        {
+          "repeat": 0,
+          "method": "v2",
+          "ms": 9.682895
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_blas",
+          "ms": 36.304285
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_direct",
+          "ms": 15.341058
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_flat",
+          "ms": 14.64632
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_flat",
+          "ms": 14.525606
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_direct",
+          "ms": 15.423385
+        },
+        {
+          "repeat": 1,
+          "method": "v2",
+          "ms": 9.797567
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_blas",
+          "ms": 36.480895
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_flat",
+          "ms": 14.53497
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_blas",
+          "ms": 36.276103
+        },
+        {
+          "repeat": 2,
+          "method": "v2",
+          "ms": 9.690406
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_direct",
+          "ms": 15.09271
+        }
+      ]
+    },
+    {
+      "label": "glove25_q128_k10",
+      "mode": 7,
+      "index_build_seconds": 0.624897425994277,
+      "medians_ms": {
+        "v2": 343.317343,
+        "faiss_flat": 1841.677508,
+        "faiss_direct": 1842.381797,
+        "faiss_blas": 385.805428
+      },
+      "best_faiss": "faiss_blas",
+      "gain": 1.1237574677373638,
+      "checks": {
+        "v2": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        },
+        "faiss_flat": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        },
+        "faiss_direct": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        },
+        "faiss_blas": {
+          "passed": true,
+          "max_rank_gap": 1.1102230246251565e-16
+        }
+      },
+      "oracle": {
+        "cache_hits": 128,
+        "queries": 128,
+        "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      },
+      "raw": [
+        {
+          "repeat": 0,
+          "method": "v2",
+          "ms": 338.916367
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_blas",
+          "ms": 389.99975
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_direct",
+          "ms": 1842.381797
+        },
+        {
+          "repeat": 0,
+          "method": "faiss_flat",
+          "ms": 1854.836353
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_flat",
+          "ms": 1841.677508
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_direct",
+          "ms": 1837.605143
+        },
+        {
+          "repeat": 1,
+          "method": "v2",
+          "ms": 343.317343
+        },
+        {
+          "repeat": 1,
+          "method": "faiss_blas",
+          "ms": 385.013384
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_flat",
+          "ms": 1835.066233
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_blas",
+          "ms": 385.805428
+        },
+        {
+          "repeat": 2,
+          "method": "v2",
+          "ms": 344.432621
+        },
+        {
+          "repeat": 2,
+          "method": "faiss_direct",
+          "ms": 1852.458104
+        }
+      ]
+    }
+  ],
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+      "version": "0.3.15",
+      "threading_layer": "openmp",
+      "architecture": "Haswell"
+    }
+  ],
+  "status": "passed"
+}

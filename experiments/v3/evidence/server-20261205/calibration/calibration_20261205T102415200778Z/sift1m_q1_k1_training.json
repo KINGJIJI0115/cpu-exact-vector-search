@@ -1,0 +1,180 @@
+{
+  "selected": {
+    "mode": 100,
+    "block": 256,
+    "n": 1000000,
+    "d": 128,
+    "nq": 1,
+    "k": 1,
+    "kind": "byte",
+    "validated": false,
+    "label": "sift1m_q1_k1",
+    "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+  },
+  "batches": [
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 100,
+          "ms": 11.509677
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 14.930494
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 14.916778
+        },
+        {
+          "repeat": 1,
+          "method": 100,
+          "ms": 11.477339
+        },
+        {
+          "repeat": 2,
+          "method": 100,
+          "ms": 11.435363
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 14.562064
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 14.679245
+        },
+        {
+          "repeat": 3,
+          "method": 100,
+          "ms": 11.485465
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 14.573172
+        },
+        {
+          "repeat": 4,
+          "method": 100,
+          "ms": 11.449637
+        }
+      ],
+      "medians": {
+        "7": 14.679245,
+        "100": 11.477339
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "100": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        5836
+      ],
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    },
+    {
+      "raw": [
+        {
+          "repeat": 0,
+          "method": 100,
+          "ms": 11.524639
+        },
+        {
+          "repeat": 0,
+          "method": 7,
+          "ms": 14.81966
+        },
+        {
+          "repeat": 1,
+          "method": 100,
+          "ms": 11.404091
+        },
+        {
+          "repeat": 1,
+          "method": 7,
+          "ms": 14.824306
+        },
+        {
+          "repeat": 2,
+          "method": 7,
+          "ms": 14.855732
+        },
+        {
+          "repeat": 2,
+          "method": 100,
+          "ms": 11.396641
+        },
+        {
+          "repeat": 3,
+          "method": 7,
+          "ms": 14.761856
+        },
+        {
+          "repeat": 3,
+          "method": 100,
+          "ms": 11.57221
+        },
+        {
+          "repeat": 4,
+          "method": 7,
+          "ms": 14.831056
+        },
+        {
+          "repeat": 4,
+          "method": 100,
+          "ms": 11.527632
+        }
+      ],
+      "medians": {
+        "7": 14.824306,
+        "100": 11.524639
+      },
+      "validation": {
+        "7": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        },
+        "100": {
+          "correct": true,
+          "exact": true,
+          "max_distance_error": 0.0,
+          "id_recall": 1.0
+        }
+      },
+      "query_indices": [
+        8359
+      ],
+      "oracle": {
+        "cache_hits": 1,
+        "queries": 1,
+        "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+        "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+        "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+      }
+    }
+  ]
+}

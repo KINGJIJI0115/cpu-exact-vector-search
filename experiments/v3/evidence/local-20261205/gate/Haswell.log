@@ -1,0 +1,24 @@
+Core: Haswell
+Core: Haswell
+sift1m_q128_k1 2.2298354280245327
+sift1m_q128_k100 2.153075485052911
+sift1m_q256_k100 1.9519659668246687
+sift1m_q1_k10 1.7076056951804632
+glove25_q1_k10 0.9972006555582545
+Traceback (most recent call last):
+  File "/tmp/vector-v3-20261205-01/experiments/v3/blas_gate.py", line 105, in <module>
+    if __name__=='__main__':main()
+  File "/tmp/vector-v3-20261205-01/experiments/v3/blas_gate.py", line 74, in main
+    label=f'{dataset}_q{nq}_k{k}';entry=entries[label];q=np.ascontiguousarray(queries[ids[:nq]])
+KeyError: 'glove25_q256_k10'
+Core: Haswell
+Core: Haswell
+Traceback (most recent call last):
+  File "/tmp/vector-v3-20261205-01/experiments/v3/blas_gate.py", line 115, in <module>
+    if __name__=='__main__':main()
+  File "/tmp/vector-v3-20261205-01/experiments/v3/blas_gate.py", line 71, in main
+    assert old[field]==result[field],f'Resume identity differs: {field}'
+AssertionError: Resume identity differs: threadpools
+Core: Haswell
+Core: Haswell
+glove25_q128_k10 1.529471472289966

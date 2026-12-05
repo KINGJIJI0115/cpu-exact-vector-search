@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "full_scope": false,
+  "configs": 3,
+  "newly_calibrated": 3,
+  "reused": 0,
+  "seconds": 22.833528328999996,
+  "profile": "cold-halving-profile.json",
+  "results": [
+    {
+      "label": "sift1m_q1_k10",
+      "status": "calibrated",
+      "mode": 7,
+      "validation_gains": [
+        0.9952627289759198,
+        0.9971204200556861
+      ],
+      "index_setup_seconds": 1.2690249400000013
+    },
+    {
+      "label": "sift1m_q8_k10",
+      "status": "calibrated",
+      "mode": 201,
+      "validation_gains": [
+        1.2862750710495163,
+        1.2769552374886033
+      ],
+      "index_setup_seconds": 1.2690249400000013
+    },
+    {
+      "label": "glove25_q8_k10",
+      "status": "calibrated",
+      "mode": 7,
+      "validation_gains": [
+        1.0269624063420488,
+        1.0145682560193625
+      ],
+      "index_setup_seconds": 0.1700678300000078
+    }
+  ],
+  "scope": "Candidate selection and independent comparison to original dispatcher, not a new Faiss performance claim. Calibration cost excluded from search, recorded separately."
+}

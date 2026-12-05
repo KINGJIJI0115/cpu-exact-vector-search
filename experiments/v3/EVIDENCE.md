@@ -1,0 +1,57 @@
+# 本轮记录说明
+
+本目录记录 2026 年 12 月 5 日的 v3 开发实验。基于已发布的 v2，本次工作树起点为 `469f8a896e1455d9b249a2d6705c86815e560ccc`，开发分支为 `dev/v3-compact-calibration-20261205`。
+
+## 运行位置与资源
+
+| 项目 | 本机 | 学校服务器 |
+|---|---|---|
+| 独立运行目录 | `/tmp/vector-v3-20261205-01` | `/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01` |
+| CPU 绑定 | 0 | 19 |
+| 线程 | 自研、Faiss、BLAS 均为单线程 | 自研、Faiss、BLAS 均为单线程 |
+| 环境 | WSL，Core Ultra 9 275HX | 原生 Linux，Xeon Gold 6133 |
+
+同一机器上的性能测量顺序执行。服务器使用低优先级任务；数据与旧版实验仅作读取，参考答案缓存使用新目录中的独立副本。未调整其他进程、CPU 调频策略或全机权限。各次实际硬件、依赖、库路径、查询编号和原始计时以 JSON 为准。
+
+## 文件对应关系
+
+以下路径均相对于 `evidence/local-20261205/` 或 `evidence/server-20261205/`。
+
+| 文件或目录 | 内容 |
+|---|---|
+| `gate/` | Haswell 与默认 BLAS 的独立进程摸底、实际库选择、正确性及 PMU 权限探测 |
+| `profile/` | 两档采样密度、无插桩对照、诊断源码及距离/选择开销 |
+| `costs-full26.json`、`cost-profile-full26.json` | 本轮完整 26 配置校准的独占分项计时及冻结选择 |
+| `costs-halving26.json`、`halving-profile-full26.json` | 快速校准耗时、筛选规则及冻结选择 |
+| `calibration/` | 校准训练、独立验证、候选筛选的逐配置原始记录 |
+| `halving-compare/` | 两套冻结选择在历史确认查询上的正确性和七次交错计时 |
+| `compact-build.json` | 紧凑原生源码、动态库哈希与编译参数 |
+| `compact-memory/` | 15 个独立子进程的构建、载荷、峰值及稳态 RSS |
+| `compact-compare/` | 相同模式下原索引与紧凑索引的六项公开接口对照 |
+| `compact-tests.json` | 两个输入入口、尾部、并列、极值、非法输入和缓存回退回归 |
+| `compact-formal/` | 四项抽象分派不变量、SMT-LIB 公式和变异反例 |
+| 本机 `formal_*`、`formal_byte_*`、`formal-dot/` | 原有 36+4+5 项形式化验证的重跑记录 |
+| 本机 `sanitizer.json` | 1760 项原生检查的 AddressSanitizer/UndefinedBehaviorSanitizer 结果 |
+| 本机 `cold-full*`、`cold-halving*` | 三配置、独立空答案缓存的冷启动实验 |
+
+内存实验生成的 `sift_base_uint8.npy` 是可重建的中间输入，留在独立运行目录，不重复加入源码仓库。原始 SIFT/GloVe 负载继续随完整 Release 提供。
+
+## 源码与记录的对应
+
+双机编译器均为 GCC 11.4.0，发行版补丁版本不同；生成的紧凑 C++ 源码哈希相同，动态库分别记录。生成源码保存在本机记录的 `compact-native.cpp`，可由 `build_compact.py` 重建。
+
+首次内存与查询实验后，Python 层补充了损坏配置的类型检查与析构释放。两个先前源码快照位于本机记录的 `compact-initial-source/` 和 `compact-pre-schema-source/`。最终版本已在双机重新执行全部正确性检查；距离计算、数据布局及原生搜索函数保持相同。性能结果仍标明来自原来那次实际运行。
+
+完整校准最初使用的计时器快照为服务器记录的 `calibration_costs_full.py`；本机快速校准使用的快照为 `halving-timer-source.py`。后来增加了显式答案缓存参数，空缓存实验及服务器快速校准使用当前 `calibration_costs.py`。每次计时文件中的 `probe_sha256` 都指向实际执行版本。以上版本执行相同 v2 完整策略，快速策略另外调用 `halving_policy.py` 缩减训练候选。
+
+早期四配置烟测保存在本机 `calibration/calibration_20261205T094846041708Z/`。该次 `SUCCESS.json` 的 `full_scope` 字段误标为 `true`，`configs: 4` 为真实范围。此问题已在完整 26 配置实验前修正，四配置烟测未用于报告中的完整校准效率比较。保留原始文件，不覆盖当时记录。
+
+服务器没有系统 pip 和 Z3 Python 包。本轮将本机已安装的 Linux Z3 4.8.12 Python 模块及动态库复制到新实验目录的 `deps_z3/`，仅为当前命令设置 `PYTHONPATH`。双机求解器版本与每项结果均写入形式化验证记录；复现时也可在自己的虚拟环境安装 `z3-solver==4.8.12.0`。
+
+## 本轮 AI 辅助
+
+作者与 Codex 共同确定方案。Codex 辅助编写计时工具、紧凑索引接口、候选筛选、回归检查与汇总文档，并执行本轮实验。报告中的数字来自归档的程序输出；复现这些工具不需要在线 AI 服务。
+
+## 当前阶段
+
+已完成的开发测量与实现见 [RESULTS.md](RESULTS.md)。完整校准和快速校准目前在 v2 布局上独立对照；紧凑索引单独测量。组合版、重复校准稳定性、端到端成本回收、双机正式 78 项确认和新提交包验收随后按 [PLAN.md](PLAN.md) 推进。

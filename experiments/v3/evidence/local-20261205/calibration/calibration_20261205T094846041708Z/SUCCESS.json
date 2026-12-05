@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "full_scope": true,
+  "configs": 4,
+  "newly_calibrated": 4,
+  "reused": 0,
+  "seconds": 47.92424445300003,
+  "profile": "/tmp/vector-v3-20261205-01/cost-profile.json",
+  "results": [
+    {
+      "label": "sift1m_q1_k10",
+      "status": "calibrated",
+      "mode": 7,
+      "validation_gains": [
+        0.9811970765782988,
+        0.9985293301360528
+      ],
+      "index_setup_seconds": 1.2183445939999729
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "status": "calibrated",
+      "mode": 201,
+      "validation_gains": [
+        1.2787649252620523,
+        1.2796179439862392
+      ],
+      "index_setup_seconds": 1.2183445939999729
+    },
+    {
+      "label": "glove25_q1_k10",
+      "status": "calibrated",
+      "mode": 7,
+      "validation_gains": [
+        1.002470802193743,
+        1.0059976444173406
+      ],
+      "index_setup_seconds": 0.17730332300004648
+    },
+    {
+      "label": "glove25_q128_k10",
+      "status": "calibrated",
+      "mode": 7,
+      "validation_gains": [
+        1.0038348572681135,
+        0.9864259088236231
+      ],
+      "index_setup_seconds": 0.17730332300004648
+    }
+  ],
+  "scope": "Candidate selection and independent comparison to original dispatcher, not a new Faiss performance claim. Calibration cost excluded from search, recorded separately."
+}
