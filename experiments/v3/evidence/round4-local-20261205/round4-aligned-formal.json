@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "z3_version": "4.8.12",
+  "checks": [
+    {
+      "name": "sixteen_lanes_match_existing_eight_lane_layout",
+      "result": "unsat"
+    },
+    {
+      "name": "valid_high_lane_requires_present_high_tile",
+      "result": "unsat"
+    },
+    {
+      "name": "byte_load_stays_inside_padded_eight_lane_storage",
+      "result": "unsat"
+    },
+    {
+      "name": "valid_norm_lane_is_inside_original_database",
+      "result": "unsat"
+    },
+    {
+      "name": "int32_norm_plus_norm_and_twice_dot_do_not_overflow",
+      "result": "unsat"
+    },
+    {
+      "name": "bounded_integer_distance_is_exactly_representable_in_float32",
+      "result": "unsat"
+    },
+    {
+      "name": "block_increment_cannot_overflow_int32",
+      "result": "unsat"
+    },
+    {
+      "name": "query_increment_cannot_overflow_int32",
+      "result": "unsat"
+    }
+  ],
+  "candidate_source_sha256": "0d51d4caf79ad1ef5dc23543be106910b0dc47e9d8ad9ea9febb488a0583a311",
+  "source_sha256": "ca44bffcda28585b7e129235da90eaea1fdb542912a15b835914afd038cb1a87",
+  "scope": "Arithmetic and layout specifications; native correctness and memory safety checked separately"
+}

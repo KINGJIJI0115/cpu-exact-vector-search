@@ -168,7 +168,7 @@ def run(args):
                          build=build_record, newly_calibrated=sum(r['status'] == 'calibrated' for r in report),
                          reused=sum(r['status'] == 'reused' for r in report), results=report,
                          oracle_calls=oracle_calls, source_sha256=sha(__file__),
-                         screening_counts={name: sum(r['strategy'] == name for r in screening.records) for name in ['coarse', 'cross_k']},
+                         screening_counts={name: sum(r['strategy'] == name for r in screening.records) for name in ['direct_fine', 'coarse', 'cross_k']},
                          scope='Common v3 driver; legacy/compact layout crossed with full/halving strategy. Reference float data retained only during calibration. Timings exclude interpreter/import startup; caller may record process wall time separately.')
             (args.out / ('SUCCESS.json' if status == 'passed' else 'FAILED.json')).write_text(json.dumps(final, indent=2) + '\n')
     print(json.dumps({k: final[k] for k in ['status', 'elapsed_seconds', 'newly_calibrated', 'reused']}), flush=True)

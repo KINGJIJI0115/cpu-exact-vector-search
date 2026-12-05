@@ -1,0 +1,653 @@
+{
+  "source_sha256": "84febdcfe7483ac25f38db3e1654ec7e990c81c6c46e2bf7d03db1b40d088f4b",
+  "files": [
+    {
+      "path": "round4-aligned-build.log",
+      "sha256": "9e6ce1b513e6fa2f8ff78f9dc33260948cd459da0ef2d7f15c03b63b70fcac57"
+    },
+    {
+      "path": "round4-aligned-formal.json",
+      "sha256": "29f67a4ee0d2c7deb77f5f5ecaebc59e27ee1b46700e1265a45f94eea141e82b"
+    },
+    {
+      "path": "round4-aligned-native-safety.json",
+      "sha256": "f4f397bcc1a2304e99d0ef4dc3a3b0faaba108a35b99da87fb4b095bca4769ef"
+    },
+    {
+      "path": "round4-avx512-build.log",
+      "sha256": "1c448dcd4e1545b1c4f5d6b0e7fc516a9a6b17acf2e64772c44dc58c22385634"
+    },
+    {
+      "path": "round4-cache-check.json",
+      "sha256": "67d695c4907a74d1e5096e126e0e627e005d2a2518a358217550955fa645f509"
+    },
+    {
+      "path": "round4-final-build.log",
+      "sha256": "91af1a55a086aa86dc8a0077aed788a13db29915b4ba6c7ec057afe41a4cd272"
+    },
+    {
+      "path": "round4-final-formal.json",
+      "sha256": "c1a0b15cd463ffdd8c0e41f24120832087ea818d34077e2de971a2323140fbdc"
+    },
+    {
+      "path": "round4-final-native-safety.json",
+      "sha256": "f4f397bcc1a2304e99d0ef4dc3a3b0faaba108a35b99da87fb4b095bca4769ef"
+    },
+    {
+      "path": "round4-formal.json",
+      "sha256": "d0da9cb5815f5854014025aa57843d5487068bb092af5fc02e2ff0d551df172a"
+    },
+    {
+      "path": "round4-integrated-tests.json",
+      "sha256": "308316c25d374f2e8fce66fa167db2af6ceb73931e26e8c7f01085d6d567baef"
+    },
+    {
+      "path": "round4-native-safety.json",
+      "sha256": "f4f397bcc1a2304e99d0ef4dc3a3b0faaba108a35b99da87fb4b095bca4769ef"
+    },
+    {
+      "path": "round4-policy/rows.json",
+      "sha256": "a4a4a6e5bb487881d8e8c15175477aeb902232a90a5b738ea3f16ea484c63180"
+    },
+    {
+      "path": "round4-policy/plan.json",
+      "sha256": "c356203446c4d497681173edd741268fea8d095f355efeb4fd8ee93b73977915"
+    },
+    {
+      "path": "round4-policy/SUCCESS.json",
+      "sha256": "9925625d5ce03764a4872506e289a2037bff33f25c2eaa479484d9efe7d4cd18"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0-profile.json",
+      "sha256": "c781c826f634e50879a439d874b909db2b7c7ec3885492ff51033a10cb30e721"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2.log",
+      "sha256": "dde661b2e1eb7bb6e29106dba02d24e12c01c0d8ab8219cbda406d9e84436e82"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2.log",
+      "sha256": "dcec5acd5d57de638aa54866af15160a5e79220f1fa5cf88434a05acbe6f28e4"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1.log",
+      "sha256": "35fb450175c7140a0d92651614b6c5dd8892f6233793fff856981cb77e34551d"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/queries.json",
+      "sha256": "f1876fbe3018b0b45beb8935480303b3460191f385008ed2601eb198b4e67c1f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0-profile.json",
+      "sha256": "32838cddce3e79adfff52dd51c69d98e109ad466de28ca4039d4512d3147e8d8"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/answers.npz",
+      "sha256": "d4845ef7f03cd5eb7c7137fb87f4d87874f1d335fed97c0447baecdfd22a8db8"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1-profile.json",
+      "sha256": "1b847e35ad66bdae7631056b9fbc020eb375282f23177793021da3c168ed28a1"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2-profile.json",
+      "sha256": "e8e814b361143c66a07defb12641cca8df932e31c44b6fe778b3afcb61bbf9a1"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0.log",
+      "sha256": "7e18aef63bc59283a05799e7403f7266d356e4d52a36fa8954a454cd805dcd6c"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2-profile.json",
+      "sha256": "bb990a33c9a7d48ec539f240bb25d1f4b34f4a934e2fca12bc5633acaaefc19b"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1.log",
+      "sha256": "c1a8d467c762f33fa539208bbd09baec41429fd54ace724babdc513582b5871b"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1-profile.json",
+      "sha256": "7521fe2f15c45da271db2f0698908819586c553fd671f2c5ada47a667b417108"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0.log",
+      "sha256": "04f36ebb68a362436a699ca0981c8dc51c70352d2866ac8c263eccc54065e18a"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/calibration.log",
+      "sha256": "2aa5ff8c9755057b8e467e8bcf7e9cfe97e0c73e0d69cb0bd50930f9eb56be75"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/SUCCESS.json",
+      "sha256": "325d0ef45191a4f5fb783a25b0430e59a9f9019908112b762d35d9a095aa7bd1"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/calibration/glove25_q8_k10_training.json",
+      "sha256": "d85a917f3ddc44ac7f5cf7581fd7f3a2ce8adf7ecd18bc97bdcac7395911d140"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/calibration/SUCCESS.json",
+      "sha256": "5a3c6e46181e084014f41b14717e1c8ca3f62d2c5fb708c3b5582a93886f85a6"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/calibration/glove25_q8_k10_screening.json",
+      "sha256": "80e13db4ff8c19e97a5056f11ab7b16162353c5ce5ee452ae70009237c23d4ec"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/calibration/policy.json",
+      "sha256": "a1bc2b41665f858485a53bc6f1ba08019e9b0f160459319c1cc240ce629c7fb5"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-1/calibration/glove25_q8_k10_validation.json",
+      "sha256": "f09d07effbac1c0bb6835fee7ce21a6386384c3a2446c6ad0654f7e782e8d5bb"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/calibration.log",
+      "sha256": "c7a0e6cb2a24e6cff994d761cd62e98a4fe41c23710abb97bed89e9ea0e9cd1c"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/SUCCESS.json",
+      "sha256": "2466b9a88aa6cee54a5d243d74036f5fe915232ed4588986d8a8a1091016882f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/calibration/glove25_q8_k10_training.json",
+      "sha256": "c0b74582066e2035792ffb6940bd0b708214934af457d5aebd0dd45967e8f71b"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/calibration/SUCCESS.json",
+      "sha256": "87fb45fee75335f437997210573409ac6696ea5a1dc927dd1bcac493c435b723"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/calibration/glove25_q8_k10_screening.json",
+      "sha256": "f315aa789cfcfc8d84bf4a0d9545c01aa84a318d935863af6c31067cbed2aa64"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/calibration/policy.json",
+      "sha256": "a1bc2b41665f858485a53bc6f1ba08019e9b0f160459319c1cc240ce629c7fb5"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-2/calibration/glove25_q8_k10_validation.json",
+      "sha256": "07bd3319948270cfc49f36109e55e9a44b9c3f8dad60d10dcde0b67e165095b6"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/calibration.log",
+      "sha256": "d53485910c1ca802b8419388f70f27d9210a080e751aca47ebbe46b31f193319"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/SUCCESS.json",
+      "sha256": "b00d811cc5dd3fc6e4b86a04a52c9a436c55640e09e2acf5061f5c546b63cbb9"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/calibration/glove25_q8_k10_training.json",
+      "sha256": "35178a6041ee0a83470fdc18f31dd9d977a6bd22c3f12efb18277295a41e7c39"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/calibration/SUCCESS.json",
+      "sha256": "af8ce6aea4094a9eb52241cac98785fca0c91ea40e4f768a37a25ad8a665c917"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/calibration/glove25_q8_k10_screening.json",
+      "sha256": "ed2deb59aaa64fffc44e72f5e09c76058eb51c0c35b90fbe006416d84bce4f9f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/calibration/policy.json",
+      "sha256": "167fac501c928b9123b0a0a93e0ccce3e3ab1eaeaecc57045189246a0f616b1f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-2/calibration/glove25_q8_k10_validation.json",
+      "sha256": "cc94c4e6d17061deb9b0bd493a640d67f6a084b109136209fd335ac8b4128eb5"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/calibration.log",
+      "sha256": "5be30ef834faf9e497285374807cfc0591b7f6fab56fbfd47a86cae566d1532d"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/SUCCESS.json",
+      "sha256": "5ef5eab3f7c933b7546998037b997ca689b10b85715472185d1d9192b0c3f4be"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/calibration/glove25_q8_k10_training.json",
+      "sha256": "7a2099fd38f89b468905b44fc48cbbbd62cb0cfdb8ad59c67264f0746a9e8c98"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/calibration/SUCCESS.json",
+      "sha256": "e36f491bb9ecde5e870d5ec61ff65560457d13f6119bf79790efbd4eb00d47b1"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/calibration/glove25_q8_k10_screening.json",
+      "sha256": "e0d395ab3f508c3be5324c3ef01511f0d850c43ff32f79b23ead6f92b0c229b3"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/calibration/policy.json",
+      "sha256": "a1bc2b41665f858485a53bc6f1ba08019e9b0f160459319c1cc240ce629c7fb5"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/old-0/calibration/glove25_q8_k10_validation.json",
+      "sha256": "ea486090db21de0fec3ea63460e868dde4557773546db83452d4c172587162fc"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/calibration.log",
+      "sha256": "ed8567549013129921b0b07dfa0bdf613e5f79b4217a7cb20b1c85d21ed98479"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/SUCCESS.json",
+      "sha256": "500f63dff6feca3446f3afcf8c7b29b14c165c2fd5c01f0091a5588f7d3a98f2"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/calibration/glove25_q8_k10_training.json",
+      "sha256": "754c76c8f731ac7669a134a421cbbb3c938ab176cce4c0e5b7b15fc7f0edab83"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/calibration/SUCCESS.json",
+      "sha256": "81d0eeec4330a74fef6a42a46545960b5e1d29d16a0c813381c82d5ed1c63e13"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/calibration/glove25_q8_k10_screening.json",
+      "sha256": "ed2deb59aaa64fffc44e72f5e09c76058eb51c0c35b90fbe006416d84bce4f9f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/calibration/policy.json",
+      "sha256": "167fac501c928b9123b0a0a93e0ccce3e3ab1eaeaecc57045189246a0f616b1f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-1/calibration/glove25_q8_k10_validation.json",
+      "sha256": "4060d9a7127069b864a9cc432ae64e472cc6e62ea57d86fac7945082af956643"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/calibration.log",
+      "sha256": "07703ab5b3c33dccdbe1d19b7cb821239da5f2df63dc93b9eb76201fea0a9091"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/SUCCESS.json",
+      "sha256": "a2abb5a676c86a368f8976fb23efb2ecd61b85e5f2016a8d08ed2366d4a8c703"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/calibration/glove25_q8_k10_training.json",
+      "sha256": "b1ea9235804eb1586cef9b0b9e95337f8fcccc92974aa41a0d2d46679f16d0ab"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/calibration/SUCCESS.json",
+      "sha256": "efa9fc250fa8a0e9ab254332431342cf27d60c25beb2067e02ba63e863393509"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/calibration/glove25_q8_k10_screening.json",
+      "sha256": "ed2deb59aaa64fffc44e72f5e09c76058eb51c0c35b90fbe006416d84bce4f9f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/calibration/policy.json",
+      "sha256": "167fac501c928b9123b0a0a93e0ccce3e3ab1eaeaecc57045189246a0f616b1f"
+    },
+    {
+      "path": "round4-policy/glove25_q8_k10/new-0/calibration/glove25_q8_k10_validation.json",
+      "sha256": "8725b5ea2e367361a82e796775a24104a9e723ecab0a650a014368e0bbebdb4b"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0-profile.json",
+      "sha256": "fd7a2277a6c86c284df4163a5a398bfc23cee26e9becf32137b52c237983c81b"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2.log",
+      "sha256": "66a50f63f58bd68a1d12bcd6b29c913abf7956ced2f88c7cef506f0701c05971"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2.log",
+      "sha256": "89c14aaa5ef3c2f8f14665cc1a035be0544c98c914c462647a45b860e963ffda"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1.log",
+      "sha256": "dd3ab396c48ef47119defb3f6509e3520a6c05a887175c8feaa054004bb80a05"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/queries.json",
+      "sha256": "94ce79a7cb0c7ef043c5116ced72acb6bf86a427082a95477a38a184bcb0d72e"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0-profile.json",
+      "sha256": "7597b297a3f68a09770fa08dd591ec5499319475bd4534e1c807de9ec74e848a"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/answers.npz",
+      "sha256": "dcabfa17ae79590e64758b60a9cec609e3548e943c710df661f74d9c1135d060"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1-profile.json",
+      "sha256": "1904f0ffd3e5bd95e2cb09c8f05ca8239a511721902a01b8357cb35d27af91ca"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2-profile.json",
+      "sha256": "623d3e07b5df1f1f1eda2908450fc27b2e871348ecf65b02cb032edbff29cee0"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0.log",
+      "sha256": "1a342491952772ee6ff0457a222cf915b74dd0d0d8b848693773ee816eab4739"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2-profile.json",
+      "sha256": "7d97034039992664c2ba311cf2c3bd5525a5fd7fa36164b6fb3d3b70709c040a"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1.log",
+      "sha256": "9f9f7e407a69af8fc9a778172df5526379dae57787f31d6ec30fbf17c822bb7a"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1-profile.json",
+      "sha256": "9fad2a2ff1c1b08ba440aa5a0d919db859910f1f82f6e36349a275b390e0c5c7"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0.log",
+      "sha256": "deb9db0d4e34e839938cd1227b8ab3aca2029c8152cc88e907c60caf2dba27fa"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/calibration.log",
+      "sha256": "cdbfd3bfae050c627b6b452f3dd139f2749cafacb53e01a9e14926829b02c0e8"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/SUCCESS.json",
+      "sha256": "bb62336e8e6eea199d48f1b88eef25329201613ed54a023ec3657a3117e7acb2"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/calibration/sift1m_q1_k10_training.json",
+      "sha256": "ce0452943ec0d2cc0eaedf2e75393f89a69ed32e7ae4087ee16e6f84fdec210c"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/calibration/sift1m_q1_k10_screening.json",
+      "sha256": "abc30fa55e2cd5d4116df128ed03121f33ead3d3353471497bbe52c579ddd337"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/calibration/SUCCESS.json",
+      "sha256": "70d64feb2f97fbd5dba61563878425cae275ad4d5213623f75f4a914e0bc865c"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/calibration/sift1m_q1_k10_validation.json",
+      "sha256": "81b1157b20b98d306a0eaf4a568ba1e9de04f5a1a140793acbd87e499570ba72"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-1/calibration/policy.json",
+      "sha256": "cc2a9ccf540eca0b1a35e5fa539b4c684225cf0b5a2000be44069a051e77467d"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/calibration.log",
+      "sha256": "9dfa4f83a27fd7e84834c6d1d3df0249057296ea03afedc2533459dd954a753e"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/SUCCESS.json",
+      "sha256": "c0fae4d93032f98ae602471977477f169a7f0a295970d52f38a40f7ad5e331a6"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/calibration/sift1m_q1_k10_training.json",
+      "sha256": "f757401cff1da354f474b526d904d64f72b2480efa1467fa8b068d03de4aa40e"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/calibration/sift1m_q1_k10_screening.json",
+      "sha256": "74f26e76bc155f12ac5b407cbb9c8a21a24755ac40662558a6bddd0a3e08bb24"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/calibration/SUCCESS.json",
+      "sha256": "5a226afcc7010a85b32a78421cfcd22e2fe948f719e1c402b6ee5a479f2c01c8"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/calibration/sift1m_q1_k10_validation.json",
+      "sha256": "b961e13aef715ca385606dd5c988cea919744bd9544a0b72ea46b90c8d89568c"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-2/calibration/policy.json",
+      "sha256": "cc2a9ccf540eca0b1a35e5fa539b4c684225cf0b5a2000be44069a051e77467d"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/calibration.log",
+      "sha256": "919f2ee7d11e154638aebbb76c26e683db173e60cfa17c46c87bc7310bb782a0"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/SUCCESS.json",
+      "sha256": "8da952c4ace09d8d178024f4fb6639566ecdd84e3b65f66e84e4d798aafd8d38"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/calibration/sift1m_q1_k10_training.json",
+      "sha256": "c73ba5537a5d453e32f96cc42f0cfcead916e3f500c33e9286cacbf48d44cfbf"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/calibration/sift1m_q1_k10_screening.json",
+      "sha256": "e1bf9c4e0fd5ad0a6e44378f33a94238317936639311190d51b6c7ba15057125"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/calibration/SUCCESS.json",
+      "sha256": "01093ecb29102eeb49167a2c7c35e5d4c308da1dcdd088f946a5d4c9bdff8af6"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/calibration/sift1m_q1_k10_validation.json",
+      "sha256": "da78514c28525f0df6ca4f37f629ddcb36047a771f1776c5ad28ca3c775c1b99"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-2/calibration/policy.json",
+      "sha256": "a89a297a811cdd294b8bc9de8df43965191d8bfe6fdefb3843566c7fbb23901a"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/calibration.log",
+      "sha256": "45870dff920dff055674a40b2e4f8fa4530acd75ffd110134d5655cbb0b2cdf3"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/SUCCESS.json",
+      "sha256": "6ea7f2281be0d06d2114a00e60e89dc5264ab199ba0dea8fd12b91dd027f09d1"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/calibration/sift1m_q1_k10_training.json",
+      "sha256": "a339329acf303f4932e9132151c10d6dccbef83d43deac11f8e3158c275ec42e"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/calibration/sift1m_q1_k10_screening.json",
+      "sha256": "95db5db3720de8463bbbf85fc9de30fc7f73446f7118789ad570087271ea2ab9"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/calibration/SUCCESS.json",
+      "sha256": "20ec2898ca5294975882be574c11b185edb72e994ab24953af4d7ea265099626"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/calibration/sift1m_q1_k10_validation.json",
+      "sha256": "9cb40546b8e474b8ee3b59368b4d8a59947a5d1fa70034365929fc2adf5512c0"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/old-0/calibration/policy.json",
+      "sha256": "cc2a9ccf540eca0b1a35e5fa539b4c684225cf0b5a2000be44069a051e77467d"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/calibration.log",
+      "sha256": "20e5f31df5938f545487abbc67036ca4ba2660eaaf0d86d173123723d6a27c11"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/SUCCESS.json",
+      "sha256": "fd56b9c83b22bd559f99e6bf9a63c1705a87b4107df69358ecb451bc3719dd4a"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/calibration/sift1m_q1_k10_training.json",
+      "sha256": "b76ff08b2f3f5a5f14c62fdc83dcebe8626def8de6e936263254d691184541dc"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/calibration/sift1m_q1_k10_screening.json",
+      "sha256": "e1bf9c4e0fd5ad0a6e44378f33a94238317936639311190d51b6c7ba15057125"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/calibration/SUCCESS.json",
+      "sha256": "3587d075b0cbadb28c4e4bf66668642b3aaa48308650c033b1bd1bf7105e5331"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/calibration/sift1m_q1_k10_validation.json",
+      "sha256": "d90fb5b897d1a1c9166fc51a4ed949f24978d1a6f09a420aa7aa2789f1cae9bf"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-1/calibration/policy.json",
+      "sha256": "a89a297a811cdd294b8bc9de8df43965191d8bfe6fdefb3843566c7fbb23901a"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/calibration.log",
+      "sha256": "444f938854fbd27d72667c91c07fd0835a0cdefc554e93bd405702d12b9b2e7e"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/SUCCESS.json",
+      "sha256": "3b9dc0439a6bd59a5a0df2b66078bb1344478acbb5acddb7983714ccd1048787"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/calibration/sift1m_q1_k10_training.json",
+      "sha256": "95e6f7fbbb4a7e4cc66e721999f9ef5fd751c1fe21690a74b12b5666cbdb0ea8"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/calibration/sift1m_q1_k10_screening.json",
+      "sha256": "e1bf9c4e0fd5ad0a6e44378f33a94238317936639311190d51b6c7ba15057125"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/calibration/SUCCESS.json",
+      "sha256": "25e6a3e18cde88d1e2af35115c75c349889bdd6e7d681dc20b0e45dee41d425b"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/calibration/sift1m_q1_k10_validation.json",
+      "sha256": "350d4871ba2cde6758d68f8540b5e261da8ad2d4f473b9ad8dfe6c03b9d2240c"
+    },
+    {
+      "path": "round4-policy/sift1m_q1_k10/new-0/calibration/policy.json",
+      "sha256": "a89a297a811cdd294b8bc9de8df43965191d8bfe6fdefb3843566c7fbb23901a"
+    },
+    {
+      "path": "round4-screening-tests.json",
+      "sha256": "e090148051abca871df2d004f358398a4d46392595a757be2dd2474d19b406d8"
+    },
+    {
+      "path": "round4-small-grid/glove25_q1_k100_training.json",
+      "sha256": "c5ab5323840a62bf337195e11c1ae62351cd4703c16adcb4dc1b07b471347e87"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k1_screening.json",
+      "sha256": "da45ad19d1b55a4a05400d6bf66b2688a6127e0e03f579b53b9252e8190b44e9"
+    },
+    {
+      "path": "round4-small-grid/glove25_q1_k10_validation.json",
+      "sha256": "b9ca7571cdfba96277fcdd8e5fbac86159d79548915170538973c1c20f2c7ec2"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k1_training.json",
+      "sha256": "0d78ebd51ea48253df35bace7d6eae18bcef64f7f8d4209fa4e472ba19673a93"
+    },
+    {
+      "path": "round4-small-grid/glove25_q1_k100_validation.json",
+      "sha256": "9b5002441cca60ff609d72a3677aa28c42757bc054d9c7fdb861226207ec29c6"
+    },
+    {
+      "path": "round4-small-grid/glove25_q128_k10_screening.json",
+      "sha256": "64a72f5fd725fd6c8096cb4e563a781a7e7cc347e66626c43000e515699218a6"
+    },
+    {
+      "path": "round4-small-grid/glove25_q8_k10_training.json",
+      "sha256": "1ff91bc3337fc1afbc36c4f03334ff1260eade1b0e728c9361751bf1de205b79"
+    },
+    {
+      "path": "round4-small-grid/glove25_q8_k100_validation.json",
+      "sha256": "8ed3756e0c39686aef69a119631510c48a1d5acbd5ae8b78c75ba9584332ccd7"
+    },
+    {
+      "path": "round4-small-grid/glove25_q8_k100_screening.json",
+      "sha256": "ee89c4d652687163a4a47a03b67c0a6b591f8a46f994b47ee5d10f21f187452d"
+    },
+    {
+      "path": "round4-small-grid/glove25_q1_k100_screening.json",
+      "sha256": "9ef27e1138dc9c6d5c8006f432998e14c9cfda52d35a8975e3a003d88ac94819"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k1_validation.json",
+      "sha256": "844fc7ed782ce65068f6e17da906babaa0e4a98e52a74e752e413e0a412ff9d1"
+    },
+    {
+      "path": "round4-small-grid/glove25_q8_k100_training.json",
+      "sha256": "360034421bf0764852f72eb558f1f48c0a1c8c836192c2e1f4ce58ea5f8142a6"
+    },
+    {
+      "path": "round4-small-grid/glove25_q32_k100_screening.json",
+      "sha256": "efabf43e0963efe9fe02baa3a09b7140c59a6472b4b0457b0e99dc0ffb76e733"
+    },
+    {
+      "path": "round4-small-grid/glove25_q1_k10_training.json",
+      "sha256": "8b8b865f9859ee8d9c4e5a4553f1c65dd7857df14a75b9d137213e4408491d1f"
+    },
+    {
+      "path": "round4-small-grid/glove25_q32_k10_training.json",
+      "sha256": "23aab60220358d0d43f98d11913a192a512b4f1f0d74ce635f4ce2f1b4a97354"
+    },
+    {
+      "path": "round4-small-grid/glove25_q32_k10_screening.json",
+      "sha256": "0e2fc43a83f1e2dfd24cf256008061027ed8578d9fb9a1288d791d869c1a6f63"
+    },
+    {
+      "path": "round4-small-grid/glove25_q32_k100_validation.json",
+      "sha256": "6f261b5186fb898713853623c0142d765469358dfaa9b3672ca0c7e3bbf01c55"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k100_training.json",
+      "sha256": "5f024e9e9054157423ab818f031db874353aa6ad4af1c80b0b9dcc9f3edc2479"
+    },
+    {
+      "path": "round4-small-grid/glove25_q128_k10_validation.json",
+      "sha256": "4ac31cc2337a45f39a70f7dbff74e89c3011207a2f108d4da34c89f72ab65aac"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k10_training.json",
+      "sha256": "531a94fbe2eb42ff354f549bafc32819b8fe316bd49d45b8c9e23d1f70c78a65"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k100_validation.json",
+      "sha256": "d06368f0de19525489dd1f6168f4b6084bbcde2a556e1003a7232c33169647c2"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k100_screening.json",
+      "sha256": "951b8e5b2a9007172449bfdcc4feafef934bbc6d3d7bf634b985c5fc5d25afca"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k10_screening.json",
+      "sha256": "e1bf9c4e0fd5ad0a6e44378f33a94238317936639311190d51b6c7ba15057125"
+    },
+    {
+      "path": "round4-small-grid/SUCCESS.json",
+      "sha256": "2a57f2911ad21e801a9efa2535f919f802a153e968affc52f5eab1436e9f4f9f"
+    },
+    {
+      "path": "round4-small-grid/sift1m_q1_k10_validation.json",
+      "sha256": "97613eaa8b539be252c86e13d21f2f12b1a6b11f0cecb949cd0093d957a388a0"
+    },
+    {
+      "path": "round4-small-grid/glove25_q1_k10_screening.json",
+      "sha256": "59eb568c8e7921239e1f2cc4f673645db48d310847ccf54453056cf444f2bd56"
+    },
+    {
+      "path": "round4-small-grid/glove25_q8_k10_screening.json",
+      "sha256": "ed2deb59aaa64fffc44e72f5e09c76058eb51c0c35b90fbe006416d84bce4f9f"
+    },
+    {
+      "path": "round4-small-grid/policy.json",
+      "sha256": "03b9f3bd16a7a82d93c3fab1d4a49050753f42b36fa6ad7dbb5083aa5edd4e56"
+    },
+    {
+      "path": "round4-small-grid/glove25_q128_k10_training.json",
+      "sha256": "dc8d42bde6131bef9f85cd98ccc11e36b5c7b11f9d24f0341ce32674d1d71d76"
+    },
+    {
+      "path": "round4-small-grid/glove25_q8_k10_validation.json",
+      "sha256": "6a5e96ced05bc8e54bed88cdd87cb98d461309a68edeeee62d525427a2d36f72"
+    },
+    {
+      "path": "round4-small-grid/glove25_q32_k100_training.json",
+      "sha256": "8cbc1cf59f2237810fed7e6314afc3d6a3a9c3a10f12e1a929099362fa898114"
+    },
+    {
+      "path": "round4-small-grid/glove25_q32_k10_validation.json",
+      "sha256": "20a069f77909e93ba910fe03e444de03cabc7de5b2a30e4c6dba2808e42bae4a"
+    },
+    {
+      "path": "round4-small-profile.json",
+      "sha256": "073e533e72037baf741b0e6f5c343fd9be6b9e7cd87af44a18c8f458e8566f1e"
+    },
+    {
+      "path": "round4-small-reuse/SUCCESS.json",
+      "sha256": "4b76aaad96d87156aef62eaf6a1675b6fc511abca9c5cbc6aa20183b85a80d13"
+    },
+    {
+      "path": "round4-small-reuse/policy.json",
+      "sha256": "25a2d112d741ddec797953fb8d1e9789126933478efede38c0fe0544fe8e99e9"
+    }
+  ]
+}

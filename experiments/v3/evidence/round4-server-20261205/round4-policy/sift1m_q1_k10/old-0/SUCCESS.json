@@ -1,0 +1,598 @@
+{
+  "status": "passed",
+  "method": "D",
+  "state": "warm_answers",
+  "dataset": "sift1m",
+  "nq": 1,
+  "k": 10,
+  "cpu": 19,
+  "mode": 100,
+  "stages_seconds": {
+    "process_startup": 0.036284633,
+    "explicit_preparation": 9.45993353,
+    "imports": 0.070716469,
+    "input_load": 0.413508959,
+    "index_build_and_choice_load": 1.44758791,
+    "input_release": 0.005744405
+  },
+  "ready_seconds": 11.433866458,
+  "bookkeeping_before_ready_seconds": 9.055200000140928e-05,
+  "checkpoints": [
+    {
+      "requests": 1,
+      "vectors": 1,
+      "total_seconds": 11.445620418,
+      "query_loop_seconds": 0.01175396,
+      "search_call_seconds": 0.011723238
+    },
+    {
+      "requests": 10,
+      "vectors": 10,
+      "total_seconds": 11.550177356,
+      "query_loop_seconds": 0.116310898,
+      "search_call_seconds": 0.116203002
+    },
+    {
+      "requests": 100,
+      "vectors": 100,
+      "total_seconds": 12.586170672,
+      "query_loop_seconds": 1.152304214,
+      "search_call_seconds": 1.1514847959999999
+    }
+  ],
+  "raw": [
+    {
+      "request": 1,
+      "batch": 0,
+      "seconds": 0.011723238
+    },
+    {
+      "request": 2,
+      "batch": 1,
+      "seconds": 0.011582106
+    },
+    {
+      "request": 3,
+      "batch": 2,
+      "seconds": 0.011581582
+    },
+    {
+      "request": 4,
+      "batch": 0,
+      "seconds": 0.012936599
+    },
+    {
+      "request": 5,
+      "batch": 1,
+      "seconds": 0.011868798
+    },
+    {
+      "request": 6,
+      "batch": 2,
+      "seconds": 0.011405639
+    },
+    {
+      "request": 7,
+      "batch": 0,
+      "seconds": 0.011240084
+    },
+    {
+      "request": 8,
+      "batch": 1,
+      "seconds": 0.011351812
+    },
+    {
+      "request": 9,
+      "batch": 2,
+      "seconds": 0.01130164
+    },
+    {
+      "request": 10,
+      "batch": 0,
+      "seconds": 0.011211504
+    },
+    {
+      "request": 11,
+      "batch": 1,
+      "seconds": 0.011231445
+    },
+    {
+      "request": 12,
+      "batch": 2,
+      "seconds": 0.011190335
+    },
+    {
+      "request": 13,
+      "batch": 0,
+      "seconds": 0.01136233
+    },
+    {
+      "request": 14,
+      "batch": 1,
+      "seconds": 0.011536165
+    },
+    {
+      "request": 15,
+      "batch": 2,
+      "seconds": 0.011630756
+    },
+    {
+      "request": 16,
+      "batch": 0,
+      "seconds": 0.011609963
+    },
+    {
+      "request": 17,
+      "batch": 1,
+      "seconds": 0.011610414
+    },
+    {
+      "request": 18,
+      "batch": 2,
+      "seconds": 0.011607105
+    },
+    {
+      "request": 19,
+      "batch": 0,
+      "seconds": 0.011539381
+    },
+    {
+      "request": 20,
+      "batch": 1,
+      "seconds": 0.011613509
+    },
+    {
+      "request": 21,
+      "batch": 2,
+      "seconds": 0.011669599
+    },
+    {
+      "request": 22,
+      "batch": 0,
+      "seconds": 0.011753664
+    },
+    {
+      "request": 23,
+      "batch": 1,
+      "seconds": 0.011645587
+    },
+    {
+      "request": 24,
+      "batch": 2,
+      "seconds": 0.011616611
+    },
+    {
+      "request": 25,
+      "batch": 0,
+      "seconds": 0.011559477
+    },
+    {
+      "request": 26,
+      "batch": 1,
+      "seconds": 0.011682973
+    },
+    {
+      "request": 27,
+      "batch": 2,
+      "seconds": 0.011575063
+    },
+    {
+      "request": 28,
+      "batch": 0,
+      "seconds": 0.011489702
+    },
+    {
+      "request": 29,
+      "batch": 1,
+      "seconds": 0.011471349
+    },
+    {
+      "request": 30,
+      "batch": 2,
+      "seconds": 0.011589568
+    },
+    {
+      "request": 31,
+      "batch": 0,
+      "seconds": 0.011692586
+    },
+    {
+      "request": 32,
+      "batch": 1,
+      "seconds": 0.011602874
+    },
+    {
+      "request": 33,
+      "batch": 2,
+      "seconds": 0.011545735
+    },
+    {
+      "request": 34,
+      "batch": 0,
+      "seconds": 0.011521127
+    },
+    {
+      "request": 35,
+      "batch": 1,
+      "seconds": 0.011625243
+    },
+    {
+      "request": 36,
+      "batch": 2,
+      "seconds": 0.011642079
+    },
+    {
+      "request": 37,
+      "batch": 0,
+      "seconds": 0.011506939
+    },
+    {
+      "request": 38,
+      "batch": 1,
+      "seconds": 0.01157586
+    },
+    {
+      "request": 39,
+      "batch": 2,
+      "seconds": 0.011672942
+    },
+    {
+      "request": 40,
+      "batch": 0,
+      "seconds": 0.011621883
+    },
+    {
+      "request": 41,
+      "batch": 1,
+      "seconds": 0.011496604
+    },
+    {
+      "request": 42,
+      "batch": 2,
+      "seconds": 0.011496505
+    },
+    {
+      "request": 43,
+      "batch": 0,
+      "seconds": 0.011504575
+    },
+    {
+      "request": 44,
+      "batch": 1,
+      "seconds": 0.011438525
+    },
+    {
+      "request": 45,
+      "batch": 2,
+      "seconds": 0.011550816
+    },
+    {
+      "request": 46,
+      "batch": 0,
+      "seconds": 0.011465842
+    },
+    {
+      "request": 47,
+      "batch": 1,
+      "seconds": 0.011488486
+    },
+    {
+      "request": 48,
+      "batch": 2,
+      "seconds": 0.011649119
+    },
+    {
+      "request": 49,
+      "batch": 0,
+      "seconds": 0.01149683
+    },
+    {
+      "request": 50,
+      "batch": 1,
+      "seconds": 0.011219165
+    },
+    {
+      "request": 51,
+      "batch": 2,
+      "seconds": 0.011295303
+    },
+    {
+      "request": 52,
+      "batch": 0,
+      "seconds": 0.011384097
+    },
+    {
+      "request": 53,
+      "batch": 1,
+      "seconds": 0.011305162
+    },
+    {
+      "request": 54,
+      "batch": 2,
+      "seconds": 0.01131495
+    },
+    {
+      "request": 55,
+      "batch": 0,
+      "seconds": 0.011188627
+    },
+    {
+      "request": 56,
+      "batch": 1,
+      "seconds": 0.011295419
+    },
+    {
+      "request": 57,
+      "batch": 2,
+      "seconds": 0.011319342
+    },
+    {
+      "request": 58,
+      "batch": 0,
+      "seconds": 0.011770861
+    },
+    {
+      "request": 59,
+      "batch": 1,
+      "seconds": 0.011491215
+    },
+    {
+      "request": 60,
+      "batch": 2,
+      "seconds": 0.011430815
+    },
+    {
+      "request": 61,
+      "batch": 0,
+      "seconds": 0.011555821
+    },
+    {
+      "request": 62,
+      "batch": 1,
+      "seconds": 0.011421293
+    },
+    {
+      "request": 63,
+      "batch": 2,
+      "seconds": 0.011432932
+    },
+    {
+      "request": 64,
+      "batch": 0,
+      "seconds": 0.011451053
+    },
+    {
+      "request": 65,
+      "batch": 1,
+      "seconds": 0.011594344
+    },
+    {
+      "request": 66,
+      "batch": 2,
+      "seconds": 0.011844599
+    },
+    {
+      "request": 67,
+      "batch": 0,
+      "seconds": 0.011508285
+    },
+    {
+      "request": 68,
+      "batch": 1,
+      "seconds": 0.01146082
+    },
+    {
+      "request": 69,
+      "batch": 2,
+      "seconds": 0.01140773
+    },
+    {
+      "request": 70,
+      "batch": 0,
+      "seconds": 0.011407774
+    },
+    {
+      "request": 71,
+      "batch": 1,
+      "seconds": 0.011532971
+    },
+    {
+      "request": 72,
+      "batch": 2,
+      "seconds": 0.011609376
+    },
+    {
+      "request": 73,
+      "batch": 0,
+      "seconds": 0.011430048
+    },
+    {
+      "request": 74,
+      "batch": 1,
+      "seconds": 0.011556282
+    },
+    {
+      "request": 75,
+      "batch": 2,
+      "seconds": 0.011727254
+    },
+    {
+      "request": 76,
+      "batch": 0,
+      "seconds": 0.011430753
+    },
+    {
+      "request": 77,
+      "batch": 1,
+      "seconds": 0.011563083
+    },
+    {
+      "request": 78,
+      "batch": 2,
+      "seconds": 0.011569569
+    },
+    {
+      "request": 79,
+      "batch": 0,
+      "seconds": 0.011520333
+    },
+    {
+      "request": 80,
+      "batch": 1,
+      "seconds": 0.011505992
+    },
+    {
+      "request": 81,
+      "batch": 2,
+      "seconds": 0.011460944
+    },
+    {
+      "request": 82,
+      "batch": 0,
+      "seconds": 0.011485575
+    },
+    {
+      "request": 83,
+      "batch": 1,
+      "seconds": 0.011709697
+    },
+    {
+      "request": 84,
+      "batch": 2,
+      "seconds": 0.011581273
+    },
+    {
+      "request": 85,
+      "batch": 0,
+      "seconds": 0.0114381
+    },
+    {
+      "request": 86,
+      "batch": 1,
+      "seconds": 0.011563705
+    },
+    {
+      "request": 87,
+      "batch": 2,
+      "seconds": 0.011422314
+    },
+    {
+      "request": 88,
+      "batch": 0,
+      "seconds": 0.011422509
+    },
+    {
+      "request": 89,
+      "batch": 1,
+      "seconds": 0.011426687
+    },
+    {
+      "request": 90,
+      "batch": 2,
+      "seconds": 0.011414973
+    },
+    {
+      "request": 91,
+      "batch": 0,
+      "seconds": 0.011505574
+    },
+    {
+      "request": 92,
+      "batch": 1,
+      "seconds": 0.013118433
+    },
+    {
+      "request": 93,
+      "batch": 2,
+      "seconds": 0.011285478
+    },
+    {
+      "request": 94,
+      "batch": 0,
+      "seconds": 0.011170475
+    },
+    {
+      "request": 95,
+      "batch": 1,
+      "seconds": 0.011178124
+    },
+    {
+      "request": 96,
+      "batch": 2,
+      "seconds": 0.011246403
+    },
+    {
+      "request": 97,
+      "batch": 0,
+      "seconds": 0.011129321
+    },
+    {
+      "request": 98,
+      "batch": 1,
+      "seconds": 0.011091502
+    },
+    {
+      "request": 99,
+      "batch": 2,
+      "seconds": 0.011257676
+    },
+    {
+      "request": 100,
+      "batch": 0,
+      "seconds": 0.011248197
+    }
+  ],
+  "checksum": 74460869.0,
+  "checks": [
+    {
+      "batch": 0,
+      "correct": true,
+      "max_rank_distance_gap": 0.0
+    },
+    {
+      "batch": 1,
+      "correct": true,
+      "max_rank_distance_gap": 0.0
+    },
+    {
+      "batch": 2,
+      "correct": true,
+      "max_rank_distance_gap": 0.0
+    }
+  ],
+  "profile_sha256": "6bcc2d2a4cc06a55ff04f0f9d4b6212c5af60c61e81fd3dc8aaac5d9a49ff904",
+  "payload_bytes": 132000000,
+  "owned_float_bytes": 0,
+  "rss_kib": 164860,
+  "peak_rss_kib": 1035708,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "blas_setting": "Haswell",
+  "faiss_version": null,
+  "faiss_threshold": null,
+  "source_sha256": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+  "query_indices": [
+    [
+      2508
+    ],
+    [
+      2602
+    ],
+    [
+      8104
+    ]
+  ],
+  "answers_sha256": "dcabfa17ae79590e64758b60a9cec609e3548e943c710df661f74d9c1135d060",
+  "calibration_elapsed_seconds": 9.32234575971961,
+  "scope": "Installed dependencies and compiled libraries; process launch through measured checkpoint. Explicit prepare CLI included for first use, then separate application index construction. Three frozen independent query batches cycled; no search answer caching. Correctness/diagnostic overhead after final checkpoint excluded. OS caches not cleared."
+}

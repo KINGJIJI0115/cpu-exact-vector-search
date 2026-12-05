@@ -1,0 +1,594 @@
+{
+  "old": {
+    "address": "0000000000011a10",
+    "instruction_count": 1151,
+    "histogram": {
+      "endbr64": 4,
+      "push": 6,
+      "mov": 322,
+      "movslq": 32,
+      "and": 7,
+      "sub": 26,
+      "xor": 13,
+      "shl": 28,
+      "shr": 6,
+      "jne": 17,
+      "test": 23,
+      "je": 21,
+      "call": 23,
+      "lea": 89,
+      "movl": 4,
+      "cmp": 68,
+      "jle": 19,
+      "vmovdqa32": 5,
+      "vmovups": 12,
+      "add": 51,
+      "vpermt2ps": 9,
+      "vcvttps2dq": 8,
+      "vpslld": 5,
+      "vpmulld": 8,
+      "vpord": 4,
+      "vmovdqu32": 7,
+      "vpaddd": 28,
+      "vextracti64x4": 1,
+      "vextracti128": 1,
+      "vpsrldq": 2,
+      "vmovd": 1,
+      "vzeroupper": 12,
+      "vpxor": 8,
+      "vmovdqu": 13,
+      "vmovq": 3,
+      "vpunpcklqdq": 2,
+      "vmovdqa": 2,
+      "jbe": 8,
+      "vmovdqu64": 3,
+      "movq": 13,
+      "cmovle": 4,
+      "jge": 2,
+      "cmovg": 15,
+      "vmovdqa64": 62,
+      "cmovns": 1,
+      "sar": 9,
+      "nopl": 3,
+      "vinserti128": 1,
+      "vpmovzxbw": 1,
+      "vpbroadcastd": 16,
+      "vpmaddwd": 16,
+      "kmovw": 3,
+      "jmp": 25,
+      "addq": 6,
+      "vpsubd": 1,
+      "vmovss": 24,
+      "vcvtdq2ps": 1,
+      "vbroadcastss": 1,
+      "vcmple_oqps": 1,
+      "vmovaps": 1,
+      "cs": 1,
+      "bt": 1,
+      "jae": 2,
+      "cmovne": 1,
+      "cmove": 1,
+      "addl": 3,
+      "jl": 1,
+      "movzbl": 1,
+      "movzwl": 1,
+      "jg": 2,
+      "subq": 1,
+      "cmpq": 3,
+      "setbe": 1,
+      "setae": 3,
+      "or": 2,
+      "seta": 1,
+      "vpermt2d": 1,
+      "vshufps": 3,
+      "vperm2f128": 1,
+      "vinsertf128": 1,
+      "vperm2i128": 2,
+      "vpshufd": 2,
+      "cltq": 1,
+      "pop": 6,
+      "ret": 1,
+      "xchg": 1
+    },
+    "backwards_branches": [
+      {
+        "op": "jne",
+        "target": "11b63",
+        "mod64": 35
+      },
+      {
+        "op": "jne",
+        "target": "11d7e",
+        "mod64": 62
+      },
+      {
+        "op": "jne",
+        "target": "11e75",
+        "mod64": 53
+      },
+      {
+        "op": "jne",
+        "target": "12378",
+        "mod64": 56
+      },
+      {
+        "op": "je",
+        "target": "12671",
+        "mod64": 49
+      },
+      {
+        "op": "jle",
+        "target": "12671",
+        "mod64": 49
+      },
+      {
+        "op": "jne",
+        "target": "12850",
+        "mod64": 16
+      },
+      {
+        "op": "jne",
+        "target": "12780",
+        "mod64": 0
+      },
+      {
+        "op": "jmp",
+        "target": "12671",
+        "mod64": 49
+      },
+      {
+        "op": "je",
+        "target": "1289d",
+        "mod64": 29
+      },
+      {
+        "op": "jae",
+        "target": "12928",
+        "mod64": 40
+      },
+      {
+        "op": "jmp",
+        "target": "1292b",
+        "mod64": 43
+      },
+      {
+        "op": "jmp",
+        "target": "12892",
+        "mod64": 18
+      },
+      {
+        "op": "jmp",
+        "target": "1289d",
+        "mod64": 29
+      },
+      {
+        "op": "jmp",
+        "target": "127ff",
+        "mod64": 63
+      },
+      {
+        "op": "jl",
+        "target": "1222e",
+        "mod64": 46
+      },
+      {
+        "op": "jmp",
+        "target": "11f4d",
+        "mod64": 13
+      },
+      {
+        "op": "jmp",
+        "target": "12892",
+        "mod64": 18
+      },
+      {
+        "op": "jmp",
+        "target": "12629",
+        "mod64": 41
+      },
+      {
+        "op": "jmp",
+        "target": "1289d",
+        "mod64": 29
+      },
+      {
+        "op": "jg",
+        "target": "11ed9",
+        "mod64": 25
+      },
+      {
+        "op": "jg",
+        "target": "12ba6",
+        "mod64": 38
+      },
+      {
+        "op": "jne",
+        "target": "12c80",
+        "mod64": 0
+      },
+      {
+        "op": "jne",
+        "target": "12b7b",
+        "mod64": 59
+      },
+      {
+        "op": "jne",
+        "target": "12edb",
+        "mod64": 27
+      },
+      {
+        "op": "jne",
+        "target": "12edb",
+        "mod64": 27
+      },
+      {
+        "op": "jne",
+        "target": "12f0c",
+        "mod64": 12
+      },
+      {
+        "op": "jmp",
+        "target": "12f24",
+        "mod64": 36
+      },
+      {
+        "op": "jne",
+        "target": "12fb0",
+        "mod64": 48
+      },
+      {
+        "op": "jmp",
+        "target": "12e95",
+        "mod64": 21
+      },
+      {
+        "op": "jle",
+        "target": "12f41",
+        "mod64": 1
+      },
+      {
+        "op": "jmp",
+        "target": "11ea0",
+        "mod64": 32
+      },
+      {
+        "op": "jmp",
+        "target": "12d5f",
+        "mod64": 31
+      },
+      {
+        "op": "jmp",
+        "target": "12ce1",
+        "mod64": 33
+      },
+      {
+        "op": "jmp",
+        "target": "11ace",
+        "mod64": 14
+      },
+      {
+        "op": "jmp",
+        "target": "11dc3",
+        "mod64": 3
+      },
+      {
+        "op": "jmp",
+        "target": "12f01",
+        "mod64": 1
+      },
+      {
+        "op": "jne",
+        "target": "130c7",
+        "mod64": 7
+      },
+      {
+        "op": "jmp",
+        "target": "130d4",
+        "mod64": 20
+      },
+      {
+        "op": "jmp",
+        "target": "130f7",
+        "mod64": 55
+      }
+    ],
+    "assembly_sha256": "5f8080b3a6ace5171d05d42a96fe2f8acf63aa4f1f1a0a4dd7698f1c4634bc95"
+  },
+  "new": {
+    "address": "0000000000011a40",
+    "instruction_count": 1151,
+    "histogram": {
+      "endbr64": 4,
+      "push": 6,
+      "mov": 322,
+      "movslq": 32,
+      "and": 7,
+      "sub": 26,
+      "xor": 13,
+      "shl": 28,
+      "shr": 6,
+      "jne": 17,
+      "test": 23,
+      "je": 21,
+      "call": 23,
+      "lea": 89,
+      "movl": 4,
+      "cmp": 68,
+      "jle": 19,
+      "vmovdqa32": 5,
+      "vmovups": 12,
+      "add": 51,
+      "vpermt2ps": 9,
+      "vcvttps2dq": 8,
+      "vpslld": 5,
+      "vpmulld": 8,
+      "vpord": 4,
+      "vmovdqu32": 7,
+      "vpaddd": 28,
+      "vextracti64x4": 1,
+      "vextracti128": 1,
+      "vpsrldq": 2,
+      "vmovd": 1,
+      "vzeroupper": 12,
+      "vpxor": 8,
+      "vmovdqu": 13,
+      "vmovq": 3,
+      "vpunpcklqdq": 2,
+      "vmovdqa": 2,
+      "jbe": 8,
+      "vmovdqu64": 3,
+      "movq": 13,
+      "cmovle": 4,
+      "jge": 2,
+      "cmovg": 15,
+      "vmovdqa64": 62,
+      "cmovns": 1,
+      "sar": 9,
+      "nopl": 3,
+      "vinserti128": 1,
+      "vpmovzxbw": 1,
+      "vpbroadcastd": 16,
+      "vpmaddwd": 16,
+      "kmovw": 3,
+      "jmp": 25,
+      "addq": 6,
+      "vpsubd": 1,
+      "vmovss": 24,
+      "vcvtdq2ps": 1,
+      "vbroadcastss": 1,
+      "vcmple_oqps": 1,
+      "vmovaps": 1,
+      "cs": 1,
+      "bt": 1,
+      "jae": 2,
+      "cmovne": 1,
+      "cmove": 1,
+      "addl": 3,
+      "jl": 1,
+      "movzbl": 1,
+      "movzwl": 1,
+      "jg": 2,
+      "subq": 1,
+      "cmpq": 3,
+      "setbe": 1,
+      "setae": 3,
+      "or": 2,
+      "seta": 1,
+      "vpermt2d": 1,
+      "vshufps": 3,
+      "vperm2f128": 1,
+      "vinsertf128": 1,
+      "vperm2i128": 2,
+      "vpshufd": 2,
+      "cltq": 1,
+      "pop": 6,
+      "ret": 1,
+      "xchg": 1
+    },
+    "backwards_branches": [
+      {
+        "op": "jne",
+        "target": "11b93",
+        "mod64": 19
+      },
+      {
+        "op": "jne",
+        "target": "11dae",
+        "mod64": 46
+      },
+      {
+        "op": "jne",
+        "target": "11ea5",
+        "mod64": 37
+      },
+      {
+        "op": "jne",
+        "target": "123a8",
+        "mod64": 40
+      },
+      {
+        "op": "je",
+        "target": "126a1",
+        "mod64": 33
+      },
+      {
+        "op": "jle",
+        "target": "126a1",
+        "mod64": 33
+      },
+      {
+        "op": "jne",
+        "target": "12880",
+        "mod64": 0
+      },
+      {
+        "op": "jne",
+        "target": "127b0",
+        "mod64": 48
+      },
+      {
+        "op": "jmp",
+        "target": "126a1",
+        "mod64": 33
+      },
+      {
+        "op": "je",
+        "target": "128cd",
+        "mod64": 13
+      },
+      {
+        "op": "jae",
+        "target": "12958",
+        "mod64": 24
+      },
+      {
+        "op": "jmp",
+        "target": "1295b",
+        "mod64": 27
+      },
+      {
+        "op": "jmp",
+        "target": "128c2",
+        "mod64": 2
+      },
+      {
+        "op": "jmp",
+        "target": "128cd",
+        "mod64": 13
+      },
+      {
+        "op": "jmp",
+        "target": "1282f",
+        "mod64": 47
+      },
+      {
+        "op": "jl",
+        "target": "1225e",
+        "mod64": 30
+      },
+      {
+        "op": "jmp",
+        "target": "11f7d",
+        "mod64": 61
+      },
+      {
+        "op": "jmp",
+        "target": "128c2",
+        "mod64": 2
+      },
+      {
+        "op": "jmp",
+        "target": "12659",
+        "mod64": 25
+      },
+      {
+        "op": "jmp",
+        "target": "128cd",
+        "mod64": 13
+      },
+      {
+        "op": "jg",
+        "target": "11f09",
+        "mod64": 9
+      },
+      {
+        "op": "jg",
+        "target": "12bd6",
+        "mod64": 22
+      },
+      {
+        "op": "jne",
+        "target": "12cb0",
+        "mod64": 48
+      },
+      {
+        "op": "jne",
+        "target": "12bab",
+        "mod64": 43
+      },
+      {
+        "op": "jne",
+        "target": "12f0b",
+        "mod64": 11
+      },
+      {
+        "op": "jne",
+        "target": "12f0b",
+        "mod64": 11
+      },
+      {
+        "op": "jne",
+        "target": "12f3c",
+        "mod64": 60
+      },
+      {
+        "op": "jmp",
+        "target": "12f54",
+        "mod64": 20
+      },
+      {
+        "op": "jne",
+        "target": "12fe0",
+        "mod64": 32
+      },
+      {
+        "op": "jmp",
+        "target": "12ec5",
+        "mod64": 5
+      },
+      {
+        "op": "jle",
+        "target": "12f71",
+        "mod64": 49
+      },
+      {
+        "op": "jmp",
+        "target": "11ed0",
+        "mod64": 16
+      },
+      {
+        "op": "jmp",
+        "target": "12d8f",
+        "mod64": 15
+      },
+      {
+        "op": "jmp",
+        "target": "12d11",
+        "mod64": 17
+      },
+      {
+        "op": "jmp",
+        "target": "11afe",
+        "mod64": 62
+      },
+      {
+        "op": "jmp",
+        "target": "11df3",
+        "mod64": 51
+      },
+      {
+        "op": "jmp",
+        "target": "12f31",
+        "mod64": 49
+      },
+      {
+        "op": "jne",
+        "target": "130f7",
+        "mod64": 55
+      },
+      {
+        "op": "jmp",
+        "target": "13104",
+        "mod64": 4
+      },
+      {
+        "op": "jmp",
+        "target": "13127",
+        "mod64": 39
+      }
+    ],
+    "assembly_sha256": "c5b851c6cbbfea80358a1eda25851ff0ada6c4923f56122c6cac29131f9630d4"
+  },
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "scope": "Same baseline source and compiler flags; old/no loop-bound guards versus new/with guards, before explicit alignment. Same function size and instruction mnemonic histogram; 48-byte placement shift."
+}

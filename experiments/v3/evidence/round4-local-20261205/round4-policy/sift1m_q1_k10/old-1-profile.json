@@ -1,0 +1,158 @@
+{
+  "payload": {
+    "schema": 2,
+    "identity": {
+      "schema": 2,
+      "layout": "compact",
+      "strategy": {
+        "name": "halving_cross_k_v1",
+        "coarse_repeats": 2,
+        "coarse_ratio": 1.1,
+        "fine_total_candidates": 3,
+        "prior_candidates": 2,
+        "source_sha256": "ca4bd9089990895fd56520555c75dd4123ae2a5d37e995874b1351312900bae5"
+      },
+      "protocol": {
+        "version": 1,
+        "repeats": 5,
+        "threshold": 1.03,
+        "split_seed": 2026122501,
+        "train_seed": 202600,
+        "validation_seed": 202700
+      },
+      "legacy": {
+        "machine": "x86_64",
+        "kernel": "6.18.33.2-microsoft-standard-WSL2",
+        "cpu": {
+          "vendor_id": "GenuineIntel",
+          "cpu family": "6",
+          "model": "198",
+          "model name": "Intel(R) Core(TM) Ultra 9 275HX",
+          "stepping": "2",
+          "microcode": "0xffffffff",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities"
+        },
+        "affinity": [
+          0
+        ],
+        "caches": [
+          {
+            "level": "1",
+            "type": "Data",
+            "size": "48K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "1",
+            "type": "Instruction",
+            "size": "64K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "2",
+            "type": "Unified",
+            "size": "3072K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "3",
+            "type": "Unified",
+            "size": "36864K",
+            "coherency_line_size": "64"
+          }
+        ],
+        "threads": 1,
+        "numpy": "2.2.6",
+        "python": [
+          3,
+          10
+        ],
+        "src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "build/libautotune.so": "81a128e83d3ee2679e5954c69b3cbdf01892716f21d835d9d307b8c6d4c7c9ba",
+        "adaptive.py": "e0b323d0e4b829dc65c8bd3fc0fb584a2c68b31f987002a5cc007778e32241cb",
+        "build": {
+          "source_sha256": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+          "flags": [
+            "-std=c++17",
+            "-O3",
+            "-mavx2",
+            "-mfma",
+            "-ffp-contract=off",
+            "-shared",
+            "-fPIC"
+          ],
+          "no_blas_faiss_symbols": true,
+          "scope": "D=128 byte-integer norm/dot identity with original fallback; extra norm array included in index construction",
+          "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+          "library_sha256": "81a128e83d3ee2679e5954c69b3cbdf01892716f21d835d9d307b8c6d4c7c9ba",
+          "candidate_modes": {
+            "200": {
+              "native": 200,
+              "block": 128
+            },
+            "201": {
+              "native": 200,
+              "block": 256
+            },
+            "202": {
+              "native": 200,
+              "block": 512
+            },
+            "203": {
+              "native": 201,
+              "block": 256
+            }
+          }
+        }
+      },
+      "sources": {
+        "integrated.py": "a233abeacb984a123f5c55f0b5ab3c6cc6d2b1ec18265d1c9f9951e6e127ebff",
+        "calibrate_integrated.py": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+        "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+        "build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179"
+      },
+      "compact_library": "49367c2cc6ff2bdce5fd44b8f9fe880c6797014be31474fe03704a86cc26252d",
+      "scope_source": "3f429ab26836b066444f29c49685a0da30dc2abf348cf3653103589a7f881f9e",
+      "validation_source": "379487572d7472cdb5c113424a69122666db8ca624b197289c956a9c6b9e78e5",
+      "oracle_source": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28"
+    },
+    "entries": {
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:1:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 1,
+        "k": 10,
+        "kind": "byte",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q1_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 6.448293
+          },
+          {
+            "7": 6.172097
+          }
+        ],
+        "validation_gains": [
+          0.9831904730655221,
+          1.0034789590420776
+        ],
+        "evidence": "/tmp/vector-v3-round4-20261205-01/round4-policy/sift1m_q1_k10/old-1/calibration/sift1m_q1_k10_validation.json"
+      }
+    },
+    "complete": true,
+    "coverage": [
+      "sift1m_q1_k10"
+    ]
+  },
+  "sha256": "956b76e79f48696f444a3e1a376a44aaff38b26c4a64c65cc66741b9b4b273eb"
+}

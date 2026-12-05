@@ -6,7 +6,7 @@ The preserved v2 3% two-batch rule and held-out validation still run afterward.
 import hashlib,json,math
 from pathlib import Path
 
-PARAMETERS={'name':'halving_cross_k_v1','coarse_repeats':2,'coarse_ratio':1.10,'fine_total_candidates':3,'prior_candidates':2}
+PARAMETERS={'name':'halving_cross_k_v2','coarse_repeats':2,'coarse_ratio':1.10,'fine_total_candidates':3,'prior_candidates':2,'small_set_policy':'all_direct_to_fine'}
 
 class Screening:
     def __init__(self,module):self.m=module;self.priors={};self.records=[]
@@ -14,7 +14,12 @@ class Screening:
     def screen(self,index,queries,nq,k,kind,splits,out,label):
         m=self.m;all_modes=m.candidates(kind,index.d,nq);key=self.key(index,kind,nq)
         inherited=self.priors.get(key)
-        if inherited is not None:
+        if len(all_modes)<=PARAMETERS['fine_total_candidates']:
+            # Screening cannot reduce a set that already fits the fine budget.
+            # Keep every applicable candidate, including on subsequent K values.
+            kept=list(all_modes)
+            record={'label':label,'all_modes':all_modes,'kept':kept,'strategy':'direct_fine','reason':'candidate_count_within_fine_budget','parameters':PARAMETERS}
+        elif inherited is not None:
             kept=[7]+[mode for mode in inherited['modes'] if mode!=7 and mode in all_modes]
             record={'label':label,'all_modes':all_modes,'kept':kept,'strategy':'cross_k','parent_label':inherited['label'],'parameters':PARAMETERS}
         else:

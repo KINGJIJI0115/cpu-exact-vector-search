@@ -66,4 +66,10 @@
 
 第三轮报告见 [ROUND3_RESULTS.md](ROUND3_RESULTS.md)。运行 `python3 experiments/v3/summarize_round3.py` 可重新核对原始记录并生成 `round3-audit.json` 和报告；图表的中位数与误差范围来自相同记录，绘图环境与技能来源见 [ROUND3_TOOLING.md](ROUND3_TOOLING.md)。
 
-组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。默认 BLAS 下的服务器大批量差距、正式双机 78 项 Faiss 确认和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。
+第四轮记录位于 `evidence/round4-local-20261205/` 与 `evidence/round4-server-20261205/`。双机 `round4-policy/` 各保存十二个随机交错的独立应用进程，`round4-small-grid/` 与 `round4-small-reuse/` 保存十项受影响配置。新旧筛选源码保存在 `policy-source-old/`、`policy-source-new/`；原生库和搜索接口哈希在计划中逐项记录。
+
+服务器 `round4-avx512-*` 是初步候选结果，`round4-final-*` 是增加整数边界保护后的复查结果，`round4-aligned-*` 是指定循环对齐后的最终原型结果。正文性能表使用最后一组。原始数据分别保留，`native-build/` 保存最终原型的生成源码与构建记录；本机 `code-layout/` 保存代码位置变化的反汇编比较。导出清单 `export.json` 逐文件记录哈希，`audit_round4.py` 验证本轮来源、结果和统计。
+
+前三轮历史审计在对应源码版本中运行，第三轮结束版本为 `91703b9`。本轮改变了校准策略身份，不用新策略源码代替历史源码进行哈希核对。第四轮结果见 [ROUND4_RESULTS.md](ROUND4_RESULTS.md)，完整方法见 [ROUND4_METHOD.md](ROUND4_METHOD.md)。
+
+组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。新候选的自动校准集成、正式双机 78 项 Faiss 确认和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。

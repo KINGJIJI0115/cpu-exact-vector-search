@@ -10,6 +10,8 @@
 
 第三轮已补齐服务器完整 26 配置，并完成双机 168 个应用流程与 30 个成本回收补测进程。见 [第三轮结果](ROUND3_RESULTS.md)、[端到端运行说明](APPLICATION_EXPERIMENT.md) 和 [工具与 AI 辅助记录](ROUND3_TOOLING.md)。`continue_application.py` 执行代表配置的启动与查询测量，`confirm_crossover.py` 补测成本回收点，`summarize_round3.py` 核对归档记录并生成报告。
 
+第四轮结果见 [少候选校准与 AVX-512 原型](ROUND4_RESULTS.md)，方法与命令见 [ROUND4_METHOD.md](ROUND4_METHOD.md)。少候选配置改为直接精测；新 AVX-512 内核复用紧凑索引，暂时通过独立实验入口验证。运行 `python3 experiments/v3/audit_round4.py` 可核对本轮证据并重新生成结果文档。
+
 ## 第一阶段工具
 
 - `blas_gate.py`：固定 Haswell 与默认 BLAS 分别用新进程运行，保存实际 threadpool 库与架构名称。重放对应机器的 v2 选择，检查数据库键和生成内核源码哈希。三个 SIFT 大批量配置，加可选 SIFT 小批量与 GloVe 控制项；每项做独立 float64 答案校验和三轮随机交错计时。属于前置摸底，不替代正式 78 项确认。
