@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "layout": "compact",
+  "strategy": "halving",
+  "configs": [
+    [
+      "sift1m",
+      1,
+      10
+    ]
+  ],
+  "full_scope": false,
+  "elapsed_seconds": 1.8860123620002014,
+  "exclusive_seconds": {
+    "compilation": 0.00272905100018761,
+    "index_and_data_load": 0.9468748790000063,
+    "oracle_validation": 0.654283521000707,
+    "candidate_training": 0.12024179599939089,
+    "independent_validation": 0.14658180299920787
+  },
+  "other_seconds": 0.015301312000701728,
+  "build": {
+    "reused": true,
+    "manifest": {
+      "inputs": {
+        "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+        "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+        "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+        "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+        "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+        "experiments/v3/integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762"
+      },
+      "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "products": {
+        "autotune_v2/build/libautotune.so": "81a128e83d3ee2679e5954c69b3cbdf01892716f21d835d9d307b8c6d4c7c9ba",
+        "autotune_v2/build/build.json": "b6daee3a5f4935ea47a40558707b15dbf4413f702d0a912174b0e2a210010c23",
+        "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "experiments/v3/build/compact.so": "49367c2cc6ff2bdce5fd44b8f9fe880c6797014be31474fe03704a86cc26252d",
+        "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+        "experiments/v3/build/build.json": "2f40484e1060f32c4f8eafa6141cf22d248c63d86600d43a4a8000f49cb46a3a"
+      }
+    }
+  },
+  "newly_calibrated": 1,
+  "reused": 0,
+  "results": [
+    {
+      "label": "sift1m_q1_k10",
+      "status": "calibrated",
+      "mode": 7,
+      "actual_layout": "compact",
+      "payload_bytes": 132000000,
+      "owned_float_bytes": 0,
+      "calibration_reference_bytes": 512000000,
+      "index_build_seconds": 0.6091105549999156
+    }
+  ],
+  "oracle_calls": [
+    {
+      "cache_hits": 1,
+      "queries": 1,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 1,
+      "queries": 1,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 1,
+      "queries": 1,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 1,
+      "queries": 1,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 1,
+      "queries": 1,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    }
+  ],
+  "source_sha256": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+  "screening_counts": {
+    "coarse": 1,
+    "cross_k": 0
+  },
+  "scope": "Common v3 driver; legacy/compact layout crossed with full/halving strategy. Reference float data retained only during calibration. Timings exclude interpreter/import startup; caller may record process wall time separately."
+}

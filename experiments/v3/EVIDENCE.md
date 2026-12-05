@@ -60,4 +60,10 @@
 
 本机第二轮另外归档 `full26/`、`full26-reuse/` 与 `combined26/`，分别对应完整组合校准、全部缓存命中和原版 v2 对照。SIFT Q128/K100 初测触发 3% 复查线，三轮固定选择复查位于 `recheck/`，初测结果保留原值。第二轮没有修改原生距离计算与 Top-K 实现。
 
-组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。端到端成本回收、完整网格扩展、双机正式 78 项 Faiss 确认和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。
+第三轮记录位于 `evidence/round3-local-20261205/` 与 `evidence/round3-server-20261205/`。服务器的 `round3-grid/` 保存完整 26 配置校准、全部选择复用和原版 v2 对照；双机 `application/` 各保存 84 个独立进程记录，`crossover/` 分别保存 18 个和 12 个成本回收补测进程。校准参考答案缓存可重建，未重复归档；应用确认使用的小型 `answers.npz` 和查询编号完整保存。
+
+本机初版应用脚本完成 39 个进程后调整慢路径测量批数；原始 `plan.json`、`steps.json`、日志和中断说明继续保留。接续脚本另写 `continuation.json` 与 `continued-steps.json`，所有已完成的数字保持原值。服务器直接采用调整后的计划。第三轮没有修改检索、索引或校准策略的核心源码。
+
+第三轮报告见 [ROUND3_RESULTS.md](ROUND3_RESULTS.md)。运行 `python3 experiments/v3/summarize_round3.py` 可重新核对原始记录并生成 `round3-audit.json` 和报告；图表的中位数与误差范围来自相同记录，绘图环境与技能来源见 [ROUND3_TOOLING.md](ROUND3_TOOLING.md)。
+
+组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。默认 BLAS 下的服务器大批量差距、正式双机 78 项 Faiss 确认和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。

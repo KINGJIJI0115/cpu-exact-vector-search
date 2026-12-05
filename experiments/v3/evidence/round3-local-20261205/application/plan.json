@@ -1,0 +1,106 @@
+{
+  "configs": [
+    [
+      "sift1m",
+      1,
+      10
+    ],
+    [
+      "sift1m",
+      128,
+      100
+    ],
+    [
+      "glove25",
+      8,
+      10
+    ]
+  ],
+  "repeats": 3,
+  "checkpoints": "1,10,100",
+  "source_hashes": {
+    "application_worker.py": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+    "run_application_e2e.py": "8d414e1de09bf64032b10d5a4ff858f38fa6df6320ebcdefe10be7500c2adcf1",
+    "integrated.py": "a233abeacb984a123f5c55f0b5ab3c6cc6d2b1ec18265d1c9f9951e6e127ebff",
+    "calibrate_integrated.py": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+    "halving_policy.py": "ca4bd9089990895fd56520555c75dd4123ae2a5d37e995874b1351312900bae5",
+    "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+    "integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762"
+  },
+  "host": {
+    "machine": "x86_64",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "cpu": {
+      "vendor_id": "GenuineIntel",
+      "cpu family": "6",
+      "model": "198",
+      "model name": "Intel(R) Core(TM) Ultra 9 275HX",
+      "stepping": "2",
+      "microcode": "0xffffffff",
+      "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities"
+    },
+    "affinity": [
+      0
+    ],
+    "caches": [
+      {
+        "level": "1",
+        "type": "Data",
+        "size": "48K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "1",
+        "type": "Instruction",
+        "size": "64K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "2",
+        "type": "Unified",
+        "size": "3072K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "3",
+        "type": "Unified",
+        "size": "36864K",
+        "coherency_line_size": "64"
+      }
+    ],
+    "threads": 1,
+    "numpy": "2.2.6",
+    "python": [
+      3,
+      10
+    ]
+  },
+  "build": {
+    "reused": true,
+    "manifest": {
+      "inputs": {
+        "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+        "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+        "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+        "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+        "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+        "experiments/v3/integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762"
+      },
+      "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "products": {
+        "autotune_v2/build/libautotune.so": "81a128e83d3ee2679e5954c69b3cbdf01892716f21d835d9d307b8c6d4c7c9ba",
+        "autotune_v2/build/build.json": "b6daee3a5f4935ea47a40558707b15dbf4413f702d0a912174b0e2a210010c23",
+        "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "experiments/v3/build/compact.so": "49367c2cc6ff2bdce5fd44b8f9fe880c6797014be31474fe03704a86cc26252d",
+        "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+        "experiments/v3/build/build.json": "2f40484e1060f32c4f8eafa6141cf22d248c63d86600d43a4a8000f49cb46a3a"
+      }
+    }
+  },
+  "smoke": false,
+  "seed": 2026120503,
+  "cold_scope": "SIFT Q1/K10 only, 3 fresh empty answer caches per A/D; installed deps/builds and OS caches retained",
+  "protocol": "A=legacy/full and D=compact/halving common driver. Fresh choice with warm answers followed by reuse in new process. Faiss default automatic, forced direct, forced BLAS, exact SQ8; forced Haswell BLAS is a separate process. Historical confirmation batches 0/1/2, no training overlap. All measurements retained."
+}

@@ -1,0 +1,61 @@
+{
+  "source_sha256": "816802e8fd0215846f16845c476852a4557c78e7bc38dd13f7dcfbd1dce5ea3f",
+  "original_plan_sha256": "1ae3bbefa886fd775038421e248f7490bf651339d320cf42fe61e586ac575114",
+  "reason": "Bound repeatedly slow large-Q reference paths based on archived gate results and observed runtime; retain all completed records, compare only common measured request counts.",
+  "large_q_short_methods": [
+    "faiss_flat",
+    "faiss_direct",
+    "faiss_sq8"
+  ],
+  "short_checkpoints": [
+    1,
+    10
+  ],
+  "other_checkpoints": [
+    1,
+    10,
+    100
+  ],
+  "already_completed": [
+    "sift1m_q128_k100/A-Haswell-0-reuse/SUCCESS.json",
+    "sift1m_q128_k100/A-Haswell-0-warm_answers/SUCCESS.json",
+    "sift1m_q128_k100/D-Haswell-0-reuse/SUCCESS.json",
+    "sift1m_q128_k100/D-Haswell-0-warm_answers/SUCCESS.json",
+    "sift1m_q128_k100/faiss_blas-Haswell-0-reuse/SUCCESS.json",
+    "sift1m_q128_k100/faiss_blas-default-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-0-cold_answers/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-0-warm_answers/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-1-cold_answers/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-1-warm_answers/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-2-cold_answers/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-2-reuse/SUCCESS.json",
+    "sift1m_q1_k10/A-Haswell-2-warm_answers/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-0-cold_answers/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-0-warm_answers/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-1-cold_answers/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-1-warm_answers/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-2-cold_answers/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-2-reuse/SUCCESS.json",
+    "sift1m_q1_k10/D-Haswell-2-warm_answers/SUCCESS.json",
+    "sift1m_q1_k10/faiss_blas-Haswell-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_blas-Haswell-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_blas-Haswell-2-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_blas-default-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_blas-default-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_blas-default-2-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_direct-default-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_direct-default-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_direct-default-2-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_flat-default-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_flat-default-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_flat-default-2-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_sq8-default-0-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_sq8-default-1-reuse/SUCCESS.json",
+    "sift1m_q1_k10/faiss_sq8-default-2-reuse/SUCCESS.json"
+  ],
+  "original_steps_sha256": "c56a6fc013d22eed6ce6b402d5fa1b03e6b23a3a05e0c40f849df18dcc90d6c8"
+}

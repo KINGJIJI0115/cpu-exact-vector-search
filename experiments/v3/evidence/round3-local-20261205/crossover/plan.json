@@ -1,0 +1,61 @@
+{
+  "source_sha256": "5e3a588bd061174269587d576a6b11433b34845eb8f600eca1118c298eca2897",
+  "worker_sha256": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+  "summary_source_sha256": "2aa875f8223453085ded52b7f1fe430c6ceb646aba59ba030f81920973070ae1",
+  "prior_plan_sha256": "1ae3bbefa886fd775038421e248f7490bf651339d320cf42fe61e586ac575114",
+  "cases": [
+    {
+      "label": "sift1m_q1_k10",
+      "state": "warm_answers",
+      "reference": "faiss_sq8",
+      "reference_blas": "default",
+      "extra_ready_seconds": 1.847923824,
+      "per_batch_saving_seconds": 0.005179838077777778,
+      "estimated_recovery_batches": 357,
+      "measured100_gain": 0.5899337578349308,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path.",
+      "skipped_reason": null,
+      "checkpoints": [
+        1,
+        267,
+        447
+      ]
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "default",
+      "extra_ready_seconds": 22.603860983999997,
+      "per_batch_saving_seconds": 0.4693035229888889,
+      "estimated_recovery_batches": 49,
+      "measured100_gain": 1.6029617043775186,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path.",
+      "skipped_reason": null,
+      "checkpoints": [
+        1,
+        36,
+        62
+      ]
+    },
+    {
+      "label": "glove25_q8_k10",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "default",
+      "extra_ready_seconds": 0.9217279719999999,
+      "per_batch_saving_seconds": 0.025770203133333336,
+      "estimated_recovery_batches": 36,
+      "measured100_gain": 1.897353580008734,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path.",
+      "skipped_reason": null,
+      "checkpoints": [
+        1,
+        27,
+        45
+      ]
+    }
+  ],
+  "repeats": 3,
+  "protocol": "All positive first-use recovery estimates within a fixed budget; measure 0.75x and 1.25x estimate, 3 independent paired processes. D recalibrates only on the unchanged training split, then confirms on unchanged held-out stream. Comparison does not modify production profiles."
+}

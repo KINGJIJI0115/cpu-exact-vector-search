@@ -1,0 +1,61 @@
+[
+  {
+    "label": "full26",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/experiments/v3/calibrate_integrated.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--profile",
+      "round3-grid/full26-profile.json",
+      "--oracle-cache",
+      "autotune_v2/.oracle_cache",
+      "--cpu",
+      "19",
+      "--out",
+      "round3-grid/full26"
+    ],
+    "seconds": 726.3257145099342,
+    "returncode": 0
+  },
+  {
+    "label": "full26-reuse",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/experiments/v3/calibrate_integrated.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--profile",
+      "round3-grid/full26-profile.json",
+      "--oracle-cache",
+      "autotune_v2/.oracle_cache",
+      "--cpu",
+      "19",
+      "--out",
+      "round3-grid/full26-reuse"
+    ],
+    "seconds": 3.898785227909684,
+    "returncode": 0
+  },
+  {
+    "label": "combined26",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/experiments/v3/compare_combined26.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--original",
+      "cost-profile-full26.json",
+      "--combined",
+      "round3-grid/full26-profile.json",
+      "--cache",
+      "autotune_v2/.oracle_cache",
+      "--cpu",
+      "19",
+      "--out",
+      "round3-grid/combined26"
+    ],
+    "seconds": 215.50042025372386,
+    "returncode": 0
+  }
+]

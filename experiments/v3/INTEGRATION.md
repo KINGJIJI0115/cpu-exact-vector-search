@@ -104,6 +104,6 @@ python3 experiments/v3/check_selection_lifecycle.py \
 
 `compare_shared.py` 对每份选择文件先核对各自的机器、构建、布局和策略身份，再在相同实际布局的索引上重放选择。它只进行比较，不改变校准结果。`check_selection_lifecycle.py` 实际运行按需准备，检查已有项复用、增量补充、查询文件变化和损坏恢复；修改测试仅发生在独立的查询文件副本中。
 
-本机完整 26 配置的组合版入口已额外完成一次校准、完全复用和原版 v2 对照。结果见 [ROUND2_RESULTS.md](ROUND2_RESULTS.md)。
+双机完整 26 配置的组合版入口均已完成校准、完全复用和原版 v2 对照。本机结果见 [ROUND2_RESULTS.md](ROUND2_RESULTS.md)，服务器结果及双机应用端到端测量见 [ROUND3_RESULTS.md](ROUND3_RESULTS.md)。
 
 补充：四组实验复用已经检查的编译产物，构建准备时间单列；校准计时与整个子进程耗时分别记录。“全新答案缓存”指独立空的参考答案缓存目录，不代表清空操作系统文件缓存。当前课程根目录的一键复现入口仍是 v2，组合版通过本文中的显式入口运行。

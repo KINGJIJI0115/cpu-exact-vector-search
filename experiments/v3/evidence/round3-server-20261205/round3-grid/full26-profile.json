@@ -1,0 +1,1038 @@
+{
+  "payload": {
+    "schema": 2,
+    "identity": {
+      "schema": 2,
+      "layout": "compact",
+      "strategy": {
+        "name": "halving_cross_k_v1",
+        "coarse_repeats": 2,
+        "coarse_ratio": 1.1,
+        "fine_total_candidates": 3,
+        "prior_candidates": 2,
+        "source_sha256": "ca4bd9089990895fd56520555c75dd4123ae2a5d37e995874b1351312900bae5"
+      },
+      "protocol": {
+        "version": 1,
+        "repeats": 5,
+        "threshold": 1.03,
+        "split_seed": 2026122501,
+        "train_seed": 202600,
+        "validation_seed": 202700
+      },
+      "legacy": {
+        "machine": "x86_64",
+        "kernel": "5.19.0-32-generic",
+        "cpu": {
+          "vendor_id": "GenuineIntel",
+          "cpu family": "6",
+          "model": "85",
+          "model name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+          "stepping": "4",
+          "microcode": "0x2006e05",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single pti intel_ppin ssbd mba ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts pku ospke md_clear flush_l1d arch_capabilities"
+        },
+        "affinity": [
+          19
+        ],
+        "caches": [
+          {
+            "level": "1",
+            "type": "Data",
+            "size": "32K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "1",
+            "type": "Instruction",
+            "size": "32K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "2",
+            "type": "Unified",
+            "size": "1024K",
+            "coherency_line_size": "64"
+          },
+          {
+            "level": "3",
+            "type": "Unified",
+            "size": "28160K",
+            "coherency_line_size": "64"
+          }
+        ],
+        "threads": 1,
+        "numpy": "2.2.6",
+        "python": [
+          3,
+          10
+        ],
+        "src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "build/libautotune.so": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+        "adaptive.py": "e0b323d0e4b829dc65c8bd3fc0fb584a2c68b31f987002a5cc007778e32241cb",
+        "build": {
+          "source_sha256": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+          "flags": [
+            "-std=c++17",
+            "-O3",
+            "-mavx2",
+            "-mfma",
+            "-ffp-contract=off",
+            "-shared",
+            "-fPIC"
+          ],
+          "no_blas_faiss_symbols": true,
+          "scope": "D=128 byte-integer norm/dot identity with original fallback; extra norm array included in index construction",
+          "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+          "library_sha256": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+          "candidate_modes": {
+            "200": {
+              "native": 200,
+              "block": 128
+            },
+            "201": {
+              "native": 200,
+              "block": 256
+            },
+            "202": {
+              "native": 200,
+              "block": 512
+            },
+            "203": {
+              "native": 201,
+              "block": 256
+            }
+          }
+        }
+      },
+      "sources": {
+        "integrated.py": "a233abeacb984a123f5c55f0b5ab3c6cc6d2b1ec18265d1c9f9951e6e127ebff",
+        "calibrate_integrated.py": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+        "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+        "build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179"
+      },
+      "compact_library": "fdcf46985b6addb71a0129835ca735fd6755e202e611a569251904b1ec76ffa1",
+      "scope_source": "3f429ab26836b066444f29c49685a0da30dc2abf348cf3653103589a7f881f9e",
+      "validation_source": "379487572d7472cdb5c113424a69122666db8ca624b197289c956a9c6b9e78e5",
+      "oracle_source": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28"
+    },
+    "entries": {
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:1:10:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 1,
+        "k": 10,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q1_k10",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 8.941187
+          },
+          {
+            "7": 8.925982
+          }
+        ],
+        "validation_gains": [
+          0.9964857544446306,
+          1.0113395214721939
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q1_k10_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:1:100:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 1,
+        "k": 100,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q1_k100",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 9.132283
+          },
+          {
+            "7": 9.090687
+          }
+        ],
+        "validation_gains": [
+          0.9972645160191083,
+          1.0015673760419177
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q1_k100_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:8:10:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 8,
+        "k": 10,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q8_k10",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 25.292424
+          },
+          {
+            "7": 25.525341
+          }
+        ],
+        "validation_gains": [
+          1.0109097812430554,
+          1.0011386882861806
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q8_k10_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:8:100:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 8,
+        "k": 100,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q8_k100",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 26.959284
+          },
+          {
+            "7": 27.098792
+          }
+        ],
+        "validation_gains": [
+          1.011158637528075,
+          1.0072208723165952
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q8_k100_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:32:10:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 32,
+        "k": 10,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q32_k10",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 87.824569
+          },
+          {
+            "7": 88.165889
+          }
+        ],
+        "validation_gains": [
+          0.9990422930544803,
+          0.9976509064549623
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q32_k10_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:32:100:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 32,
+        "k": 100,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q32_k100",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 93.169399
+          },
+          {
+            "7": 93.392216
+          }
+        ],
+        "validation_gains": [
+          1.0012321128489294,
+          1.0032068040749333
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q32_k100_validation.json"
+      },
+      "legacy:5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25:1183514:25:128:10:float": {
+        "layout": "legacy",
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 128,
+        "k": 10,
+        "kind": "float",
+        "mode": 7,
+        "block": 256,
+        "validated": true,
+        "label": "glove25_q128_k10",
+        "query_file_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087",
+        "trained_modes": [
+          7
+        ],
+        "training_medians": [
+          {
+            "7": 336.604498
+          },
+          {
+            "7": 336.445283
+          }
+        ],
+        "validation_gains": [
+          0.9995043170179198,
+          1.0074949381368525
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/glove25_q128_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:1:1:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 1,
+        "k": 1,
+        "kind": "byte",
+        "mode": 100,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q1_k1",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100
+        ],
+        "training_medians": [
+          {
+            "7": 14.547388,
+            "100": 11.461724
+          },
+          {
+            "7": 14.106135,
+            "100": 11.411335
+          }
+        ],
+        "validation_gains": [
+          1.256816889363958,
+          1.2640411250818544
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q1_k1_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:1:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 1,
+        "k": 10,
+        "kind": "byte",
+        "mode": 100,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q1_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100
+        ],
+        "training_medians": [
+          {
+            "7": 14.345752,
+            "100": 11.498696
+          },
+          {
+            "7": 14.514692,
+            "100": 11.446714
+          }
+        ],
+        "validation_gains": [
+          1.2527098686048785,
+          1.2560912612547528
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q1_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:1:100:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 1,
+        "k": 100,
+        "kind": "byte",
+        "mode": 100,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q1_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100
+        ],
+        "training_medians": [
+          {
+            "7": 14.44937,
+            "100": 11.554774
+          },
+          {
+            "7": 14.688389,
+            "100": 11.61823
+          }
+        ],
+        "validation_gains": [
+          1.2594611391797803,
+          1.2445475953654526
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q1_k100_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:2:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 2,
+        "k": 10,
+        "kind": "byte",
+        "mode": 100,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q2_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100,
+          101
+        ],
+        "training_medians": [
+          {
+            "7": 19.588342,
+            "100": 18.59298,
+            "101": 20.37918
+          },
+          {
+            "7": 19.647635,
+            "100": 18.523866,
+            "101": 20.524911
+          }
+        ],
+        "validation_gains": [
+          1.0685056971980813,
+          1.0556111175395497
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q2_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:4:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 4,
+        "k": 10,
+        "kind": "byte",
+        "mode": 100,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q4_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          100,
+          110
+        ],
+        "training_medians": [
+          {
+            "7": 33.962021,
+            "100": 32.322854,
+            "110": 34.07283
+          },
+          {
+            "7": 34.569377,
+            "100": 32.446995,
+            "110": 34.013739
+          }
+        ],
+        "validation_gains": [
+          1.0454441860542114,
+          1.0460078666866253
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q4_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:8:1:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 8,
+        "k": 1,
+        "kind": "byte",
+        "mode": 201,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q8_k1",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          201,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 57.950505,
+            "201": 49.69817,
+            "202": 50.093788
+          },
+          {
+            "7": 58.033393,
+            "201": 49.036033,
+            "202": 49.260963
+          }
+        ],
+        "validation_gains": [
+          1.1530989999503776,
+          1.1602439851977857
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q8_k1_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:8:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 8,
+        "k": 10,
+        "kind": "byte",
+        "mode": 201,
+        "block": 256,
+        "validated": true,
+        "label": "sift1m_q8_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          201,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 57.719857,
+            "201": 50.057657,
+            "202": 49.671366
+          },
+          {
+            "7": 58.115829,
+            "201": 47.864769,
+            "202": 49.756762
+          }
+        ],
+        "validation_gains": [
+          1.1791009069670462,
+          1.158457150364386
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q8_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:8:100:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 8,
+        "k": 100,
+        "kind": "byte",
+        "mode": 202,
+        "block": 512,
+        "validated": true,
+        "label": "sift1m_q8_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          201,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 60.048549,
+            "201": 51.677427,
+            "202": 51.326953
+          },
+          {
+            "7": 59.839746,
+            "201": 51.893756,
+            "202": 51.897275
+          }
+        ],
+        "validation_gains": [
+          1.1797254510442488,
+          1.1809119234557253
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q8_k100_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:32:1:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 32,
+        "k": 1,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q32_k1",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 211.72303,
+            "200": 172.726647,
+            "202": 179.769709
+          },
+          {
+            "7": 210.863023,
+            "200": 174.125473,
+            "202": 176.052755
+          }
+        ],
+        "validation_gains": [
+          1.2269917793280538,
+          1.2116532142003045
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q32_k1_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:32:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 32,
+        "k": 10,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q32_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 209.648694,
+            "200": 174.397592,
+            "202": 176.046415
+          },
+          {
+            "7": 212.612947,
+            "200": 174.04944,
+            "202": 181.345935
+          }
+        ],
+        "validation_gains": [
+          1.1868292875329711,
+          1.2172829182565115
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q32_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:32:100:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 32,
+        "k": 100,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q32_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 217.121756,
+            "200": 180.232182,
+            "202": 179.717683
+          },
+          {
+            "7": 218.082284,
+            "200": 179.842944,
+            "202": 183.469969
+          }
+        ],
+        "validation_gains": [
+          1.2100717278663593,
+          1.20315957022748
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q32_k100_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:32:1000:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 32,
+        "k": 1000,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q32_k1000",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          202
+        ],
+        "training_medians": [
+          {
+            "7": 266.354404,
+            "200": 231.95024,
+            "202": 234.195237
+          },
+          {
+            "7": 264.707781,
+            "200": 230.694278,
+            "202": 236.730164
+          }
+        ],
+        "validation_gains": [
+          1.163323122181618,
+          1.16864875097263
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q32_k1000_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:128:1:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 1,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q128_k1",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 819.922132,
+            "200": 666.096802,
+            "201": 680.547943
+          },
+          {
+            "7": 820.435075,
+            "200": 668.469956,
+            "201": 685.617197
+          }
+        ],
+        "validation_gains": [
+          1.2345265097169003,
+          1.2247975499763264
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q128_k1_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:128:5:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 5,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q128_k5",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 816.669409,
+            "200": 669.533873,
+            "201": 687.832025
+          },
+          {
+            "7": 816.675789,
+            "200": 668.772412,
+            "201": 686.31026
+          }
+        ],
+        "validation_gains": [
+          1.2358242163601185,
+          1.2287237030347333
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q128_k5_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:128:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 10,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q128_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 823.971205,
+            "200": 673.607231,
+            "201": 688.224366
+          },
+          {
+            "7": 822.97652,
+            "200": 671.19675,
+            "201": 686.730189
+          }
+        ],
+        "validation_gains": [
+          1.2390774372043987,
+          1.2340839190238795
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q128_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:128:50:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 50,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q128_k50",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 838.338951,
+            "200": 682.072268,
+            "201": 707.26123
+          },
+          {
+            "7": 831.559226,
+            "200": 678.087464,
+            "201": 696.954876
+          }
+        ],
+        "validation_gains": [
+          1.2216181995482582,
+          1.219301224759243
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q128_k50_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:128:100:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 100,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q128_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 840.402268,
+            "200": 689.922435,
+            "201": 707.99959
+          },
+          {
+            "7": 842.280938,
+            "200": 692.526667,
+            "201": 709.955222
+          }
+        ],
+        "validation_gains": [
+          1.2281215302582944,
+          1.2201470491725612
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q128_k100_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:256:10:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 256,
+        "k": 10,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q256_k10",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 1624.881386,
+            "200": 1321.453746,
+            "201": 1364.152841
+          },
+          {
+            "7": 1624.137062,
+            "200": 1323.347256,
+            "201": 1356.809968
+          }
+        ],
+        "validation_gains": [
+          1.234322892679132,
+          1.2363343424652344
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q256_k10_validation.json"
+      },
+      "compact:c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6:1000000:128:256:100:byte": {
+        "layout": "compact",
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 256,
+        "k": 100,
+        "kind": "byte",
+        "mode": 200,
+        "block": 128,
+        "validated": true,
+        "label": "sift1m_q256_k100",
+        "query_file_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f",
+        "trained_modes": [
+          7,
+          200,
+          201
+        ],
+        "training_medians": [
+          {
+            "7": 1666.429881,
+            "200": 1362.910353,
+            "201": 1402.716175
+          },
+          {
+            "7": 1672.721921,
+            "200": 1364.161206,
+            "201": 1405.279508
+          }
+        ],
+        "validation_gains": [
+          1.2264507534419042,
+          1.2247894868728813
+        ],
+        "evidence": "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/round3-grid/full26/sift1m_q256_k100_validation.json"
+      }
+    },
+    "complete": true,
+    "coverage": [
+      "glove25_q128_k10",
+      "glove25_q1_k10",
+      "glove25_q1_k100",
+      "glove25_q32_k10",
+      "glove25_q32_k100",
+      "glove25_q8_k10",
+      "glove25_q8_k100",
+      "sift1m_q128_k1",
+      "sift1m_q128_k10",
+      "sift1m_q128_k100",
+      "sift1m_q128_k5",
+      "sift1m_q128_k50",
+      "sift1m_q1_k1",
+      "sift1m_q1_k10",
+      "sift1m_q1_k100",
+      "sift1m_q256_k10",
+      "sift1m_q256_k100",
+      "sift1m_q2_k10",
+      "sift1m_q32_k1",
+      "sift1m_q32_k10",
+      "sift1m_q32_k100",
+      "sift1m_q32_k1000",
+      "sift1m_q4_k10",
+      "sift1m_q8_k1",
+      "sift1m_q8_k10",
+      "sift1m_q8_k100"
+    ]
+  },
+  "sha256": "0127b3e16f79f9bbd58d9a9b0d593886dd4a95fdd974eb0c5e3a5eca3969c560"
+}

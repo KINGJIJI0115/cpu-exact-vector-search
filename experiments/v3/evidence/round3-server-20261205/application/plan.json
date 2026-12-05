@@ -1,0 +1,106 @@
+{
+  "configs": [
+    [
+      "sift1m",
+      1,
+      10
+    ],
+    [
+      "sift1m",
+      128,
+      100
+    ],
+    [
+      "glove25",
+      8,
+      10
+    ]
+  ],
+  "repeats": 3,
+  "checkpoints": "1,10,100",
+  "source_hashes": {
+    "application_worker.py": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+    "run_application_e2e.py": "8d414e1de09bf64032b10d5a4ff858f38fa6df6320ebcdefe10be7500c2adcf1",
+    "integrated.py": "a233abeacb984a123f5c55f0b5ab3c6cc6d2b1ec18265d1c9f9951e6e127ebff",
+    "calibrate_integrated.py": "bb6e339dd319c8a37cec531f373ef47c76c48d9346c8934be14e6c21201adf89",
+    "halving_policy.py": "ca4bd9089990895fd56520555c75dd4123ae2a5d37e995874b1351312900bae5",
+    "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+    "integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762"
+  },
+  "host": {
+    "machine": "x86_64",
+    "kernel": "5.19.0-32-generic",
+    "cpu": {
+      "vendor_id": "GenuineIntel",
+      "cpu family": "6",
+      "model": "85",
+      "model name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+      "stepping": "4",
+      "microcode": "0x2006e05",
+      "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single pti intel_ppin ssbd mba ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts pku ospke md_clear flush_l1d arch_capabilities"
+    },
+    "affinity": [
+      19
+    ],
+    "caches": [
+      {
+        "level": "1",
+        "type": "Data",
+        "size": "32K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "1",
+        "type": "Instruction",
+        "size": "32K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "2",
+        "type": "Unified",
+        "size": "1024K",
+        "coherency_line_size": "64"
+      },
+      {
+        "level": "3",
+        "type": "Unified",
+        "size": "28160K",
+        "coherency_line_size": "64"
+      }
+    ],
+    "threads": 1,
+    "numpy": "2.2.6",
+    "python": [
+      3,
+      10
+    ]
+  },
+  "build": {
+    "reused": true,
+    "manifest": {
+      "inputs": {
+        "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+        "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+        "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+        "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+        "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+        "experiments/v3/integrated_build.py": "fda9eab408504a5ba9c15a9f6329878983feabf5bfd2fd32b47c231f120dc762"
+      },
+      "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "products": {
+        "autotune_v2/build/libautotune.so": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+        "autotune_v2/build/build.json": "96f8dce548a00aed126a7123a9d7eb306ab907da848acb710c0b28fb70d641fc",
+        "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+        "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+        "experiments/v3/build/compact.so": "fdcf46985b6addb71a0129835ca735fd6755e202e611a569251904b1ec76ffa1",
+        "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+        "experiments/v3/build/build.json": "af1017af03f81436447d1f0ec2cdc14b99eb2783eed10b57c8cff3090b5fa5ca"
+      }
+    }
+  },
+  "smoke": false,
+  "seed": 2026120503,
+  "cold_scope": "SIFT Q1/K10; three independent empty oracle caches for each custom arm",
+  "protocol": "Independent processes, one CPU, single-threaded libraries; see continuation.json for per-method request budgets."
+}

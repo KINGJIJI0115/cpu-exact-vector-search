@@ -1,0 +1,147 @@
+{
+  "label": "sift1m_q4_k10",
+  "all_modes": [
+    7,
+    100,
+    110,
+    101,
+    111,
+    102
+  ],
+  "kept": [
+    7,
+    100,
+    110
+  ],
+  "strategy": "coarse",
+  "coarse": {
+    "raw": [
+      {
+        "repeat": 0,
+        "method": 111,
+        "ms": 40.072331
+      },
+      {
+        "repeat": 0,
+        "method": 102,
+        "ms": 32.887505
+      },
+      {
+        "repeat": 0,
+        "method": 110,
+        "ms": 32.259226
+      },
+      {
+        "repeat": 0,
+        "method": 101,
+        "ms": 38.446146
+      },
+      {
+        "repeat": 0,
+        "method": 100,
+        "ms": 32.301548
+      },
+      {
+        "repeat": 0,
+        "method": 7,
+        "ms": 34.808316
+      },
+      {
+        "repeat": 1,
+        "method": 111,
+        "ms": 40.499385
+      },
+      {
+        "repeat": 1,
+        "method": 110,
+        "ms": 34.091243
+      },
+      {
+        "repeat": 1,
+        "method": 102,
+        "ms": 34.446824
+      },
+      {
+        "repeat": 1,
+        "method": 100,
+        "ms": 32.584561
+      },
+      {
+        "repeat": 1,
+        "method": 7,
+        "ms": 33.960613
+      },
+      {
+        "repeat": 1,
+        "method": 101,
+        "ms": 40.063497
+      }
+    ],
+    "medians": {
+      "7": 34.3844645,
+      "100": 32.4430545,
+      "110": 33.1752345,
+      "101": 39.2548215,
+      "111": 40.285858,
+      "102": 33.6671645
+    },
+    "validation": {
+      "7": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "100": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "110": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "101": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "111": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "102": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      }
+    }
+  },
+  "oracle": {
+    "cache_hits": 4,
+    "queries": 4,
+    "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "query_indices": [
+    5836,
+    217,
+    421,
+    208
+  ],
+  "parameters": {
+    "name": "halving_cross_k_v1",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2
+  }
+}

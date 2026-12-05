@@ -1,0 +1,71 @@
+{
+  "label": "sift1m_q1_k10",
+  "all_modes": [
+    7,
+    100
+  ],
+  "kept": [
+    7,
+    100
+  ],
+  "strategy": "coarse",
+  "coarse": {
+    "raw": [
+      {
+        "repeat": 0,
+        "method": 100,
+        "ms": 11.494258
+      },
+      {
+        "repeat": 0,
+        "method": 7,
+        "ms": 14.555586
+      },
+      {
+        "repeat": 1,
+        "method": 100,
+        "ms": 11.46946
+      },
+      {
+        "repeat": 1,
+        "method": 7,
+        "ms": 14.219439
+      }
+    ],
+    "medians": {
+      "7": 14.3875125,
+      "100": 11.481859
+    },
+    "validation": {
+      "7": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "100": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      }
+    }
+  },
+  "oracle": {
+    "cache_hits": 1,
+    "queries": 1,
+    "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "query_indices": [
+    5836
+  ],
+  "parameters": {
+    "name": "halving_cross_k_v1",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2
+  }
+}

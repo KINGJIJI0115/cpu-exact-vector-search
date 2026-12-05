@@ -1,0 +1,1282 @@
+{
+  "status": "passed",
+  "workers": 84,
+  "summary": [
+    {
+      "label": "sift1m_q1_k10",
+      "method": "faiss_sq8",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.27994966,
+      "stages_seconds": {
+        "process_startup": 0.036152744,
+        "explicit_preparation": 3.58e-07,
+        "imports": 0.107271172,
+        "input_load": 0.394847182,
+        "index_build_and_choice_load": 0.730523494,
+        "input_release": 0.007671249
+      },
+      "total_seconds": {
+        "1": 1.294952523,
+        "10": 1.427104246,
+        "100": 2.749720019
+      },
+      "steady_batch_seconds": 0.014646613533333333,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        2.725543453,
+        2.750171085
+      ],
+      "rss_mib": 168.44140625
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "faiss_blas",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.105416455,
+      "stages_seconds": {
+        "process_startup": 0.035898419,
+        "explicit_preparation": 3.09e-07,
+        "imports": 0.110749298,
+        "input_load": 0.39365027,
+        "index_build_and_choice_load": 0.554008687,
+        "input_release": 0.007165365
+      },
+      "total_seconds": {
+        "1": 1.300296077,
+        "10": 2.838582496,
+        "100": 18.140873826
+      },
+      "steady_batch_seconds": 0.1700042651111111,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        18.077920649,
+        18.151508843
+      ],
+      "rss_mib": 541.578125
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "faiss_blas",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 1.097074425,
+      "stages_seconds": {
+        "process_startup": 0.036215478,
+        "explicit_preparation": 3.55e-07,
+        "imports": 0.106347583,
+        "input_load": 0.393938901,
+        "index_build_and_choice_load": 0.552878625,
+        "input_release": 0.007198026
+      },
+      "total_seconds": {
+        "1": 1.245578034,
+        "10": 2.544613834,
+        "100": 15.477815281
+      },
+      "steady_batch_seconds": 0.14369049911111112,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        14.076991936,
+        15.554421366
+      ],
+      "rss_mib": 541.59765625
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "faiss_direct",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.0988142,
+      "stages_seconds": {
+        "process_startup": 0.036042222,
+        "explicit_preparation": 3.34e-07,
+        "imports": 0.105467586,
+        "input_load": 0.395993948,
+        "index_build_and_choice_load": 0.553745811,
+        "input_release": 0.007213956
+      },
+      "total_seconds": {
+        "1": 1.140504281,
+        "10": 1.516770234,
+        "100": 5.256645249
+      },
+      "steady_batch_seconds": 0.04159382911111111,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        5.256503453,
+        5.276349563
+      ],
+      "rss_mib": 533.9609375
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "A",
+      "state": "warm_answers",
+      "blas": "Haswell",
+      "ready_seconds": 13.719406182,
+      "stages_seconds": {
+        "process_startup": 0.036077539,
+        "explicit_preparation": 9.936059025,
+        "imports": 0.07099179,
+        "input_load": 0.411105722,
+        "index_build_and_choice_load": 3.265446842,
+        "input_release": 0.005678765
+      },
+      "total_seconds": {
+        "1": 13.731150971,
+        "10": 13.834582637,
+        "100": 14.860301043
+      },
+      "steady_batch_seconds": 0.011392579966666667,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        100,
+        100,
+        100
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        14.797219148,
+        14.99298506
+      ],
+      "rss_mib": 1135.37109375
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "A",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 3.787090537,
+      "stages_seconds": {
+        "process_startup": 0.036092139,
+        "explicit_preparation": 5.45e-07,
+        "imports": 0.069887551,
+        "input_load": 0.414641395,
+        "index_build_and_choice_load": 3.261961208,
+        "input_release": 0.005668931
+      },
+      "total_seconds": {
+        "1": 3.798734653,
+        "10": 3.902680608,
+        "100": 4.931647963
+      },
+      "steady_batch_seconds": 0.011391183911111111,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        100,
+        100,
+        100
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        4.918701713,
+        4.947313432
+      ],
+      "rss_mib": 1135.6015625
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "faiss_flat",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.101933156,
+      "stages_seconds": {
+        "process_startup": 0.035988503,
+        "explicit_preparation": 3.64e-07,
+        "imports": 0.105780073,
+        "input_load": 0.395206565,
+        "index_build_and_choice_load": 0.555805027,
+        "input_release": 0.007218427
+      },
+      "total_seconds": {
+        "1": 1.144225807,
+        "10": 1.520786613,
+        "100": 5.268802261
+      },
+      "steady_batch_seconds": 0.04161953604444445,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        5.251312545,
+        5.279597054
+      ],
+      "rss_mib": 533.8671875
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "D",
+      "state": "warm_answers",
+      "blas": "Haswell",
+      "ready_seconds": 11.451032803,
+      "stages_seconds": {
+        "process_startup": 0.035914952,
+        "explicit_preparation": 9.477786153,
+        "imports": 0.070966129,
+        "input_load": 0.413625206,
+        "index_build_and_choice_load": 1.447087573,
+        "input_release": 0.005645672
+      },
+      "total_seconds": {
+        "1": 11.462503091,
+        "10": 11.568431141,
+        "100": 12.608135182
+      },
+      "steady_batch_seconds": 0.0115448449,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        100,
+        100,
+        100
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        12.532611862,
+        12.651309558
+      ],
+      "rss_mib": 160.91015625
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "D",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 1.968485267,
+      "stages_seconds": {
+        "process_startup": 0.035804348,
+        "explicit_preparation": 4.79e-07,
+        "imports": 0.069951598,
+        "input_load": 0.41337049,
+        "index_build_and_choice_load": 1.443563429,
+        "input_release": 0.005759386
+      },
+      "total_seconds": {
+        "1": 1.980269605,
+        "10": 2.086574305,
+        "100": 3.123635158
+      },
+      "steady_batch_seconds": 0.011477605611111111,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        100,
+        100,
+        100
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        3.116453602,
+        3.125974673
+      ],
+      "rss_mib": 161.1015625
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "A",
+      "state": "cold_answers",
+      "blas": "Haswell",
+      "ready_seconds": 15.726133395,
+      "stages_seconds": {
+        "process_startup": 0.035858026,
+        "explicit_preparation": 11.920040992,
+        "imports": 0.071992997,
+        "input_load": 0.414262469,
+        "index_build_and_choice_load": 3.276853764,
+        "input_release": 0.005731074
+      },
+      "total_seconds": {
+        "1": 15.737912639,
+        "10": 15.843015833,
+        "100": 16.871221018
+      },
+      "steady_batch_seconds": 0.011418217911111112,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        100,
+        100,
+        100
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        16.753119003,
+        16.966366672
+      ],
+      "rss_mib": 1135.3125
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "method": "D",
+      "state": "cold_answers",
+      "blas": "Haswell",
+      "ready_seconds": 13.395546308,
+      "stages_seconds": {
+        "process_startup": 0.035967034,
+        "explicit_preparation": 11.423444975,
+        "imports": 0.070920969,
+        "input_load": 0.415873366,
+        "index_build_and_choice_load": 1.444637926,
+        "input_release": 0.005696035
+      },
+      "total_seconds": {
+        "1": 13.407277618,
+        "10": 13.513140475,
+        "100": 14.549164128
+      },
+      "steady_batch_seconds": 0.0115032183,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        100,
+        100,
+        100
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        14.523609685,
+        14.630183702
+      ],
+      "rss_mib": 161.03125
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "faiss_blas",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 1.100906286,
+      "stages_seconds": {
+        "process_startup": 0.036096367,
+        "explicit_preparation": 3.52e-07,
+        "imports": 0.106286599,
+        "input_load": 0.394941887,
+        "index_build_and_choice_load": 0.556269202,
+        "input_release": 0.007247759
+      },
+      "total_seconds": {
+        "1": 1.944957367,
+        "10": 9.457530096,
+        "100": 84.753623557
+      },
+      "steady_batch_seconds": 0.8368371499111111,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        84.722997051,
+        84.796056556
+      ],
+      "rss_mib": 543.53125
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "D",
+      "state": "warm_answers",
+      "blas": "Haswell",
+      "ready_seconds": 89.513010748,
+      "stages_seconds": {
+        "process_startup": 0.036189175,
+        "explicit_preparation": 87.5271187,
+        "imports": 0.077017026,
+        "input_load": 0.414444228,
+        "index_build_and_choice_load": 1.446618858,
+        "input_release": 0.005744038
+      },
+      "total_seconds": {
+        "1": 90.217685066,
+        "10": 96.601270627,
+        "100": 159.739629169
+      },
+      "steady_batch_seconds": 0.7027327437111112,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        200,
+        200,
+        200
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        159.451949006,
+        160.357245078
+      ],
+      "rss_mib": 161.2734375
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "D",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 1.974379485,
+      "stages_seconds": {
+        "process_startup": 0.036129879,
+        "explicit_preparation": 4.47e-07,
+        "imports": 0.069831465,
+        "input_load": 0.413307903,
+        "index_build_and_choice_load": 1.449918881,
+        "input_release": 0.005749882
+      },
+      "total_seconds": {
+        "1": 2.671055399,
+        "10": 8.961224685,
+        "100": 71.668243583
+      },
+      "steady_batch_seconds": 0.6967326941222223,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        200,
+        200,
+        200
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        71.489045511,
+        71.919989242
+      ],
+      "rss_mib": 161.42578125
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "faiss_blas",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.100950256,
+      "stages_seconds": {
+        "process_startup": 0.036388141,
+        "explicit_preparation": 3.34e-07,
+        "imports": 0.107019643,
+        "input_load": 0.394868654,
+        "index_build_and_choice_load": 0.556036808,
+        "input_release": 0.007333434
+      },
+      "total_seconds": {
+        "1": 1.810950509,
+        "10": 7.784496279,
+        "100": 66.866568487
+      },
+      "steady_batch_seconds": 0.6564503702666666,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        66.011160091,
+        67.191977652
+      ],
+      "rss_mib": 543.6484375
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "faiss_flat",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.104650253,
+      "stages_seconds": {
+        "process_startup": 0.036198892,
+        "explicit_preparation": 3.06e-07,
+        "imports": 0.10678606,
+        "input_load": 0.396171443,
+        "index_build_and_choice_load": 0.557172074,
+        "input_release": 0.007252003
+      },
+      "total_seconds": {
+        "1": 6.671750729,
+        "10": 56.403409039
+      },
+      "steady_batch_seconds": 5.526478275857143,
+      "steady_windows": [
+        "4..10",
+        "4..10",
+        "4..10"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10
+      ],
+      "last_common_total_range": [
+        56.294123493,
+        56.416556452
+      ],
+      "rss_mib": 534.671875
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "A",
+      "state": "warm_answers",
+      "blas": "Haswell",
+      "ready_seconds": 161.90427855,
+      "stages_seconds": {
+        "process_startup": 0.036303883,
+        "explicit_preparation": 158.108252376,
+        "imports": 0.072027699,
+        "input_load": 0.413723182,
+        "index_build_and_choice_load": 3.27443432,
+        "input_release": 0.005656522
+      },
+      "total_seconds": {
+        "1": 162.626378502,
+        "10": 169.18760431,
+        "100": 233.397569317
+      },
+      "steady_batch_seconds": 0.7143819585111111,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        200,
+        200,
+        200
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        232.975447689,
+        234.707613736
+      ],
+      "rss_mib": 1136.00390625
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "A",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 3.799990325,
+      "stages_seconds": {
+        "process_startup": 0.03636054,
+        "explicit_preparation": 5.15e-07,
+        "imports": 0.069738057,
+        "input_load": 0.413362503,
+        "index_build_and_choice_load": 3.274768384,
+        "input_release": 0.005695036
+      },
+      "total_seconds": {
+        "1": 4.512621938,
+        "10": 10.93905483,
+        "100": 75.233823168
+      },
+      "steady_batch_seconds": 0.7143732023888889,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        200,
+        200,
+        200
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        74.99648961,
+        75.466142747
+      ],
+      "rss_mib": 1136.13671875
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "faiss_sq8",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.271898803,
+      "stages_seconds": {
+        "process_startup": 0.035838849,
+        "explicit_preparation": 3.21e-07,
+        "imports": 0.105913462,
+        "input_load": 0.394974176,
+        "index_build_and_choice_load": 0.726193958,
+        "input_release": 0.007773325
+      },
+      "total_seconds": {
+        "1": 3.165004489,
+        "10": 20.171584633
+      },
+      "steady_batch_seconds": 1.8900249332857142,
+      "steady_windows": [
+        "4..10",
+        "4..10",
+        "4..10"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10
+      ],
+      "last_common_total_range": [
+        20.154660683,
+        20.262135391
+      ],
+      "rss_mib": 169.11328125
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "method": "faiss_direct",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 1.101462516,
+      "stages_seconds": {
+        "process_startup": 0.035947952,
+        "explicit_preparation": 3.1e-07,
+        "imports": 0.106012334,
+        "input_load": 0.395208326,
+        "index_build_and_choice_load": 0.555731764,
+        "input_release": 0.007222538
+      },
+      "total_seconds": {
+        "1": 6.667319808,
+        "10": 56.464692549
+      },
+      "steady_batch_seconds": 5.529797981428572,
+      "steady_windows": [
+        "4..10",
+        "4..10",
+        "4..10"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10
+      ],
+      "last_common_total_range": [
+        56.386977509,
+        56.715776849
+      ],
+      "rss_mib": 534.6875
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "faiss_flat",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 0.389807881,
+      "stages_seconds": {
+        "process_startup": 0.036504802,
+        "explicit_preparation": 3.46e-07,
+        "imports": 0.107730303,
+        "input_load": 0.108006462,
+        "index_build_and_choice_load": 0.128781637,
+        "input_release": 0.006343901
+      },
+      "total_seconds": {
+        "1": 0.506151189,
+        "10": 1.548195909,
+        "100": 12.084802471
+      },
+      "steady_batch_seconds": 0.11706086034444445,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        12.020273833,
+        12.152843092
+      ],
+      "rss_mib": 159.765625
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "faiss_blas",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 0.387767398,
+      "stages_seconds": {
+        "process_startup": 0.036400155,
+        "explicit_preparation": 3.44e-07,
+        "imports": 0.107368358,
+        "input_load": 0.107833205,
+        "index_build_and_choice_load": 0.12904591,
+        "input_release": 0.00635877
+      },
+      "total_seconds": {
+        "1": 0.479472337,
+        "10": 1.09075424,
+        "100": 7.172380876
+      },
+      "steady_batch_seconds": 0.06755599532222223,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        7.171765696,
+        7.176341447
+      ],
+      "rss_mib": 164.91796875
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "A",
+      "state": "warm_answers",
+      "blas": "Haswell",
+      "ready_seconds": 4.452953109,
+      "stages_seconds": {
+        "process_startup": 0.036478545,
+        "explicit_preparation": 3.601994068,
+        "imports": 0.071799177,
+        "input_load": 0.114274443,
+        "index_build_and_choice_load": 0.623842928,
+        "input_release": 0.004945981
+      },
+      "total_seconds": {
+        "1": 4.479104682,
+        "10": 4.713083216,
+        "100": 7.066299899
+      },
+      "steady_batch_seconds": 0.026137457311111112,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        7,
+        7,
+        7
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        7.055845416,
+        7.257740095
+      ],
+      "rss_mib": 258.66015625
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "A",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 0.850220795,
+      "stages_seconds": {
+        "process_startup": 0.036490166,
+        "explicit_preparation": 5.13e-07,
+        "imports": 0.07121541,
+        "input_load": 0.113709039,
+        "index_build_and_choice_load": 0.623649329,
+        "input_release": 0.004929654
+      },
+      "total_seconds": {
+        "1": 0.876884193,
+        "10": 1.110100517,
+        "100": 3.474290543
+      },
+      "steady_batch_seconds": 0.026259296344444443,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        7,
+        7,
+        7
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        3.471526223,
+        3.474313679
+      ],
+      "rss_mib": 258.93359375
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "faiss_direct",
+      "state": "reuse",
+      "blas": "default",
+      "ready_seconds": 0.386369509,
+      "stages_seconds": {
+        "process_startup": 0.036188438,
+        "explicit_preparation": 3.32e-07,
+        "imports": 0.107122382,
+        "input_load": 0.107941519,
+        "index_build_and_choice_load": 0.12894097,
+        "input_release": 0.00639174
+      },
+      "total_seconds": {
+        "1": 0.502826459,
+        "10": 1.548460997,
+        "100": 12.037900379
+      },
+      "steady_batch_seconds": 0.11653600783333333,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        12.029436741,
+        12.084493353
+      ],
+      "rss_mib": 159.91015625
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "D",
+      "state": "warm_answers",
+      "blas": "Haswell",
+      "ready_seconds": 4.687371503,
+      "stages_seconds": {
+        "process_startup": 0.036307324,
+        "explicit_preparation": 3.840749885,
+        "imports": 0.071715592,
+        "input_load": 0.113637473,
+        "index_build_and_choice_load": 0.624653189,
+        "input_release": 0.004966321
+      },
+      "total_seconds": {
+        "1": 4.714382019,
+        "10": 4.957185894,
+        "100": 7.349353421
+      },
+      "steady_batch_seconds": 0.026201045055555556,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        7,
+        7,
+        7
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        7.156529744,
+        7.538611385
+      ],
+      "rss_mib": 258.6875
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "D",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 0.851731581,
+      "stages_seconds": {
+        "process_startup": 0.036156437,
+        "explicit_preparation": 4.5e-07,
+        "imports": 0.071523264,
+        "input_load": 0.113685359,
+        "index_build_and_choice_load": 0.625219027,
+        "input_release": 0.004946435
+      },
+      "total_seconds": {
+        "1": 0.878375716,
+        "10": 1.114603575,
+        "100": 3.472787586
+      },
+      "steady_batch_seconds": 0.02618066512222222,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        7,
+        7,
+        7
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        3.462250758,
+        3.47551922
+      ],
+      "rss_mib": 258.91015625
+    },
+    {
+      "label": "glove25_q8_k10",
+      "method": "faiss_blas",
+      "state": "reuse",
+      "blas": "Haswell",
+      "ready_seconds": 0.387177668,
+      "stages_seconds": {
+        "process_startup": 0.03613064,
+        "explicit_preparation": 3.24e-07,
+        "imports": 0.107200561,
+        "input_load": 0.108383922,
+        "index_build_and_choice_load": 0.129064566,
+        "input_release": 0.006345054
+      },
+      "total_seconds": {
+        "1": 0.446861873,
+        "10": 0.948393782,
+        "100": 5.927300096
+      },
+      "steady_batch_seconds": 0.055311540711111114,
+      "steady_windows": [
+        "11..100",
+        "11..100",
+        "11..100"
+      ],
+      "modes": [
+        null,
+        null,
+        null
+      ],
+      "measured_checkpoints": [
+        1,
+        10,
+        100
+      ],
+      "last_common_total_range": [
+        5.922429642,
+        5.939407835
+      ],
+      "rss_mib": 165.01953125
+    }
+  ],
+  "crossovers": [
+    {
+      "label": "sift1m_q1_k10",
+      "state": "warm_answers",
+      "reference": "faiss_sq8",
+      "reference_blas": "default",
+      "extra_ready_seconds": 10.171083143,
+      "per_batch_saving_seconds": 0.0031017686333333332,
+      "estimated_recovery_batches": 3280,
+      "measured100_gain": 0.21809093726450815,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "state": "reuse",
+      "reference": "faiss_sq8",
+      "reference_blas": "default",
+      "extra_ready_seconds": 0.6885356069999999,
+      "per_batch_saving_seconds": 0.003169007922222222,
+      "estimated_recovery_batches": 218,
+      "measured100_gain": 0.8802948743734176,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "Haswell",
+      "extra_ready_seconds": 10.353958378,
+      "per_batch_saving_seconds": 0.13214565421111113,
+      "estimated_recovery_batches": 79,
+      "measured100_gain": 1.2276054355046015,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q1_k10",
+      "state": "reuse",
+      "reference": "faiss_blas",
+      "reference_blas": "Haswell",
+      "extra_ready_seconds": 0.871410842,
+      "per_batch_saving_seconds": 0.1322128935,
+      "estimated_recovery_batches": 7,
+      "measured100_gain": 4.9550650117890624,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "default",
+      "extra_ready_seconds": 88.412060492,
+      "per_batch_saving_seconds": -0.046282373444444525,
+      "estimated_recovery_batches": null,
+      "measured100_gain": 0.41859724374505125,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "state": "reuse",
+      "reference": "faiss_blas",
+      "reference_blas": "default",
+      "extra_ready_seconds": 0.8734292290000001,
+      "per_batch_saving_seconds": -0.040282323855555635,
+      "estimated_recovery_batches": null,
+      "measured100_gain": 0.9330013565849549,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "Haswell",
+      "extra_ready_seconds": 88.412104462,
+      "per_batch_saving_seconds": 0.13410440619999997,
+      "estimated_recovery_batches": 660,
+      "measured100_gain": 0.5305735589716003,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "sift1m_q128_k100",
+      "state": "reuse",
+      "reference": "faiss_blas",
+      "reference_blas": "Haswell",
+      "extra_ready_seconds": 0.873473199,
+      "per_batch_saving_seconds": 0.14010445578888886,
+      "estimated_recovery_batches": 7,
+      "measured100_gain": 1.182582679856604,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "glove25_q8_k10",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "default",
+      "extra_ready_seconds": 4.299604104999999,
+      "per_batch_saving_seconds": 0.041354950266666676,
+      "estimated_recovery_batches": 104,
+      "measured100_gain": 0.9759199844037545,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "glove25_q8_k10",
+      "state": "reuse",
+      "reference": "faiss_blas",
+      "reference_blas": "default",
+      "extra_ready_seconds": 0.46396418300000003,
+      "per_batch_saving_seconds": 0.041375330200000004,
+      "estimated_recovery_batches": 12,
+      "measured100_gain": 2.06530940876267,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "glove25_q8_k10",
+      "state": "warm_answers",
+      "reference": "faiss_blas",
+      "reference_blas": "Haswell",
+      "extra_ready_seconds": 4.300193835,
+      "per_batch_saving_seconds": 0.029110495655555558,
+      "estimated_recovery_batches": 148,
+      "measured100_gain": 0.8065063355183555,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    },
+    {
+      "label": "glove25_q8_k10",
+      "state": "reuse",
+      "reference": "faiss_blas",
+      "reference_blas": "Haswell",
+      "extra_ready_seconds": 0.46455391300000004,
+      "per_batch_saving_seconds": 0.029130875588888893,
+      "estimated_recovery_batches": 16,
+      "measured100_gain": 1.706784520854366,
+      "scope": "Analytic estimate from median startup and per-process mean steady calls; not an observed crossover. No recovery if steady-state D is slower. Default reference is the fastest measured default-library path; Haswell is the separately measured forced BLAS path."
+    }
+  ]
+}

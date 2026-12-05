@@ -1,0 +1,21 @@
+{
+  "source_sha256": "816802e8fd0215846f16845c476852a4557c78e7bc38dd13f7dcfbd1dce5ea3f",
+  "original_plan_sha256": "ab88bf398d65b25406ff0e87331efbc589550e83dd1ec9fdfc8eefb68bcf16cb",
+  "reason": "Bound repeatedly slow large-Q reference paths based on archived gate results and observed runtime; retain all completed records, compare only common measured request counts.",
+  "large_q_short_methods": [
+    "faiss_flat",
+    "faiss_direct",
+    "faiss_sq8"
+  ],
+  "short_checkpoints": [
+    1,
+    10
+  ],
+  "other_checkpoints": [
+    1,
+    10,
+    100
+  ],
+  "already_completed": [],
+  "original_steps_sha256": null
+}
