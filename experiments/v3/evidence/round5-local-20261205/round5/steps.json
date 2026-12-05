@@ -1,0 +1,109 @@
+[
+  {
+    "name": "reuse",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-round5-20261205-01/experiments/v3/calibrate_integrated.py",
+      "--data",
+      "/tmp/v2-submission-final-20261127/baseline/data",
+      "--oracle-cache",
+      "/tmp/vector-v3-20261205-01/autotune_v2/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--out",
+      "round5/reuse",
+      "--cpu",
+      "0"
+    ],
+    "seconds": 1.7934673780000594,
+    "exit_code": 0
+  },
+  {
+    "name": "formal",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-round5-20261205-01/experiments/v3/formal_registry.py",
+      "--out",
+      "round5/formal"
+    ],
+    "seconds": 0.25034386400147923,
+    "exit_code": 0
+  },
+  {
+    "name": "siftsmall",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-round5-20261205-01/experiments/v3/test_integrated_small.py",
+      "--data",
+      "/tmp/v2-submission-final-20261127/baseline/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "0",
+      "--out",
+      "round5/siftsmall.json"
+    ],
+    "seconds": 0.40956879099940124,
+    "exit_code": 0
+  },
+  {
+    "name": "smoke",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-round5-20261205-01/experiments/v3/confirm_integrated78.py",
+      "--data",
+      "/tmp/v2-submission-final-20261127/baseline/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "0",
+      "--out",
+      "round5/smoke",
+      "--smoke"
+    ],
+    "seconds": 0.8766972680004983,
+    "exit_code": 0
+  },
+  {
+    "name": "default78",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-round5-20261205-01/experiments/v3/confirm_integrated78.py",
+      "--data",
+      "/tmp/v2-submission-final-20261127/baseline/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "0",
+      "--out",
+      "round5/default78"
+    ],
+    "seconds": 2100.431585541999,
+    "exit_code": 0
+  },
+  {
+    "name": "Haswell78",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-round5-20261205-01/experiments/v3/confirm_integrated78.py",
+      "--data",
+      "/tmp/v2-submission-final-20261127/baseline/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "0",
+      "--out",
+      "round5/Haswell78"
+    ],
+    "seconds": 1881.4396157489973,
+    "exit_code": 0
+  }
+]

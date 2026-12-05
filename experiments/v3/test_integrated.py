@@ -35,7 +35,7 @@ def main():
                         distances = ((q[:, None].astype('float64') - x[None].astype('float64')) ** 2).sum(axis=2)
                         order = np.argsort(distances, axis=1, kind='stable')
                         for k in [1, 10, len(x)]:
-                            for mode in candidates(domain, d, nq):
+                            for mode in index.candidate_modes(nq, domain):
                                 ds, ids = index.forced(q, k, mode)
                                 truth = np.take_along_axis(distances, ids, axis=1)
                                 if domain == 'byte':

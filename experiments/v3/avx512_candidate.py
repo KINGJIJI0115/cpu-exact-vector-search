@@ -1,4 +1,4 @@
-"""Explicit experimental search; automatic production dispatch stays unchanged."""
+"""Guarded AVX-512 entry point over an existing compact index."""
 import ctypes as ct
 import numpy as np
 from compact import ROOT
@@ -18,9 +18,13 @@ class Candidate:
         self.available = bool(self.lib.v3_avx512_supported())
 
     def search(self, q, k, rows=8, block=128):
+        q = self.index.prepare(q, k)
+        return self.invoke(q, k, rows, block)
+
+    def invoke(self, q, k, rows=8, block=128):
+        """Execute after the owning public index has validated the query."""
         if not self.available: raise RuntimeError('AVX-512F/BW unavailable; retain the AVX2 path')
         if (rows, block) not in VARIANTS: raise ValueError('Unknown prototype variant')
-        q = self.index.prepare(q, k)
         ds = np.empty((len(q), k), 'float32')
         ids = np.empty((len(q), k), 'int32')
         code = self.lib.v3_avx512_search(self.index.handle, q, len(q), k, rows, block, ds, ids)

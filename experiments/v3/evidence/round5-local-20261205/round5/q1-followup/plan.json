@@ -1,0 +1,25 @@
+{
+  "reason": "Follow-up to one GloVe Q1/K10 batch slower in local Haswell formal run; original 78-case results retained.",
+  "independent_processes": 3,
+  "repeats": 21,
+  "cases": "GloVe Q1, K=10/100, all three original confirmation batches",
+  "source_sha256": "f16530ce0433a79ea3646684a526ebd20565605d3de9d5621d4575560e389f3e",
+  "frozen_source_sha256": {
+    "integrated.py": "512fc4d702b78553c9a2ac39c260a748ce625a512ce8e2c6076b9b64fc669814",
+    "compact.py": "5f1adc480e19d0767cea8bca4627df3e99da8d56df11aba7894fde1ecaee61a3",
+    "candidate_registry.py": "b3b4a3fa10cbc15d3ac4901652f987f87222fbaee1dfb3d9c7051b771e51154c",
+    "avx512_candidate.py": "14a48b8fa801e29673edc55284456012a5c9a7626e363b1a6503a1f7add43a88",
+    "avx512_candidate.cpp": "0d51d4caf79ad1ef5dc23543be106910b0dc47e9d8ad9ea9febb488a0583a311",
+    "halving_policy.py": "5a60674336082d98c911250b11b5d85459409a8ad51a833079b3b341ca597fd5",
+    "calibrate_integrated.py": "b5571b36d1057ef1c36bf9b8c6acc290ea86c94144e50f88cd48ba30273419f9",
+    "build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+    "build_avx512.py": "9e3fac87138459262ad5adc95e05e634630d6e6e6b7aa661c39e960be6f8f99b",
+    "integrated_build.py": "05892cc4a5c53589c580bb7ed5f1e11c3768944836d71d10c11d2f0ce6ce4246",
+    "confirm_integrated78.py": "fd237caf09c2c86a8e69307155507183d800327d2fc497450b58088710a8e6de",
+    "build/compact.so": "49367c2cc6ff2bdce5fd44b8f9fe880c6797014be31474fe03704a86cc26252d",
+    "build/avx512/candidate.so": "8b772e54487b58f09c4d2f714a1a7f1f971c408c7362986456f609d271e32c00"
+  },
+  "profile_sha256": "2166c9fdf56a01bbe550f738326df4abf568514d660efa8774edcc44b0b86ea9",
+  "formal_manifest_sha256": "d77f5497ab60d482c06257ee350618548a615b700d2fdc3275974dee55d8966a",
+  "change_to_search_or_selection": false
+}

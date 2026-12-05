@@ -1,0 +1,36 @@
+{
+  "label": "sift1m_q32_k100",
+  "all_modes": [
+    7,
+    100,
+    110,
+    101,
+    111,
+    102,
+    112,
+    103,
+    200,
+    201,
+    202,
+    203,
+    300,
+    301,
+    302,
+    303
+  ],
+  "kept": [
+    7,
+    303,
+    302
+  ],
+  "strategy": "cross_k",
+  "parent_label": "sift1m_q32_k1",
+  "parameters": {
+    "name": "halving_cross_k_v2",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2,
+    "small_set_policy": "all_direct_to_fine"
+  }
+}

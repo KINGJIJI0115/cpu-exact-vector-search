@@ -1,0 +1,109 @@
+[
+  {
+    "name": "reuse",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-round5-20261205-01/experiments/v3/calibrate_integrated.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--oracle-cache",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-20261205-01/autotune_v2/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--out",
+      "round5/reuse",
+      "--cpu",
+      "19"
+    ],
+    "seconds": 2.832119205966592,
+    "exit_code": 0
+  },
+  {
+    "name": "formal",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-round5-20261205-01/experiments/v3/formal_registry.py",
+      "--out",
+      "round5/formal"
+    ],
+    "seconds": 0.26014113053679466,
+    "exit_code": 0
+  },
+  {
+    "name": "siftsmall",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-round5-20261205-01/experiments/v3/test_integrated_small.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "19",
+      "--out",
+      "round5/siftsmall.json"
+    ],
+    "seconds": 1.1575703956186771,
+    "exit_code": 0
+  },
+  {
+    "name": "smoke",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-round5-20261205-01/experiments/v3/confirm_integrated78.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "19",
+      "--out",
+      "round5/smoke",
+      "--smoke"
+    ],
+    "seconds": 2.2654851116240025,
+    "exit_code": 0
+  },
+  {
+    "name": "default78",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-round5-20261205-01/experiments/v3/confirm_integrated78.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "19",
+      "--out",
+      "round5/default78"
+    ],
+    "seconds": 3753.4772044941783,
+    "exit_code": 0
+  },
+  {
+    "name": "Haswell78",
+    "command": [
+      "/usr/bin/python3",
+      "/home/ubuntu/hdd2/zxz/vector-search-v3-round5-20261205-01/experiments/v3/confirm_integrated78.py",
+      "--data",
+      "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/data",
+      "--cache",
+      "round5/.oracle_cache",
+      "--profile",
+      "round5/profile.json",
+      "--cpu",
+      "19",
+      "--out",
+      "round5/Haswell78"
+    ],
+    "seconds": 3780.895454848185,
+    "exit_code": 0
+  }
+]

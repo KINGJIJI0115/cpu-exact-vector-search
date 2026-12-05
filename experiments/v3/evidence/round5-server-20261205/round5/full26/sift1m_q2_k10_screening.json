@@ -1,0 +1,109 @@
+{
+  "label": "sift1m_q2_k10",
+  "all_modes": [
+    7,
+    100,
+    110,
+    101
+  ],
+  "kept": [
+    7,
+    100
+  ],
+  "strategy": "coarse",
+  "coarse": {
+    "raw": [
+      {
+        "repeat": 0,
+        "method": 110,
+        "ms": 21.033858
+      },
+      {
+        "repeat": 0,
+        "method": 100,
+        "ms": 18.191846
+      },
+      {
+        "repeat": 0,
+        "method": 101,
+        "ms": 19.988965
+      },
+      {
+        "repeat": 0,
+        "method": 7,
+        "ms": 19.124499
+      },
+      {
+        "repeat": 1,
+        "method": 110,
+        "ms": 21.012062
+      },
+      {
+        "repeat": 1,
+        "method": 101,
+        "ms": 20.4127
+      },
+      {
+        "repeat": 1,
+        "method": 100,
+        "ms": 18.122523
+      },
+      {
+        "repeat": 1,
+        "method": 7,
+        "ms": 19.014038
+      }
+    ],
+    "medians": {
+      "7": 19.0692685,
+      "100": 18.1571845,
+      "110": 21.022959999999998,
+      "101": 20.2008325
+    },
+    "validation": {
+      "7": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "100": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "110": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      },
+      "101": {
+        "correct": true,
+        "exact": true,
+        "max_distance_error": 0.0,
+        "id_recall": 1.0
+      }
+    }
+  },
+  "oracle": {
+    "cache_hits": 2,
+    "queries": 2,
+    "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "query_indices": [
+    5836,
+    217
+  ],
+  "parameters": {
+    "name": "halving_cross_k_v2",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2,
+    "small_set_policy": "all_direct_to_fine"
+  }
+}

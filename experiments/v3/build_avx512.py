@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def main():
+def build():
     base = ROOT / 'experiments/v3/build/compact.cpp'
     extra = ROOT / 'experiments/v3/avx512_candidate.cpp'
     out = ROOT / 'experiments/v3/build/avx512'
@@ -26,7 +26,7 @@ def main():
                   source_sha256=sha(__file__), flags=flags,
                   compiler=subprocess.check_output(['g++', '--version'], text=True))
     (out / 'build.json').write_text(json.dumps(record, indent=2) + '\n')
-    print(json.dumps(record))
+    return record
 
 
-if __name__ == '__main__': main()
+if __name__ == '__main__': print(json.dumps(build()))

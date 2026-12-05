@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "label": "sift1m_q4_k10_b0",
+    "dataset": "sift1m",
+    "q": 4,
+    "k": 10,
+    "batch": 0,
+    "mode": 100,
+    "block": 256,
+    "custom_ms": 31.525899,
+    "best_faiss_method": "faiss_sq8_direct",
+    "best_faiss_ms": 61.553771,
+    "gain": 1.9524826556095989,
+    "faster_or_equal": true,
+    "correct": true
+  },
+  "medians_ms": {
+    "v3": 31.525899,
+    "faiss_flat": 164.996113,
+    "faiss_direct": 165.442553,
+    "faiss_blas": 145.165125,
+    "faiss_sq8_direct": 61.553771
+  },
+  "raw": [
+    {
+      "method": "faiss_direct",
+      "repeat": 0,
+      "ms": 166.364965
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 0,
+      "ms": 164.74435
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 0,
+      "ms": 145.658365
+    },
+    {
+      "method": "v3",
+      "repeat": 0,
+      "ms": 31.331227
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 0,
+      "ms": 61.494741
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 1,
+      "ms": 165.802728
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 1,
+      "ms": 61.553771
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 1,
+      "ms": 145.371526
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 1,
+      "ms": 164.996113
+    },
+    {
+      "method": "v3",
+      "repeat": 1,
+      "ms": 31.525899
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 2,
+      "ms": 144.476877
+    },
+    {
+      "method": "v3",
+      "repeat": 2,
+      "ms": 31.851243
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 2,
+      "ms": 165.719376
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 2,
+      "ms": 165.052698
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 2,
+      "ms": 61.631699
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 3,
+      "ms": 165.13593
+    },
+    {
+      "method": "v3",
+      "repeat": 3,
+      "ms": 32.674429
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 3,
+      "ms": 164.940001
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 3,
+      "ms": 144.772684
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 3,
+      "ms": 61.435478
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 4,
+      "ms": 165.442553
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 4,
+      "ms": 164.665265
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 4,
+      "ms": 145.165125
+    },
+    {
+      "method": "v3",
+      "repeat": 4,
+      "ms": 31.228705
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 4,
+      "ms": 61.649166
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 5,
+      "ms": 61.882577
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 5,
+      "ms": 145.296292
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 5,
+      "ms": 165.238516
+    },
+    {
+      "method": "v3",
+      "repeat": 5,
+      "ms": 31.781599
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 5,
+      "ms": 165.539547
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 6,
+      "ms": 143.955969
+    },
+    {
+      "method": "faiss_sq8_direct",
+      "repeat": 6,
+      "ms": 61.390673
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 6,
+      "ms": 164.127323
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 6,
+      "ms": 164.362597
+    },
+    {
+      "method": "v3",
+      "repeat": 6,
+      "ms": 31.260628
+    }
+  ],
+  "checks": {
+    "v3": {
+      "correct": true,
+      "max_rank_gap": 0.0,
+      "max_distance_error": 0.0
+    },
+    "faiss_flat": {
+      "correct": true,
+      "max_rank_gap": 0.0,
+      "max_distance_error": 0.0
+    },
+    "faiss_direct": {
+      "correct": true,
+      "max_rank_gap": 0.0,
+      "max_distance_error": 0.0
+    },
+    "faiss_blas": {
+      "correct": true,
+      "max_rank_gap": 0.0,
+      "max_distance_error": 0.0
+    },
+    "faiss_sq8_direct": {
+      "correct": true,
+      "max_rank_gap": 0.0,
+      "max_distance_error": 0.0
+    }
+  },
+  "query_indices": [
+    2508,
+    4318,
+    2627,
+    4058
+  ],
+  "oracle": {
+    "cache_hits": 4,
+    "queries": 4,
+    "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  }
+}

@@ -4,13 +4,17 @@
 
 共同修订的完整方案见 [PLAN.md](PLAN.md)。本目录先完成前置测量，所有运行都在独立 Linux 目录进行；不修改已发布 v2 标签、Release 或提交包。
 
-本轮结果见 [RESULTS.md](RESULTS.md)，运行环境、原始记录对应关系与 AI 辅助说明见 [EVIDENCE.md](EVIDENCE.md)。当前为开发原型，根目录复现入口继续运行已发布 v2。
+第一轮结果见 [RESULTS.md](RESULTS.md)，运行环境、原始记录对应关系与 AI 辅助说明见 [EVIDENCE.md](EVIDENCE.md)。当前为 v3 开发版本，根目录复现入口继续运行已发布 v2。
 
 第二轮已完成组合接口，见 [使用说明](INTEGRATION.md) 与 [四组对照结果](ROUND2_RESULTS.md)。新增的 `calibrate_integrated.py` 支持完整 26 配置或按需校准，`integrated.SearchIndex` 负责复用选择并执行搜索；`run_round2.py` 自动运行本轮六配置消融与校准重复实验。
 
 第三轮已补齐服务器完整 26 配置，并完成双机 168 个应用流程与 30 个成本回收补测进程。见 [第三轮结果](ROUND3_RESULTS.md)、[端到端运行说明](APPLICATION_EXPERIMENT.md) 和 [工具与 AI 辅助记录](ROUND3_TOOLING.md)。`continue_application.py` 执行代表配置的启动与查询测量，`confirm_crossover.py` 补测成本回收点，`summarize_round3.py` 核对归档记录并生成报告。
 
-第四轮结果见 [少候选校准与 AVX-512 原型](ROUND4_RESULTS.md)，方法与命令见 [ROUND4_METHOD.md](ROUND4_METHOD.md)。少候选配置改为直接精测；新 AVX-512 内核复用紧凑索引，暂时通过独立实验入口验证。运行 `python3 experiments/v3/audit_round4.py` 可核对本轮证据并重新生成结果文档。
+第四轮结果见 [少候选校准与 AVX-512 原型](ROUND4_RESULTS.md)，方法与命令见 [ROUND4_METHOD.md](ROUND4_METHOD.md)。少候选配置改为直接精测；新 AVX-512 内核复用紧凑索引，并在当轮独立实验入口完成验证。历史审计应在对应源码版本 `d309b4d` 中运行 `python3 experiments/v3/audit_round4.py`。
+
+第五轮已将四种 AVX-512 候选接入统一校准和公开 `SearchIndex`。新机器先检查指令集能力，再测量可用候选并保存选择；查询时直接执行保存的内核。方法、候选编号和正式对照命令见 [ROUND5_METHOD.md](ROUND5_METHOD.md)。`confirm_integrated78.py` 使用公开接口与全部适用的 Faiss 路径比较，`audit_round5.py` 从归档的原始计时重新核对结果。
+
+第五轮双机四组对照已完成，312 项正确性全部通过、311 项领先。唯一一项 GloVe 落后记录保留原值，三次独立进程的补充复查为 18/18 项领先。完整统计、校准开销和内核选择见 [ROUND5_RESULTS.md](ROUND5_RESULTS.md)。运行 `python3 experiments/v3/audit_round5.py` 可重新核对归档记录并生成该文档。
 
 ## 第一阶段工具
 

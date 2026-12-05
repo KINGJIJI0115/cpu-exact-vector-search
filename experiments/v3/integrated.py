@@ -7,7 +7,9 @@ from pathlib import Path
 import numpy as np
 
 from compact import CompactIndex, ROOT
-from adaptive import AdaptiveIndex, candidates, digest, identity as legacy_identity, mode_block
+from adaptive import AdaptiveIndex, candidates, digest, identity as legacy_identity
+from avx512_candidate import Candidate
+from candidate_registry import AVX512_MODES, REGISTRY_VERSION, avx512_available, candidate_modes, mode_block
 from halving_policy import strategy_identity
 from integrated_build import sha
 
@@ -22,8 +24,12 @@ def runtime_identity(layout='compact', strategy='halving'):
     return {'schema': 2, 'layout': layout, 'strategy': policy, 'protocol': PROTOCOL,
             'legacy': legacy_identity(),
             'sources': {p: sha(ROOT / 'experiments/v3' / p) for p in
-                        ['integrated.py', 'calibrate_integrated.py', 'compact.py', 'build_compact.py']},
+                        ['integrated.py', 'calibrate_integrated.py', 'compact.py', 'build_compact.py',
+                         'candidate_registry.py', 'avx512_candidate.py', 'build_avx512.py']},
             'compact_library': sha(ROOT / 'experiments/v3/build/compact.so'),
+            'avx512_library': sha(ROOT / 'experiments/v3/build/avx512/candidate.so'),
+            'capabilities': {'avx512': avx512_available()},
+            'candidate_registry': REGISTRY_VERSION,
             'scope_source': sha(ROOT / 'autotune_v2/goal_scope.json'),
             'validation_source': sha(ROOT / 'autotune_v2/calibrate.py'),
             'oracle_source': sha(ROOT / 'autotune_v2/oracle_cache.py')}
@@ -33,7 +39,7 @@ def entry_key(row):
     return f"{row['layout']}:{row['database_hash']}:{row['n']}:{row['d']}:{row['nq']}:{row['k']}:{row['kind']}"
 
 
-def valid_entry(key, row):
+def valid_entry(key, row, expected):
     if not isinstance(row, dict) or row.get('validated') is not True:
         return False
     if any(type(row.get(f)) is not int for f in ['n', 'd', 'nq', 'k', 'mode', 'block']):
@@ -47,7 +53,9 @@ def valid_entry(key, row):
     database = row.get('database_hash')
     if not isinstance(database, str) or len(database) != 64 or any(c not in '0123456789abcdef' for c in database):
         return False
-    return (key == entry_key(row) and row['mode'] in candidates(row['kind'], row['d'], row['nq'])
+    modes = candidate_modes(row['kind'], row['d'], row['nq'], row['layout'], row['n'],
+                            expected.get('capabilities', {}).get('avx512') is True)
+    return (key == entry_key(row) and row['mode'] in modes
             and row['block'] == mode_block(row['mode']))
 
 
@@ -65,7 +73,7 @@ def read_selection(path, expected):
             return None, 'machine/build/layout/strategy changed; default kernel'
         if not isinstance(payload.get('entries'), dict):
             return None, 'invalid entries; default kernel'
-        if not all(valid_entry(k, e) for k, e in payload['entries'].items()):
+        if not all(valid_entry(k, e, expected) for k, e in payload['entries'].items()):
             return None, 'invalid entry; default kernel'
         if any(e['layout'] != 'legacy' for e in payload['entries'].values()) and expected['layout'] == 'legacy':
             return None, 'layout mismatch; default kernel'
@@ -78,7 +86,7 @@ def save_selection(path, payload):
     """Atomic complete-profile replacement; a failed calibration leaves old choices."""
     if payload.get('complete') is not True:
         raise ValueError('Only complete validated profiles may be published')
-    if not all(valid_entry(k, e) for k, e in payload['entries'].items()):
+    if not all(valid_entry(k, e, payload['identity']) for k, e in payload['entries'].items()):
         raise ValueError('Invalid selection entry')
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -101,6 +109,7 @@ class SearchIndex:
     """Search never calibrates. Explicit compact D128 input must be integral 0..255."""
     def __init__(self, x, layout='compact', strategy='halving', profile=None):
         self._backend = None
+        self._avx512 = None
         self.identity = runtime_identity(layout, strategy)
         if getattr(x, 'ndim', None) != 2:
             raise ValueError('Expected an N x D array')
@@ -109,6 +118,10 @@ class SearchIndex:
         self.n, self.d = self._backend.n, self._backend.d
         self.database_hash = self._backend.database_hash
         self.database_kind = 'byte' if self.actual_layout == 'compact' else self._backend.database_kind
+        if self.actual_layout == 'compact' and self.identity['capabilities']['avx512']:
+            self._avx512 = Candidate(self._backend)
+            if not self._avx512.available:
+                raise RuntimeError('CPU capability changed during index creation')
         self.entries = {}
         self.profile_status = 'missing; default kernel'
         self.last_mode = 7
@@ -136,16 +149,26 @@ class SearchIndex:
         q, kind = self.prepare(q, k)
         row = self.entries.get(self.key(len(q), k, kind), {})
         mode = row.get('mode', 7)
-        if type(mode) is not int or mode not in candidates(kind, self.d, len(q)):
+        if (type(mode) is not int or mode not in self.candidate_modes(len(q), kind)
+                or row.get('block', mode_block(mode)) != mode_block(mode)):
             mode = 7
         self.last_mode = mode
-        return self._backend.invoke(q, k, mode)
+        return self._invoke(q, k, mode)
 
     def forced(self, q, k, mode):
         q, kind = self.prepare(q, k)
-        if type(mode) is not int or mode not in candidates(kind, self.d, len(q)):
+        if type(mode) is not int or mode not in self.candidate_modes(len(q), kind):
             raise ValueError('Inapplicable candidate')
         self.last_mode = mode
+        return self._invoke(q, k, mode)
+
+    def candidate_modes(self, nq, kind):
+        return candidate_modes(kind, self.d, nq, self.actual_layout, self.n,
+                               self._avx512 is not None and self._avx512.available)
+
+    def _invoke(self, q, k, mode):
+        if mode in AVX512_MODES:
+            return self._avx512.invoke(q, k, *AVX512_MODES[mode])
         return self._backend.invoke(q, k, mode)
 
     @property
@@ -166,6 +189,7 @@ class SearchIndex:
         return self._backend.x.nbytes if self.actual_layout == 'legacy' else 0
 
     def close(self):
+        self._avx512 = None
         if self._backend is not None:
             self._backend.close()
             self._backend = None

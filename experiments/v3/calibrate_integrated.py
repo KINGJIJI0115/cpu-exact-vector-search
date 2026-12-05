@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'autotune_v2'))
 import numpy as np
 import calibrate as v2
-from adaptive import candidates, mode_block, digest, host_facts
+from adaptive import candidates, digest, host_facts
+from candidate_registry import mode_block
 from oracle_cache import exact_oracles
 from calibration_costs import Meter
 from halving_policy import Screening
@@ -96,6 +97,7 @@ def run(args):
                     reference = x if index.actual_layout == 'compact' else index._backend.x
                     reference.flags.writeable = False
                     view = CalibrationView(index, reference)
+                    context.candidates = lambda kind, d, nq: index.candidate_modes(nq, kind)
                     del x, reference
                 try:
                     for _, nq, k in [c for c in configs if c[0] == dataset]:
@@ -110,7 +112,7 @@ def run(args):
                             print('REUSE', label, flush=True)
                             continue
                         modes = (screening.screen(view, queries, nq, k, kind, splits, args.out, label)
-                                 if args.strategy == 'halving' else candidates(kind, index.d, nq))
+                                 if args.strategy == 'halving' else index.candidate_modes(nq, kind))
                         records = []
                         print('CALIBRATE', label, modes, flush=True)
                         for b, indices in enumerate(splits['train']):

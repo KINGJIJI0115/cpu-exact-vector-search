@@ -10,15 +10,21 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'autotune_v2'))
 from build_kernels import build as build_legacy
 from build_compact import build as build_compact
+from build_avx512 import build as build_avx512
 
 INPUTS = ['autotune/src/autotune_kernels.cpp', 'autotune/src/benchmark.cpp',
           'autotune_v2/build_kernels.py', 'experiments/v2/build_candidates.py',
           'experiments/v2/build_profile.py', 'experiments/v3/build_compact.py',
-          'experiments/v3/integrated_build.py']
+          'experiments/v3/integrated_build.py', 'experiments/v3/build_avx512.py',
+          'experiments/v3/avx512_candidate.cpp']
 PRODUCTS = ['autotune_v2/build/libautotune.so', 'autotune_v2/build/build.json',
             'autotune_v2/src/autotune_kernels.cpp', 'autotune_v2/src/benchmark.cpp',
             'experiments/v3/build/compact.so', 'experiments/v3/build/compact.cpp',
-            'experiments/v3/build/build.json']
+            'experiments/v3/build/build.json',
+            'experiments/v3/build/avx512/candidate.so',
+            'experiments/v3/build/avx512/candidate.cpp',
+            'experiments/v3/build/avx512/benchmark.cpp',
+            'experiments/v3/build/avx512/build.json']
 
 
 def sha(path):
@@ -43,6 +49,7 @@ def ensure_build(force=False):
             return {'reused': True, 'manifest': old}
         build_legacy()
         build_compact()
+        build_avx512()
         record = {'inputs': inputs, 'compiler': compiler,
                   'products': {p: sha(ROOT / p) for p in PRODUCTS}}
         temporary = manifest.with_suffix('.tmp')

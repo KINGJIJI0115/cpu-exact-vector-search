@@ -70,6 +70,14 @@
 
 服务器 `round4-avx512-*` 是初步候选结果，`round4-final-*` 是增加整数边界保护后的复查结果，`round4-aligned-*` 是指定循环对齐后的最终原型结果。正文性能表使用最后一组。原始数据分别保留，`native-build/` 保存最终原型的生成源码与构建记录；本机 `code-layout/` 保存代码位置变化的反汇编比较。导出清单 `export.json` 逐文件记录哈希，`audit_round4.py` 验证本轮来源、结果和统计。
 
-前三轮历史审计在对应源码版本中运行，第三轮结束版本为 `91703b9`。本轮改变了校准策略身份，不用新策略源码代替历史源码进行哈希核对。第四轮结果见 [ROUND4_RESULTS.md](ROUND4_RESULTS.md)，完整方法见 [ROUND4_METHOD.md](ROUND4_METHOD.md)。
+历史审计在对应源码版本中运行，第三轮结束版本为 `91703b9`，第四轮结束版本为 `d309b4d`。后续开发改变了校准与候选身份，历史源码哈希按当轮版本核对。第四轮结果见 [ROUND4_RESULTS.md](ROUND4_RESULTS.md)，完整方法见 [ROUND4_METHOD.md](ROUND4_METHOD.md)。
 
-组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。新候选的自动校准集成、正式双机 78 项 Faiss 确认和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。
+第五轮将新候选接入自动校准与公开接口，方法见 [ROUND5_METHOD.md](ROUND5_METHOD.md)。记录按机器分别放入 `evidence/round5-local-20261205/` 和 `evidence/round5-server-20261205/`：`full26/` 保存筛选、训练和独立验证，`reuse/` 保存全部选择复用，`default78/` 与 `Haswell78/` 保存逐项原始计时、环境、冻结源码和选择副本。
+
+本机 `q1-followup/` 保存 GloVe Q1 的三次独立进程复查。正式 Haswell 组的一项落后记录仍保留原值；复查覆盖 Q1、K=10/100 的全部三批查询，每项 21 次随机交错计时，代码和选择文件未改变。该组与正式 78 项分别汇总。
+
+每台机器的 `export.json` 记录逐文件哈希。`source/` 保存实验时使用的 Python 与 C++ 源码，`native-build/` 保存生成源码和构建清单。可重建的参考答案缓存与本机动态库不重复归档；每组记录引用对应的库哈希。第五轮性能使用的原生库与第四轮逐字节相同，同源 C++ 的原生测试、ASan/UBSan 和整数布局证明继续保留；新增接口、能力与缓存检查另有记录。`audit_round5.py` 核对文件、冻结状态、查询划分、候选选择、正确性及全部计时统计。
+
+组合版运行说明见 [INTEGRATION.md](INTEGRATION.md)。集成版端到端测量、课程报告和新提交包验收继续按 [PLAN.md](PLAN.md) 推进。
+
+第五轮服务器的源文件快照还保留了第三轮遗留的 `recheck_grid3.py`，本轮没有调用它。审计保留并核对该辅助文件的归档哈希；本轮实际入口、搜索、校准、回归和形式化检查源码另与当前仓库逐项核对。

@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "label": "glove25_q32_k100_b0",
+    "dataset": "glove25",
+    "q": 32,
+    "k": 100,
+    "batch": 0,
+    "mode": 7,
+    "block": 256,
+    "custom_ms": 95.765925,
+    "best_faiss_method": "faiss_blas",
+    "best_faiss_ms": 120.728933,
+    "gain": 1.2606669125787695,
+    "faster_or_equal": true,
+    "correct": true
+  },
+  "medians_ms": {
+    "v3": 95.765925,
+    "faiss_flat": 479.755251,
+    "faiss_direct": 477.78585,
+    "faiss_blas": 120.728933
+  },
+  "raw": [
+    {
+      "method": "faiss_flat",
+      "repeat": 0,
+      "ms": 480.197984
+    },
+    {
+      "method": "v3",
+      "repeat": 0,
+      "ms": 96.189298
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 0,
+      "ms": 477.78585
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 0,
+      "ms": 121.643891
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 1,
+      "ms": 480.499691
+    },
+    {
+      "method": "v3",
+      "repeat": 1,
+      "ms": 96.238638
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 1,
+      "ms": 477.906854
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 1,
+      "ms": 121.445221
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 2,
+      "ms": 478.643693
+    },
+    {
+      "method": "v3",
+      "repeat": 2,
+      "ms": 95.744055
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 2,
+      "ms": 120.728933
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 2,
+      "ms": 479.755251
+    },
+    {
+      "method": "v3",
+      "repeat": 3,
+      "ms": 95.765925
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 3,
+      "ms": 119.892658
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 3,
+      "ms": 474.484991
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 3,
+      "ms": 478.087776
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 4,
+      "ms": 475.618556
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 4,
+      "ms": 480.103632
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 4,
+      "ms": 119.20452
+    },
+    {
+      "method": "v3",
+      "repeat": 4,
+      "ms": 95.620525
+    },
+    {
+      "method": "v3",
+      "repeat": 5,
+      "ms": 99.697767
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 5,
+      "ms": 480.712056
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 5,
+      "ms": 120.300516
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 5,
+      "ms": 480.186192
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 6,
+      "ms": 120.971814
+    },
+    {
+      "method": "v3",
+      "repeat": 6,
+      "ms": 95.420563
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 6,
+      "ms": 478.508583
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 6,
+      "ms": 477.749209
+    }
+  ],
+  "checks": {
+    "v3": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16,
+      "max_distance_error": 1.6098987420942734e-07
+    },
+    "faiss_flat": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16,
+      "max_distance_error": 9.91714650400155e-08
+    },
+    "faiss_direct": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16,
+      "max_distance_error": 9.91714650400155e-08
+    },
+    "faiss_blas": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16,
+      "max_distance_error": 4.716693998707555e-07
+    }
+  },
+  "query_indices": [
+    2508,
+    4318,
+    2627,
+    4058,
+    3373,
+    2897,
+    1269,
+    1564,
+    3991,
+    2483,
+    5555,
+    770,
+    7771,
+    3062,
+    1759,
+    5258,
+    2886,
+    9193,
+    9494,
+    5677,
+    9430,
+    4366,
+    6783,
+    7988,
+    9884,
+    9986,
+    1910,
+    8730,
+    6267,
+    9389,
+    7534,
+    591
+  ],
+  "oracle": {
+    "cache_hits": 32,
+    "queries": 32,
+    "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  }
+}
