@@ -1,6 +1,6 @@
-# 开发版自动校准：整数内积候选
+# v2 自动校准：整数内积候选
 
-本课程提交包的根目录 `reproduce.sh` 默认使用本目录的v2自动校准流程。代码基于 `dev/v2-bottleneck-20261127` 开发分支；原 `autotune/` 和 `baseline/` 保留历史实现与证据。
+本目录保存第二阶段（v2）的自动校准流程，可通过根目录 `reproduce_v2.sh` 调用（当前默认入口 `reproduce.sh` 运行 v3）；原 `autotune/` 和 `baseline/` 保留第一阶段实现与证据。
 
 ## 这次增加了什么
 

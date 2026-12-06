@@ -20,5 +20,3 @@
 - **第三方依赖**：Faiss、NumPy、OpenBLAS、Z3、h5py、matplotlib、ReportLab 等均遵循其各自原有许可协议，由脚本按需安装，不纳入源码仓库。
 
 本仓库及复现包内包含的基准数据集仅用于《软件系统优化》课程评测与可复现性验证，权利归原提供方所有。
-
-补充：SIFTsmall 镜像带有 MIT 标注，SIFT1M 上游未核实到明确的再分发许可；这两项的上游再分发状态仍记录为未确认，详见 `docs/DATA_RIGHTS_STATUS.json`。本项目的源码许可不覆盖第三方数据。
