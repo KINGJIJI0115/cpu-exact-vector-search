@@ -1,0 +1,1238 @@
+{
+  "status": "passed",
+  "cpu": 19,
+  "configs": "sift1m:1:10,sift1m:128:100,glove25:1:10,glove25:128:10",
+  "rows": [
+    {
+      "version": "v3",
+      "repeat": 0,
+      "wall_seconds": 118.50955604575574,
+      "result": {
+        "status": "passed",
+        "layout": "compact",
+        "strategy": "halving",
+        "configs": [
+          [
+            "sift1m",
+            1,
+            10
+          ],
+          [
+            "sift1m",
+            128,
+            100
+          ],
+          [
+            "glove25",
+            1,
+            10
+          ],
+          [
+            "glove25",
+            128,
+            10
+          ]
+        ],
+        "full_scope": false,
+        "elapsed_seconds": 118.36843129992485,
+        "exclusive_seconds": {
+          "compilation": 0.005210885778069496,
+          "index_and_data_load": 2.5753199085593224,
+          "oracle_validation": 16.35621703788638,
+          "candidate_training": 73.86282757855952,
+          "independent_validation": 25.49525831080973
+        },
+        "other_seconds": 0.07359757833182812,
+        "build": {
+          "reused": true,
+          "manifest": {
+            "inputs": {
+              "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+              "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+              "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+              "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+              "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+              "experiments/v3/integrated_build.py": "05892cc4a5c53589c580bb7ed5f1e11c3768944836d71d10c11d2f0ce6ce4246",
+              "experiments/v3/build_avx512.py": "9e3fac87138459262ad5adc95e05e634630d6e6e6b7aa661c39e960be6f8f99b",
+              "experiments/v3/avx512_candidate.cpp": "0d51d4caf79ad1ef5dc23543be106910b0dc47e9d8ad9ea9febb488a0583a311"
+            },
+            "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+            "products": {
+              "autotune_v2/build/libautotune.so": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+              "autotune_v2/build/build.json": "96f8dce548a00aed126a7123a9d7eb306ab907da848acb710c0b28fb70d641fc",
+              "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+              "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "experiments/v3/build/compact.so": "fdcf46985b6addb71a0129835ca735fd6755e202e611a569251904b1ec76ffa1",
+              "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+              "experiments/v3/build/build.json": "af1017af03f81436447d1f0ec2cdc14b99eb2783eed10b57c8cff3090b5fa5ca",
+              "experiments/v3/build/avx512/candidate.so": "2cce4a1179d37c8415ae2540bddb5fcf34a1b8ec56b7652b00c1575af4fba84d",
+              "experiments/v3/build/avx512/candidate.cpp": "13926e8cc26b50a7383e9cc45477803a8dbf13173e11197825e9be0d1a5cb993",
+              "experiments/v3/build/avx512/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "experiments/v3/build/avx512/build.json": "4119ba10ae3b5b0fe197f20ac00304b3e9de6bd4beb97925dcd14ada4fda1431"
+            }
+          }
+        },
+        "newly_calibrated": 4,
+        "reused": 0,
+        "results": [
+          {
+            "label": "sift1m_q1_k10",
+            "status": "calibrated",
+            "mode": 100,
+            "actual_layout": "compact",
+            "payload_bytes": 132000000,
+            "owned_float_bytes": 0,
+            "calibration_reference_bytes": 512000000,
+            "index_build_seconds": 1.4385555535554886
+          },
+          {
+            "label": "sift1m_q128_k100",
+            "status": "calibrated",
+            "mode": 303,
+            "actual_layout": "compact",
+            "payload_bytes": 132000000,
+            "owned_float_bytes": 0,
+            "calibration_reference_bytes": 512000000,
+            "index_build_seconds": 1.4385555535554886
+          },
+          {
+            "label": "glove25_q1_k10",
+            "status": "calibrated",
+            "mode": 7,
+            "actual_layout": "legacy",
+            "payload_bytes": 118352064,
+            "owned_float_bytes": 118351400,
+            "calibration_reference_bytes": 118351400,
+            "index_build_seconds": 0.6193356439471245
+          },
+          {
+            "label": "glove25_q128_k10",
+            "status": "calibrated",
+            "mode": 7,
+            "actual_layout": "legacy",
+            "payload_bytes": 118352064,
+            "owned_float_bytes": 118351400,
+            "calibration_reference_bytes": 118351400,
+            "index_build_seconds": 0.6193356439471245
+          }
+        ],
+        "oracle_calls": [
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          }
+        ],
+        "source_sha256": "b5571b36d1057ef1c36bf9b8c6acc290ea86c94144e50f88cd48ba30273419f9",
+        "screening_counts": {
+          "direct_fine": 3,
+          "coarse": 1,
+          "cross_k": 0
+        },
+        "scope": "Common v3 driver; legacy/compact layout crossed with full/halving strategy. Reference float data retained only during calibration. Timings exclude interpreter/import startup; caller may record process wall time separately."
+      }
+    },
+    {
+      "version": "v4",
+      "repeat": 0,
+      "wall_seconds": 33.74236501567066,
+      "result": {
+        "status": "passed",
+        "identity": {
+          "schema": 1,
+          "cpus": [
+            19
+          ],
+          "threads": 1,
+          "machine": "x86_64",
+          "cpu": {
+            "model name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+            "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single pti intel_ppin ssbd mba ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts pku ospke md_clear flush_l1d arch_capabilities",
+            "vendor_id": "GenuineIntel",
+            "cpu family": "6",
+            "model": "85",
+            "stepping": "4"
+          },
+          "protocol": {
+            "version": 1,
+            "budget_seconds": 6.0,
+            "fine_repeats": 3,
+            "close_repeats": 2,
+            "close_ratio": 1.05,
+            "improvement_ratio": 1.03,
+            "coarse_topologies": "all divisors of fixed T",
+            "queries": "v3 disjoint train/validation/confirmation partitions"
+          },
+          "sources": {
+            "parallel_index.py": "a1cde2d4a424127416797e046ee6d71f92f78965518a7b0c49ae68d2f76644e8",
+            "index_io.py": "7250fb74e210fddb940e10c87d9a1fa796334bd0b59edb0e069c27032014e279",
+            "selection.py": "626056e122facbc84d6db2ec62a341bbb6d9ff50325021f1ab127e2696de4fc9",
+            "calibrate_v4.py": "886dd264562db4868cfac3b8c2fef3ddd97fb649a974a415c6e795675e2a5555",
+            "common.py": "66e650b76e1a651e0243076306b4c0f9494b9e7be33e057fd8d50a6f1fd7f85d",
+            "build/libv4.so": "989c9ceaf4398b714cc795f924a1652244fc10a61b9dbd3614b4d36295b86c36"
+          }
+        },
+        "configs": [
+          [
+            "sift1m",
+            1,
+            10
+          ],
+          [
+            "sift1m",
+            128,
+            100
+          ],
+          [
+            "glove25",
+            1,
+            10
+          ],
+          [
+            "glove25",
+            128,
+            10
+          ]
+        ],
+        "records": [
+          {
+            "label": "sift1m-q1-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+              "n": 1000000,
+              "d": 128,
+              "nq": 1,
+              "k": 10,
+              "plan": [
+                100,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+            },
+            "seconds": 5.547282706946135
+          },
+          {
+            "label": "sift1m-q128-k100",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+              "n": 1000000,
+              "d": 128,
+              "nq": 128,
+              "k": 100,
+              "plan": [
+                303,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+            },
+            "seconds": 15.25727291032672
+          },
+          {
+            "label": "glove25-q1-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+              "n": 1183514,
+              "d": 25,
+              "nq": 1,
+              "k": 10,
+              "plan": [
+                7,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+            },
+            "seconds": 1.4826892372220755
+          },
+          {
+            "label": "glove25-q128-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+              "n": 1183514,
+              "d": 25,
+              "nq": 128,
+              "k": 10,
+              "plan": [
+                7,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+            },
+            "seconds": 8.386894231662154
+          }
+        ],
+        "setup": {
+          "sift1m": {
+            "data_seconds": 0.3940887376666069,
+            "index_seconds": 0.5073863621801138,
+            "stages": {
+              "header_mapping": 0.00025103241205215454,
+              "checksum_and_copy": 0.5055894367396832,
+              "native_bind": 0.0006003193557262421
+            },
+            "index_sha256": "f5258ab3f517e83251502f6105e447fd8f6e87592de439eab39ffc3a31006f38"
+          },
+          "glove25": {
+            "data_seconds": 0.10560825280845165,
+            "index_seconds": 0.3330017402768135,
+            "stages": {
+              "header_mapping": 0.00017426349222660065,
+              "checksum_and_copy": 0.3324555642902851,
+              "native_bind": 0.0002620238810777664
+            },
+            "index_sha256": "dbc9d08a4acc0f47db621f4327e376866cb449df468f1f728f9c976cd93d6eb9"
+          }
+        },
+        "profile_status": "missing or invalid",
+        "elapsed_seconds": 33.58287665247917
+      }
+    },
+    {
+      "version": "v4",
+      "repeat": 1,
+      "wall_seconds": 33.05219724774361,
+      "result": {
+        "status": "passed",
+        "identity": {
+          "schema": 1,
+          "cpus": [
+            19
+          ],
+          "threads": 1,
+          "machine": "x86_64",
+          "cpu": {
+            "model name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+            "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single pti intel_ppin ssbd mba ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts pku ospke md_clear flush_l1d arch_capabilities",
+            "vendor_id": "GenuineIntel",
+            "cpu family": "6",
+            "model": "85",
+            "stepping": "4"
+          },
+          "protocol": {
+            "version": 1,
+            "budget_seconds": 6.0,
+            "fine_repeats": 3,
+            "close_repeats": 2,
+            "close_ratio": 1.05,
+            "improvement_ratio": 1.03,
+            "coarse_topologies": "all divisors of fixed T",
+            "queries": "v3 disjoint train/validation/confirmation partitions"
+          },
+          "sources": {
+            "parallel_index.py": "a1cde2d4a424127416797e046ee6d71f92f78965518a7b0c49ae68d2f76644e8",
+            "index_io.py": "7250fb74e210fddb940e10c87d9a1fa796334bd0b59edb0e069c27032014e279",
+            "selection.py": "626056e122facbc84d6db2ec62a341bbb6d9ff50325021f1ab127e2696de4fc9",
+            "calibrate_v4.py": "886dd264562db4868cfac3b8c2fef3ddd97fb649a974a415c6e795675e2a5555",
+            "common.py": "66e650b76e1a651e0243076306b4c0f9494b9e7be33e057fd8d50a6f1fd7f85d",
+            "build/libv4.so": "989c9ceaf4398b714cc795f924a1652244fc10a61b9dbd3614b4d36295b86c36"
+          }
+        },
+        "configs": [
+          [
+            "sift1m",
+            1,
+            10
+          ],
+          [
+            "sift1m",
+            128,
+            100
+          ],
+          [
+            "glove25",
+            1,
+            10
+          ],
+          [
+            "glove25",
+            128,
+            10
+          ]
+        ],
+        "records": [
+          {
+            "label": "sift1m-q1-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+              "n": 1000000,
+              "d": 128,
+              "nq": 1,
+              "k": 10,
+              "plan": [
+                100,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+            },
+            "seconds": 5.559742666780949
+          },
+          {
+            "label": "sift1m-q128-k100",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+              "n": 1000000,
+              "d": 128,
+              "nq": 128,
+              "k": 100,
+              "plan": [
+                303,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+            },
+            "seconds": 15.202771751210093
+          },
+          {
+            "label": "glove25-q1-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+              "n": 1183514,
+              "d": 25,
+              "nq": 1,
+              "k": 10,
+              "plan": [
+                7,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+            },
+            "seconds": 1.485936088487506
+          },
+          {
+            "label": "glove25-q128-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+              "n": 1183514,
+              "d": 25,
+              "nq": 128,
+              "k": 10,
+              "plan": [
+                7,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+            },
+            "seconds": 8.334139058366418
+          }
+        ],
+        "setup": {
+          "sift1m": {
+            "data_seconds": 0.3934541679918766,
+            "index_seconds": 0.50529645383358,
+            "stages": {
+              "header_mapping": 0.00021875277161598206,
+              "checksum_and_copy": 0.5035287383943796,
+              "native_bind": 0.0006074849516153336
+            },
+            "index_sha256": "f5258ab3f517e83251502f6105e447fd8f6e87592de439eab39ffc3a31006f38"
+          },
+          "glove25": {
+            "data_seconds": 0.10564808920025826,
+            "index_seconds": 0.3351418003439903,
+            "stages": {
+              "header_mapping": 0.00017660483717918396,
+              "checksum_and_copy": 0.33458598889410496,
+              "native_bind": 0.0002684909850358963
+            },
+            "index_sha256": "dbc9d08a4acc0f47db621f4327e376866cb449df468f1f728f9c976cd93d6eb9"
+          }
+        },
+        "profile_status": "missing or invalid",
+        "elapsed_seconds": 32.890782879665494
+      }
+    },
+    {
+      "version": "v3",
+      "repeat": 1,
+      "wall_seconds": 118.39949263818562,
+      "result": {
+        "status": "passed",
+        "layout": "compact",
+        "strategy": "halving",
+        "configs": [
+          [
+            "sift1m",
+            1,
+            10
+          ],
+          [
+            "sift1m",
+            128,
+            100
+          ],
+          [
+            "glove25",
+            1,
+            10
+          ],
+          [
+            "glove25",
+            128,
+            10
+          ]
+        ],
+        "full_scope": false,
+        "elapsed_seconds": 118.24778306111693,
+        "exclusive_seconds": {
+          "compilation": 0.005137322470545769,
+          "index_and_data_load": 2.5847892612218857,
+          "oracle_validation": 16.37699339725077,
+          "candidate_training": 73.58672221750021,
+          "independent_validation": 25.42087210714817
+        },
+        "other_seconds": 0.27326875552535057,
+        "build": {
+          "reused": true,
+          "manifest": {
+            "inputs": {
+              "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+              "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+              "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+              "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+              "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+              "experiments/v3/integrated_build.py": "05892cc4a5c53589c580bb7ed5f1e11c3768944836d71d10c11d2f0ce6ce4246",
+              "experiments/v3/build_avx512.py": "9e3fac87138459262ad5adc95e05e634630d6e6e6b7aa661c39e960be6f8f99b",
+              "experiments/v3/avx512_candidate.cpp": "0d51d4caf79ad1ef5dc23543be106910b0dc47e9d8ad9ea9febb488a0583a311"
+            },
+            "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+            "products": {
+              "autotune_v2/build/libautotune.so": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+              "autotune_v2/build/build.json": "96f8dce548a00aed126a7123a9d7eb306ab907da848acb710c0b28fb70d641fc",
+              "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+              "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "experiments/v3/build/compact.so": "fdcf46985b6addb71a0129835ca735fd6755e202e611a569251904b1ec76ffa1",
+              "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+              "experiments/v3/build/build.json": "af1017af03f81436447d1f0ec2cdc14b99eb2783eed10b57c8cff3090b5fa5ca",
+              "experiments/v3/build/avx512/candidate.so": "2cce4a1179d37c8415ae2540bddb5fcf34a1b8ec56b7652b00c1575af4fba84d",
+              "experiments/v3/build/avx512/candidate.cpp": "13926e8cc26b50a7383e9cc45477803a8dbf13173e11197825e9be0d1a5cb993",
+              "experiments/v3/build/avx512/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "experiments/v3/build/avx512/build.json": "4119ba10ae3b5b0fe197f20ac00304b3e9de6bd4beb97925dcd14ada4fda1431"
+            }
+          }
+        },
+        "newly_calibrated": 4,
+        "reused": 0,
+        "results": [
+          {
+            "label": "sift1m_q1_k10",
+            "status": "calibrated",
+            "mode": 100,
+            "actual_layout": "compact",
+            "payload_bytes": 132000000,
+            "owned_float_bytes": 0,
+            "calibration_reference_bytes": 512000000,
+            "index_build_seconds": 1.4510969500988722
+          },
+          {
+            "label": "sift1m_q128_k100",
+            "status": "calibrated",
+            "mode": 303,
+            "actual_layout": "compact",
+            "payload_bytes": 132000000,
+            "owned_float_bytes": 0,
+            "calibration_reference_bytes": 512000000,
+            "index_build_seconds": 1.4510969500988722
+          },
+          {
+            "label": "glove25_q1_k10",
+            "status": "calibrated",
+            "mode": 7,
+            "actual_layout": "legacy",
+            "payload_bytes": 118352064,
+            "owned_float_bytes": 118351400,
+            "calibration_reference_bytes": 118351400,
+            "index_build_seconds": 0.6176040451973677
+          },
+          {
+            "label": "glove25_q128_k10",
+            "status": "calibrated",
+            "mode": 7,
+            "actual_layout": "legacy",
+            "payload_bytes": 118352064,
+            "owned_float_bytes": 118351400,
+            "calibration_reference_bytes": 118351400,
+            "index_build_seconds": 0.6176040451973677
+          }
+        ],
+        "oracle_calls": [
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          }
+        ],
+        "source_sha256": "b5571b36d1057ef1c36bf9b8c6acc290ea86c94144e50f88cd48ba30273419f9",
+        "screening_counts": {
+          "direct_fine": 3,
+          "coarse": 1,
+          "cross_k": 0
+        },
+        "scope": "Common v3 driver; legacy/compact layout crossed with full/halving strategy. Reference float data retained only during calibration. Timings exclude interpreter/import startup; caller may record process wall time separately."
+      }
+    },
+    {
+      "version": "v3",
+      "repeat": 2,
+      "wall_seconds": 118.09916112758219,
+      "result": {
+        "status": "passed",
+        "layout": "compact",
+        "strategy": "halving",
+        "configs": [
+          [
+            "sift1m",
+            1,
+            10
+          ],
+          [
+            "sift1m",
+            128,
+            100
+          ],
+          [
+            "glove25",
+            1,
+            10
+          ],
+          [
+            "glove25",
+            128,
+            10
+          ]
+        ],
+        "full_scope": false,
+        "elapsed_seconds": 117.95439990237355,
+        "exclusive_seconds": {
+          "compilation": 0.005466509610414505,
+          "index_and_data_load": 2.5790787283331156,
+          "oracle_validation": 16.39549987949431,
+          "candidate_training": 73.38801705464721,
+          "independent_validation": 25.309842674061656
+        },
+        "other_seconds": 0.27649505622684956,
+        "build": {
+          "reused": true,
+          "manifest": {
+            "inputs": {
+              "autotune/src/autotune_kernels.cpp": "bafe94f01ac0ca8b3b8c7afaa842df887f0174b9f0ecb203bc51ae905cc5d2fe",
+              "autotune/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "autotune_v2/build_kernels.py": "57e968b8a3d7e991b7dd86c2d7953b78d7a0bdedd8eade27b0425258d4c68a24",
+              "experiments/v2/build_candidates.py": "142b0f1cebddd9ee3db09d0edcf1000bc2a516cc82f24f2f02f4b488ffb6de89",
+              "experiments/v2/build_profile.py": "dd5dad962342951590f4f52c6369f01ec36c4d3d5144c73c03d08c01ee9aaf43",
+              "experiments/v3/build_compact.py": "41c0e42405f5be6179ed7c3647041f20a7ab351aab625764e85f6ca710f2a179",
+              "experiments/v3/integrated_build.py": "05892cc4a5c53589c580bb7ed5f1e11c3768944836d71d10c11d2f0ce6ce4246",
+              "experiments/v3/build_avx512.py": "9e3fac87138459262ad5adc95e05e634630d6e6e6b7aa661c39e960be6f8f99b",
+              "experiments/v3/avx512_candidate.cpp": "0d51d4caf79ad1ef5dc23543be106910b0dc47e9d8ad9ea9febb488a0583a311"
+            },
+            "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+            "products": {
+              "autotune_v2/build/libautotune.so": "1e1235b8e6f8c684d60f58ec1d77f962a4c46d5997db118c0add953ae89f966e",
+              "autotune_v2/build/build.json": "96f8dce548a00aed126a7123a9d7eb306ab907da848acb710c0b28fb70d641fc",
+              "autotune_v2/src/autotune_kernels.cpp": "bff9d3419d69ed8b9b479fa4061a95fe8c3597be1722b5984666de8a2758d491",
+              "autotune_v2/src/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "experiments/v3/build/compact.so": "fdcf46985b6addb71a0129835ca735fd6755e202e611a569251904b1ec76ffa1",
+              "experiments/v3/build/compact.cpp": "20f0eb524771a95503fe79c6a3064ee51f7229bdf0416c8e7f5060197ebc4cde",
+              "experiments/v3/build/build.json": "af1017af03f81436447d1f0ec2cdc14b99eb2783eed10b57c8cff3090b5fa5ca",
+              "experiments/v3/build/avx512/candidate.so": "2cce4a1179d37c8415ae2540bddb5fcf34a1b8ec56b7652b00c1575af4fba84d",
+              "experiments/v3/build/avx512/candidate.cpp": "13926e8cc26b50a7383e9cc45477803a8dbf13173e11197825e9be0d1a5cb993",
+              "experiments/v3/build/avx512/benchmark.cpp": "6e6ebb9c5ec6ce89a4d9d2fa20baeb3c685b39d147d6c6eb9af565af56f11fc5",
+              "experiments/v3/build/avx512/build.json": "4119ba10ae3b5b0fe197f20ac00304b3e9de6bd4beb97925dcd14ada4fda1431"
+            }
+          }
+        },
+        "newly_calibrated": 4,
+        "reused": 0,
+        "results": [
+          {
+            "label": "sift1m_q1_k10",
+            "status": "calibrated",
+            "mode": 100,
+            "actual_layout": "compact",
+            "payload_bytes": 132000000,
+            "owned_float_bytes": 0,
+            "calibration_reference_bytes": 512000000,
+            "index_build_seconds": 1.4410670474171638
+          },
+          {
+            "label": "sift1m_q128_k100",
+            "status": "calibrated",
+            "mode": 303,
+            "actual_layout": "compact",
+            "payload_bytes": 132000000,
+            "owned_float_bytes": 0,
+            "calibration_reference_bytes": 512000000,
+            "index_build_seconds": 1.4410670474171638
+          },
+          {
+            "label": "glove25_q1_k10",
+            "status": "calibrated",
+            "mode": 7,
+            "actual_layout": "legacy",
+            "payload_bytes": 118352064,
+            "owned_float_bytes": 118351400,
+            "calibration_reference_bytes": 118351400,
+            "index_build_seconds": 0.6207563765347004
+          },
+          {
+            "label": "glove25_q128_k10",
+            "status": "calibrated",
+            "mode": 7,
+            "actual_layout": "legacy",
+            "payload_bytes": 118352064,
+            "owned_float_bytes": 118351400,
+            "calibration_reference_bytes": 118351400,
+            "index_build_seconds": 0.6207563765347004
+          }
+        ],
+        "oracle_calls": [
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 1,
+            "queries": 1,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          },
+          {
+            "cache_hits": 128,
+            "queries": 128,
+            "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+            "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+            "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+          }
+        ],
+        "source_sha256": "b5571b36d1057ef1c36bf9b8c6acc290ea86c94144e50f88cd48ba30273419f9",
+        "screening_counts": {
+          "direct_fine": 3,
+          "coarse": 1,
+          "cross_k": 0
+        },
+        "scope": "Common v3 driver; legacy/compact layout crossed with full/halving strategy. Reference float data retained only during calibration. Timings exclude interpreter/import startup; caller may record process wall time separately."
+      }
+    },
+    {
+      "version": "v4",
+      "repeat": 2,
+      "wall_seconds": 31.100982684642076,
+      "result": {
+        "status": "passed",
+        "identity": {
+          "schema": 1,
+          "cpus": [
+            19
+          ],
+          "threads": 1,
+          "machine": "x86_64",
+          "cpu": {
+            "model name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+            "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cdp_l3 invpcid_single pti intel_ppin ssbd mba ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm mpx rdt_a avx512f avx512dq rdseed adx smap clflushopt clwb intel_pt avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local dtherm ida arat pln pts pku ospke md_clear flush_l1d arch_capabilities",
+            "vendor_id": "GenuineIntel",
+            "cpu family": "6",
+            "model": "85",
+            "stepping": "4"
+          },
+          "protocol": {
+            "version": 1,
+            "budget_seconds": 6.0,
+            "fine_repeats": 3,
+            "close_repeats": 2,
+            "close_ratio": 1.05,
+            "improvement_ratio": 1.03,
+            "coarse_topologies": "all divisors of fixed T",
+            "queries": "v3 disjoint train/validation/confirmation partitions"
+          },
+          "sources": {
+            "parallel_index.py": "a1cde2d4a424127416797e046ee6d71f92f78965518a7b0c49ae68d2f76644e8",
+            "index_io.py": "7250fb74e210fddb940e10c87d9a1fa796334bd0b59edb0e069c27032014e279",
+            "selection.py": "626056e122facbc84d6db2ec62a341bbb6d9ff50325021f1ab127e2696de4fc9",
+            "calibrate_v4.py": "886dd264562db4868cfac3b8c2fef3ddd97fb649a974a415c6e795675e2a5555",
+            "common.py": "66e650b76e1a651e0243076306b4c0f9494b9e7be33e057fd8d50a6f1fd7f85d",
+            "build/libv4.so": "989c9ceaf4398b714cc795f924a1652244fc10a61b9dbd3614b4d36295b86c36"
+          }
+        },
+        "configs": [
+          [
+            "sift1m",
+            1,
+            10
+          ],
+          [
+            "sift1m",
+            128,
+            100
+          ],
+          [
+            "glove25",
+            1,
+            10
+          ],
+          [
+            "glove25",
+            128,
+            10
+          ]
+        ],
+        "records": [
+          {
+            "label": "sift1m-q1-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+              "n": 1000000,
+              "d": 128,
+              "nq": 1,
+              "k": 10,
+              "plan": [
+                100,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+            },
+            "seconds": 5.546530079096556
+          },
+          {
+            "label": "sift1m-q128-k100",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+              "n": 1000000,
+              "d": 128,
+              "nq": 128,
+              "k": 100,
+              "plan": [
+                303,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+            },
+            "seconds": 13.18353652767837
+          },
+          {
+            "label": "glove25-q1-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+              "n": 1183514,
+              "d": 25,
+              "nq": 1,
+              "k": 10,
+              "plan": [
+                7,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+            },
+            "seconds": 1.4876571986824274
+          },
+          {
+            "label": "glove25-q128-k10",
+            "status": "calibrated",
+            "entry": {
+              "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+              "n": 1183514,
+              "d": 25,
+              "nq": 128,
+              "k": 10,
+              "plan": [
+                7,
+                1,
+                1
+              ],
+              "validated": true,
+              "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+            },
+            "seconds": 8.457605453208089
+          }
+        ],
+        "setup": {
+          "sift1m": {
+            "data_seconds": 0.3944479413330555,
+            "index_seconds": 0.5029396526515484,
+            "stages": {
+              "header_mapping": 0.00021941028535366058,
+              "checksum_and_copy": 0.5011579263955355,
+              "native_bind": 0.0006051827222108841
+            },
+            "index_sha256": "f5258ab3f517e83251502f6105e447fd8f6e87592de439eab39ffc3a31006f38"
+          },
+          "glove25": {
+            "data_seconds": 0.10470391251146793,
+            "index_seconds": 0.33406889997422695,
+            "stages": {
+              "header_mapping": 0.0001772996038198471,
+              "checksum_and_copy": 0.3335198387503624,
+              "native_bind": 0.00026351772248744965
+            },
+            "index_sha256": "dbc9d08a4acc0f47db621f4327e376866cb449df468f1f728f9c976cd93d6eb9"
+          }
+        },
+        "profile_status": "missing or invalid",
+        "elapsed_seconds": 30.96435804851353
+      }
+    }
+  ],
+  "scope": "Four representative configurations, three fresh processes. v3 published halving vs v4 budgeted selection; inspect exclusive calibration stages separately from index persistence and process startup."
+}

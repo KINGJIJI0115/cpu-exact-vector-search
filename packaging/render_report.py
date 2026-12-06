@@ -13,6 +13,7 @@ from reportlab.platypus import (
     HRFlowable,
     Image,
     KeepTogether,
+    PageBreak,
     Paragraph,
     SimpleDocTemplate,
     Spacer,
@@ -251,6 +252,10 @@ while i < len(lines):
     line = raw_line.strip()
     i += 1
     if not line:
+        continue
+    if line == '<!-- pagebreak -->':
+        flush_abstract()
+        story.append(PageBreak())
         continue
 
     # Title

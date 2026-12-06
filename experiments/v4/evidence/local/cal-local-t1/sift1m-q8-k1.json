@@ -1,0 +1,426 @@
+{
+  "entry": {
+    "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+    "n": 1000000,
+    "d": 128,
+    "nq": 8,
+    "k": 1,
+    "plan": [
+      200,
+      1,
+      1
+    ],
+    "validated": true,
+    "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+  },
+  "elapsed_seconds": 0.772037217000161,
+  "stages": {
+    "oracle": 0.4898515659997429,
+    "candidate": 0.25792188500190605,
+    "training_check": 0.0013737619997300499,
+    "validation": 0.020188093000342633
+  },
+  "other_seconds": 0.0027019109984394163,
+  "budget_seconds": 6.0,
+  "budget_scope": "Measured native/public search calls only; checked between complete coarse calls and complete fine rounds. Validation and oracle preparation separately timed.",
+  "exhausted": false,
+  "available_plans": 6,
+  "measured_plans": 6,
+  "prior": [
+    {
+      "tq": 1,
+      "tn": 1,
+      "q_sub": 8,
+      "prior_modes": [
+        7,
+        7
+      ]
+    }
+  ],
+  "raw": [
+    {
+      "stage": "coarse",
+      "batch": 0,
+      "plan": [
+        7,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.011540054000306554
+    },
+    {
+      "stage": "coarse",
+      "batch": 0,
+      "plan": [
+        202,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.009281036000174936
+    },
+    {
+      "stage": "coarse",
+      "batch": 0,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.009207542999774887
+    },
+    {
+      "stage": "coarse",
+      "batch": 0,
+      "plan": [
+        203,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.011694157999954768
+    },
+    {
+      "stage": "coarse",
+      "batch": 0,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.009115200999985973
+    },
+    {
+      "stage": "coarse",
+      "batch": 0,
+      "plan": [
+        100,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.020401425000272866
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.00966294799991374
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.009798140000384592
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.009404806000020471
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 0,
+      "seconds": 0.009688203000223439
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 1,
+      "seconds": 0.009267489000194473
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 1,
+      "seconds": 0.009079116000066279
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 1,
+      "seconds": 0.009142502000031527
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 1,
+      "seconds": 0.009268025999972451
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 2,
+      "seconds": 0.009261011000035069
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 2,
+      "seconds": 0.00909132300012061
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 2,
+      "seconds": 0.010274873000071238
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 2,
+      "seconds": 0.009419667000202026
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 3,
+      "seconds": 0.009091961000194715
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 3,
+      "seconds": 0.009479509999891889
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 3,
+      "seconds": 0.009196169999995618
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 3,
+      "seconds": 0.009264939999866328
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 4,
+      "seconds": 0.00908448700010922
+    },
+    {
+      "stage": "fine",
+      "batch": 0,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 4,
+      "seconds": 0.009105593000185763
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        201,
+        1,
+        1
+      ],
+      "repeat": 4,
+      "seconds": 0.009044896999967023
+    },
+    {
+      "stage": "fine",
+      "batch": 1,
+      "plan": [
+        200,
+        1,
+        1
+      ],
+      "repeat": 4,
+      "seconds": 0.009056805999989592
+    }
+  ],
+  "fine_medians": {
+    "200:1:1": [
+      0.009267489000194473,
+      0.009264939999866328
+    ],
+    "201:1:1": [
+      0.009091961000194715,
+      0.009268025999972451
+    ]
+  },
+  "validation": [
+    {
+      "batch": 0,
+      "query_indices": [
+        9925,
+        9576,
+        663,
+        7264,
+        638,
+        1337,
+        8806,
+        7012
+      ],
+      "check": {
+        "correct": true,
+        "max_rank_gap": 0.0
+      }
+    },
+    {
+      "batch": 1,
+      "query_indices": [
+        8300,
+        750,
+        8383,
+        1965,
+        3154,
+        4451,
+        9128,
+        1063
+      ],
+      "check": {
+        "correct": true,
+        "max_rank_gap": 0.0
+      }
+    }
+  ],
+  "oracle_calls": [
+    {
+      "cache_hits": 8,
+      "queries": 8,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 8,
+      "queries": 8,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 8,
+      "queries": 8,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    },
+    {
+      "cache_hits": 8,
+      "queries": 8,
+      "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+      "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+      "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+    }
+  ],
+  "train_query_indices": [
+    [
+      5836,
+      217,
+      421,
+      208,
+      4186,
+      5875,
+      5935,
+      9589
+    ],
+    [
+      8359,
+      6319,
+      2972,
+      4414,
+      8447,
+      3309,
+      9537,
+      4580
+    ]
+  ]
+}

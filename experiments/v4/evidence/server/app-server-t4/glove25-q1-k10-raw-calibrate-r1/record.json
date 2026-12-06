@@ -1,0 +1,461 @@
+{
+  "dataset": "glove25",
+  "nq": 1,
+  "k": 10,
+  "threads": 4,
+  "state": "raw-calibrate",
+  "repeat": 1,
+  "wall_seconds": 3.9934108406305313,
+  "milestones": [
+    {
+      "batches": 1,
+      "child_elapsed_seconds": 3.1387366112321615,
+      "search_seconds": 0.0038364455103874207,
+      "last_batch_seconds": 0.0038364455103874207,
+      "parent_elapsed_seconds": 3.2594590317457914
+    },
+    {
+      "batches": 10,
+      "child_elapsed_seconds": 3.171164272353053,
+      "search_seconds": 0.036198122426867485,
+      "last_batch_seconds": 0.0036056693643331528,
+      "parent_elapsed_seconds": 3.29184634052217
+    },
+    {
+      "batches": 100,
+      "child_elapsed_seconds": 3.4463130719959736,
+      "search_seconds": 0.3111320938915014,
+      "last_batch_seconds": 0.0029159560799598694,
+      "parent_elapsed_seconds": 3.5669934451580048
+    }
+  ],
+  "correctness": {
+    "correct": true,
+    "max_rank_gap": 5.551115123125783e-17
+  },
+  "child": {
+    "status": "passed",
+    "state": "raw-calibrate",
+    "cpus": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "stages": {
+      "queries_read": 0.015467332676053047,
+      "database_read": 0.10345492884516716,
+      "index_build": 0.45621990598738194,
+      "index_save": 1.160196302458644,
+      "thread_pool": 0.0005028638988733292,
+      "calibration": 1.3931468352675438
+    },
+    "created_indexes": [
+      {
+        "name": "created.v4idx",
+        "bytes": 118358016,
+        "sha256": "dbc9d08a4acc0f47db621f4327e376866cb449df468f1f728f9c976cd93d6eb9"
+      }
+    ],
+    "preparation_seconds": 3.1347571797668934,
+    "other_preparation_seconds": 0.005769010633230209,
+    "milestones": [
+      {
+        "batches": 1,
+        "child_elapsed_seconds": 3.1387366112321615,
+        "search_seconds": 0.0038364455103874207,
+        "last_batch_seconds": 0.0038364455103874207
+      },
+      {
+        "batches": 10,
+        "child_elapsed_seconds": 3.171164272353053,
+        "search_seconds": 0.036198122426867485,
+        "last_batch_seconds": 0.0036056693643331528
+      },
+      {
+        "batches": 100,
+        "child_elapsed_seconds": 3.4463130719959736,
+        "search_seconds": 0.3111320938915014,
+        "last_batch_seconds": 0.0029159560799598694
+      }
+    ],
+    "search_times": [
+      0.0038364455103874207,
+      0.0035687536001205444,
+      0.0035898108035326004,
+      0.0036216191947460175,
+      0.0036025941371917725,
+      0.003596397116780281,
+      0.003581831231713295,
+      0.00359952449798584,
+      0.003595476970076561,
+      0.0036056693643331528,
+      0.0036528315395116806,
+      0.00360991433262825,
+      0.003594515845179558,
+      0.003677045926451683,
+      0.003655804321169853,
+      0.0036514848470687866,
+      0.003625236451625824,
+      0.003589332103729248,
+      0.0036251917481422424,
+      0.003627551719546318,
+      0.003469230607151985,
+      0.0034459438174962997,
+      0.0034775324165821075,
+      0.003476472571492195,
+      0.003468068316578865,
+      0.003307349979877472,
+      0.0033641159534454346,
+      0.0033597219735383987,
+      0.0032836105674505234,
+      0.003233775496482849,
+      0.003227442502975464,
+      0.0031830351799726486,
+      0.003142682835459709,
+      0.0031417515128850937,
+      0.003159062936902046,
+      0.0031284410506486893,
+      0.003069857135415077,
+      0.0030666235834360123,
+      0.0030481480062007904,
+      0.0030691009014844894,
+      0.002996804192662239,
+      0.0030444785952568054,
+      0.0030015017837285995,
+      0.0029421821236610413,
+      0.0029175560921430588,
+      0.0029454566538333893,
+      0.0029188282787799835,
+      0.002888856455683708,
+      0.002917749807238579,
+      0.0029272977262735367,
+      0.0029016677290201187,
+      0.0028819777071475983,
+      0.002875186502933502,
+      0.0029218830168247223,
+      0.0029541365802288055,
+      0.0029024481773376465,
+      0.0028764382004737854,
+      0.002878880128264427,
+      0.002881379798054695,
+      0.0028973333537578583,
+      0.0028751324862241745,
+      0.0028836559504270554,
+      0.0028634406626224518,
+      0.002879764884710312,
+      0.0028749797493219376,
+      0.002882217988371849,
+      0.0028908848762512207,
+      0.002877766266465187,
+      0.0028788577765226364,
+      0.0028706956654787064,
+      0.002856748178601265,
+      0.0028687287122011185,
+      0.002856772392988205,
+      0.002842305228114128,
+      0.002870403230190277,
+      0.002872055396437645,
+      0.00284508615732193,
+      0.0028816647827625275,
+      0.0028793178498744965,
+      0.002859119325876236,
+      0.0028453730046749115,
+      0.0028561558574438095,
+      0.002859828993678093,
+      0.002857128158211708,
+      0.002888329327106476,
+      0.0028930529952049255,
+      0.002885434776544571,
+      0.0028931722044944763,
+      0.0029083620756864548,
+      0.0029081590473651886,
+      0.002880563959479332,
+      0.002891339361667633,
+      0.002893604338169098,
+      0.0028651487082242966,
+      0.0028678160160779953,
+      0.0028723012655973434,
+      0.0028861351311206818,
+      0.002877628430724144,
+      0.0028759650886058807,
+      0.0029159560799598694
+    ],
+    "steady_rss_kib": 153388,
+    "peak_rss_kib": 1041560,
+    "query_indices": [
+      1025
+    ],
+    "calibration": {
+      "entry": {
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 1,
+        "k": 10,
+        "plan": [
+          7,
+          1,
+          4
+        ],
+        "validated": true,
+        "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+      },
+      "elapsed_seconds": 1.3930796515196562,
+      "stages": {
+        "oracle": 1.247354967519641,
+        "candidate": 0.09516066499054432,
+        "training_check": 0.03386128693819046,
+        "validation": 0.0077657513320446014
+      },
+      "other_seconds": 0.008936980739235878,
+      "budget_seconds": 6.0,
+      "budget_scope": "Measured native/public search calls only; checked between complete coarse calls and complete fine rounds. Validation and oracle preparation separately timed.",
+      "exhausted": false,
+      "available_plans": 2,
+      "measured_plans": 2,
+      "prior": [
+        {
+          "tq": 1,
+          "tn": 4,
+          "q_sub": 1,
+          "prior_modes": []
+        }
+      ],
+      "raw": [
+        {
+          "stage": "coarse",
+          "batch": 0,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 0,
+          "seconds": 0.0036482475697994232
+        },
+        {
+          "stage": "coarse",
+          "batch": 0,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 0,
+          "seconds": 0.00923139601945877
+        },
+        {
+          "stage": "fine",
+          "batch": 0,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 0,
+          "seconds": 0.01001683622598648
+        },
+        {
+          "stage": "fine",
+          "batch": 0,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 0,
+          "seconds": 0.003733951598405838
+        },
+        {
+          "stage": "fine",
+          "batch": 1,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 0,
+          "seconds": 0.003555547446012497
+        },
+        {
+          "stage": "fine",
+          "batch": 1,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 0,
+          "seconds": 0.010533807799220085
+        },
+        {
+          "stage": "fine",
+          "batch": 0,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 1,
+          "seconds": 0.00371563620865345
+        },
+        {
+          "stage": "fine",
+          "batch": 0,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 1,
+          "seconds": 0.01083575002849102
+        },
+        {
+          "stage": "fine",
+          "batch": 1,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 1,
+          "seconds": 0.01071126013994217
+        },
+        {
+          "stage": "fine",
+          "batch": 1,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 1,
+          "seconds": 0.003501554951071739
+        },
+        {
+          "stage": "fine",
+          "batch": 0,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 2,
+          "seconds": 0.003453550860285759
+        },
+        {
+          "stage": "fine",
+          "batch": 0,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 2,
+          "seconds": 0.00977911613881588
+        },
+        {
+          "stage": "fine",
+          "batch": 1,
+          "plan": [
+            7,
+            1,
+            4
+          ],
+          "repeat": 2,
+          "seconds": 0.003412403166294098
+        },
+        {
+          "stage": "fine",
+          "batch": 1,
+          "plan": [
+            121,
+            1,
+            4
+          ],
+          "repeat": 2,
+          "seconds": 0.009031606838107109
+        }
+      ],
+      "fine_medians": {
+        "7:1:4": [
+          0.00371563620865345,
+          0.003501554951071739
+        ],
+        "121:1:4": [
+          0.01001683622598648,
+          0.010533807799220085
+        ]
+      },
+      "validation": [
+        {
+          "batch": 0,
+          "query_indices": [
+            9925
+          ],
+          "check": {
+            "correct": true,
+            "max_rank_gap": 5.551115123125783e-17
+          }
+        },
+        {
+          "batch": 1,
+          "query_indices": [
+            8300
+          ],
+          "check": {
+            "correct": true,
+            "max_rank_gap": 0.0
+          }
+        }
+      ],
+      "oracle_calls": [
+        {
+          "cache_hits": 1,
+          "queries": 1,
+          "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+          "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+          "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+        },
+        {
+          "cache_hits": 1,
+          "queries": 1,
+          "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+          "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+          "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+        },
+        {
+          "cache_hits": 1,
+          "queries": 1,
+          "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+          "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+          "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+        },
+        {
+          "cache_hits": 1,
+          "queries": 1,
+          "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+          "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+          "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+        }
+      ],
+      "train_query_indices": [
+        [
+          5836
+        ],
+        [
+          8359
+        ]
+      ]
+    },
+    "faiss_method": null
+  },
+  "oracle": {
+    "cache_hits": 1,
+    "queries": 1,
+    "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  }
+}

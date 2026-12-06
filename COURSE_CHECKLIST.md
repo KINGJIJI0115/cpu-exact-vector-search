@@ -1,25 +1,33 @@
-# 课程要求与 v3 提交材料对照
+# 课程要求与 v4 提交材料对照
 
 赵信喆　51295903131
 
-| 课程要求 | 提交内容 |
-|---|---|
-| 研究意义、方法、实验结果、相关工作对比 | `report/` 目录下的课程研究报告（PDF 及 Markdown）；第五轮搜索与第六轮端到端报告 |
-| 真实应用负载、明确指标 | SIFT 图像描述子和 GloVe 词向量的精确 Top-K 检索；批延迟、吞吐、索引/进程内存、准备时间和应用总耗时 |
-| 先测瓶颈再优化 | 第一轮距离循环采样与校准成本拆分，第四轮服务器默认 BLAS 差距分析 |
-| 至少两个软硬件不同层次 | 紧凑数据布局与内存、自研 AVX2/AVX-512 指令计算、运行时按需校准与选择缓存，三层都有测量 |
-| 测量、分析、优化、验证闭环 | 六轮实验：布局/策略消融、A/B/C/D 组合、多轮选择、双机完整对照、首次使用与成本回收 |
-| 源代码 | `experiments/v3/`、`autotune_v2/`、`autotune/src/`、`baseline/src/` 及构建/回归/实验脚本 |
-| 环境与配置清单 | `ENVIRONMENT.md`、`baseline/requirements.txt`、`autotune_v2/goal_scope.json`，逐轮机器与构建记录 |
-| 原始、中间和结果数据 | 完整包 `baseline/data/` 原始负载；各轮 `evidence/` 的训练/验证、查询编号、原始计时、CSV/JSON、答案与图表；可重建答案缓存说明见复现指南 |
-| 一键或分步复现 | `reproduce.sh` 默认 v3，支持快速/完整/双 BLAS；`REPRODUCE.md` 提供前置条件、步骤与输出 |
-| 加分项：全自动化执行 | 依次完成构建、回归、Z3、负载准备、校准、Faiss 同轮比较、报告和记录压缩包 |
-| 加分项：AI 辅助 | `AI_ASSISTANCE_FINAL.md` 和逐轮工具记录，运行不需要在线 AI |
-| 加分项：形式化验证 | 六组 Z3 脚本：有界 Top-K、字节平方差、整数内积、紧凑分派、AVX-512 算术/布局、能力与缓存分派；保留变异反例和原生回归 |
-| 文件完整性和独立验收 | 包内 `MANIFEST.json`、`verify_bundle.py`、数据哈希；Release 的 `SHA256SUMS.txt`、验收记录和验证附件 |
+研究题目：面向多核 CPU 的精确向量检索并行化与索引加载优化。
 
-三个完整负载随 Release ZIP 提供；源码仓库通过导入工具使用同一份数据。SIFT1M 和 GloVe25 为正式性能主负载，SIFTsmall 用于换库与正确性回归。
+| 课程要求 | 本项目的对应内容 | 材料位置 |
+|---|---|---|
+| 研究意义 | 缩短重启后的索引准备时间，使已有单线程检索实现利用多个核心 | 课程报告的研究问题与瓶颈分析 |
+| 研究方法 | 先拆分准备成本，再实现持久化、mmap、原生线程池、2D 分片与预算校准 | experiments/v4/METHOD.md、PLAN.md |
+| 实验结果 | 查询耗时、吞吐、线程扩展、内存、校准时间及完成 1/10/100 批请求的总时间 | report/、experiments/v4/summary/ |
+| 相关工作对比 | 同轮 v3；同资源 Faiss 默认、direct 阈值、BLAS 阈值和 SIFT 精确 SQ8；双方均有文件加载组 | 各 final-*、app-* 原始记录 |
+| 真实应用负载 | SIFT 图像描述子与 GloVe 词向量的全库 Top-K 检索；明确批延迟与每秒查询数 | DATA_SOURCES.md、DATA_MANIFEST.json |
+| 测量、分析、优化、验证 | E0 准备瓶颈，E1 索引复用，E2/E3 多核与分片，E4 校准，E5/E6 消融与应用，E7 双机确认，E8 独立解压 | 实验方法和证据索引 |
+| 不同层次一：存储与内存 | 可校验的对齐索引、普通加载、只读映射、减少转换与复制 | index_io.py、parallel_index.py、E1/E5/E6 |
+| 不同层次二：CPU 并行与调度 | 可复用原生线程池、查询/数据库/2D 切分、对齐工作区、K 路合并和 CPU 绑定 | src/runtime.cpp、src/buffer.hpp、E2/E3 |
+| 运行时策略层 | 时间预算、单线程子批先验、独立验证、身份检查与原子选择文件 | calibrate_v4.py、selection.py、E4 |
+| 既有算法和指令层 | 流式 Top-K、AoSoA、无损整数表示、AVX2/AVX-512 内核继续作为基础 | baseline/、autotune_v2/、experiments/v2/、experiments/v3/ |
+| 源代码 | 自研核心、构建、验证、实验、统计、图表及报告脚本 | experiments/v4/ 与根目录入口 |
+| 环境与配置 | 编译开关、固定数值依赖、CPU 集合、线程、实际库信息 | ENVIRONMENT.md、baseline/requirements.txt、各组 manifest/build JSON |
+| 原始/中间/结果数据 | 三份原始负载；派生索引可重建；训练/验证记录、查询编号、逐次计时、返回结果、统计 CSV/JSON | 完整包 baseline/data/、各 evidence/ 与 summary/ |
+| 一键或分步复现 | 一条入口完成环境准备、构建、检查、数据准备、校准、Faiss 对照、统计和本机 PDF | reproduce.sh、reproduce_v4.py、REPRODUCE_V4.md |
+| 加分：全自动化执行 | 快速、完整和扩展模式；阶段失败退出并保留日志；成功生成 SUCCESS.json | 一键入口和独立解压验收记录 |
+| 加分：AI 辅助 | 保留修订方案、实现与问题修正过程，测量结果由原始数据核对 | AI_ASSISTANCE_FINAL.md、PLAN.md、METHOD.md |
+| 加分：形式化验证 | 原六组模型继续执行；新增文件头边界、分片覆盖、局部 Top-K 合并三组规约及变异反例 | FORMAL.md、formal.py、各 formal-* 结果 |
+| 原生实现检查 | API 边界、持久化往返、实际负载、缓存失效、ASan/UBSan、TSan 与库依赖审计 | test_*.py、sanitizers.py、audit_native.py |
+| 最终完整性 | 文件清单、数据 SHA256、最终 ZIP 独立解压、全新依赖和选择验证 | MANIFEST.json、Release 验收记录与 SHA256SUMS.txt |
 
-阅读入口是根目录 `START_HERE.md` 与课程报告。`history/` 和各轮文档保留历史过程，当前默认入口为 v3。
+阅读 START_HERE.md、课程报告和 REPRODUCE_V4.md。表中新实现位于 experiments/v4/，实测路径见 docs/V4_EVIDENCE_INDEX.md；v3 材料继续保留。
 
-补充：形式化结论针对脚本写明的模型与整数范围，编译后的原生实现另以边界回归和同源安全检查验证。正式性能、后续复查和应用总耗时分别保存。
+原始负载 baseline/data/ 与早期入口 baseline/reproduce.sh 随完整 Release ZIP 提供；源码仓库默认使用根目录 reproduce.sh，也可从完整包导入数据。
+
+补充：形式化范围见 FORMAL.md，性能按机器、线程和配置报告；逻辑访问率与硬件计数器分开表述。运行前置条件见复现指南。

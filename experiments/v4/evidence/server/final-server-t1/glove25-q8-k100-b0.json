@@ -1,0 +1,354 @@
+{
+  "summary": {
+    "dataset": "glove25",
+    "nq": 8,
+    "k": 100,
+    "batch": 0,
+    "threads": 1,
+    "plan": [
+      7,
+      1,
+      1
+    ],
+    "seconds": 0.028683660551905632,
+    "best_faiss": "faiss_blas",
+    "faiss_seconds": 0.06452738679945469,
+    "gain": 2.2496217553086244,
+    "faster_or_equal": true,
+    "correct": true,
+    "v3_seconds": 0.027995334938168526,
+    "gain_vs_v3": 0.976002867120411
+  },
+  "raw": [
+    {
+      "method": "faiss_flat",
+      "repeat": 0,
+      "seconds": 0.1154008973389864
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 0,
+      "seconds": 0.11572503857314587
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 0,
+      "seconds": 0.06430092453956604
+    },
+    {
+      "method": "v4",
+      "repeat": 0,
+      "seconds": 0.028095219284296036
+    },
+    {
+      "method": "v3",
+      "repeat": 0,
+      "seconds": 0.027650251984596252
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 1,
+      "seconds": 0.12018920294940472
+    },
+    {
+      "method": "v3",
+      "repeat": 1,
+      "seconds": 0.029109947383403778
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 1,
+      "seconds": 0.06618348881602287
+    },
+    {
+      "method": "v4",
+      "repeat": 1,
+      "seconds": 0.028683660551905632
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 1,
+      "seconds": 0.11698300763964653
+    },
+    {
+      "method": "v3",
+      "repeat": 2,
+      "seconds": 0.027998296543955803
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 2,
+      "seconds": 0.11621863581240177
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 2,
+      "seconds": 0.06447583250701427
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 2,
+      "seconds": 0.11507950536906719
+    },
+    {
+      "method": "v4",
+      "repeat": 2,
+      "seconds": 0.028879858553409576
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 3,
+      "seconds": 0.06467784568667412
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 3,
+      "seconds": 0.11629198677837849
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 3,
+      "seconds": 0.11612564884126186
+    },
+    {
+      "method": "v3",
+      "repeat": 3,
+      "seconds": 0.02785557135939598
+    },
+    {
+      "method": "v4",
+      "repeat": 3,
+      "seconds": 0.02818222902715206
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 4,
+      "seconds": 0.06793466955423355
+    },
+    {
+      "method": "v3",
+      "repeat": 4,
+      "seconds": 0.029977865517139435
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 4,
+      "seconds": 0.11886448785662651
+    },
+    {
+      "method": "v4",
+      "repeat": 4,
+      "seconds": 0.029000047594308853
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 4,
+      "seconds": 0.11563203483819962
+    },
+    {
+      "method": "v3",
+      "repeat": 5,
+      "seconds": 0.027995334938168526
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 5,
+      "seconds": 0.11579202860593796
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 5,
+      "seconds": 0.06415200047194958
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 5,
+      "seconds": 0.11580295488238335
+    },
+    {
+      "method": "v4",
+      "repeat": 5,
+      "seconds": 0.028762437403202057
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 6,
+      "seconds": 0.11597862839698792
+    },
+    {
+      "method": "v3",
+      "repeat": 6,
+      "seconds": 0.027898870408535004
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 6,
+      "seconds": 0.06452738679945469
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 6,
+      "seconds": 0.11472398228943348
+    },
+    {
+      "method": "v4",
+      "repeat": 6,
+      "seconds": 0.028430821374058723
+    }
+  ],
+  "medians": {
+    "v4": 0.028683660551905632,
+    "faiss_flat": 0.11612564884126186,
+    "faiss_direct": 0.11572503857314587,
+    "faiss_blas": 0.06452738679945469,
+    "v3": 0.027995334938168526
+  },
+  "checks": {
+    "v4": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16
+    },
+    "faiss_flat": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16
+    },
+    "faiss_direct": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16
+    },
+    "faiss_blas": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16
+    },
+    "v3": {
+      "correct": true,
+      "max_rank_gap": 2.220446049250313e-16
+    }
+  },
+  "thread_settings": {
+    "faiss_flat": {
+      "omp": 1,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "threshold": 128000
+    },
+    "faiss_direct": {
+      "omp": 1,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "threshold": 1000000000
+    },
+    "faiss_blas": {
+      "omp": 1,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "threshold": 0
+    }
+  },
+  "query_indices": [
+    2508,
+    4318,
+    2627,
+    4058,
+    3373,
+    2897,
+    1269,
+    1564
+  ],
+  "oracle": {
+    "cache_hits": 8,
+    "queries": 8,
+    "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "native_stages": {
+    "scan_max": 0.0,
+    "scan_sum": 0.0,
+    "merge": 0.0
+  }
+}

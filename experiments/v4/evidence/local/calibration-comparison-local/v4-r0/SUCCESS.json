@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "identity": {
+    "schema": 1,
+    "cpus": [
+      0
+    ],
+    "threads": 1,
+    "machine": "x86_64",
+    "cpu": {
+      "model name": "Intel(R) Core(TM) Ultra 9 275HX",
+      "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities",
+      "vendor_id": "GenuineIntel",
+      "cpu family": "6",
+      "model": "198",
+      "stepping": "2"
+    },
+    "protocol": {
+      "version": 1,
+      "budget_seconds": 6.0,
+      "fine_repeats": 3,
+      "close_repeats": 2,
+      "close_ratio": 1.05,
+      "improvement_ratio": 1.03,
+      "coarse_topologies": "all divisors of fixed T",
+      "queries": "v3 disjoint train/validation/confirmation partitions"
+    },
+    "sources": {
+      "parallel_index.py": "a1cde2d4a424127416797e046ee6d71f92f78965518a7b0c49ae68d2f76644e8",
+      "index_io.py": "7250fb74e210fddb940e10c87d9a1fa796334bd0b59edb0e069c27032014e279",
+      "selection.py": "626056e122facbc84d6db2ec62a341bbb6d9ff50325021f1ab127e2696de4fc9",
+      "calibrate_v4.py": "886dd264562db4868cfac3b8c2fef3ddd97fb649a974a415c6e795675e2a5555",
+      "common.py": "66e650b76e1a651e0243076306b4c0f9494b9e7be33e057fd8d50a6f1fd7f85d",
+      "build/libv4.so": "0307c8e0d76ef670f41161027c495ef7ce23ae6227c71a222eeb55ab87680a4e"
+    }
+  },
+  "configs": [
+    [
+      "sift1m",
+      1,
+      10
+    ],
+    [
+      "sift1m",
+      128,
+      100
+    ],
+    [
+      "glove25",
+      1,
+      10
+    ],
+    [
+      "glove25",
+      128,
+      10
+    ]
+  ],
+  "records": [
+    {
+      "label": "sift1m-q1-k10",
+      "status": "calibrated",
+      "entry": {
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 1,
+        "k": 10,
+        "plan": [
+          7,
+          1,
+          1
+        ],
+        "validated": true,
+        "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+      },
+      "seconds": 0.5944067959990207
+    },
+    {
+      "label": "sift1m-q128-k100",
+      "status": "calibrated",
+      "entry": {
+        "database_hash": "c05e675d849854591c6d8eafbc77a0a061cf49f708ba8b9d87aa3f459e4a31a6",
+        "n": 1000000,
+        "d": 128,
+        "nq": 128,
+        "k": 100,
+        "plan": [
+          201,
+          1,
+          1
+        ],
+        "validated": true,
+        "query_sha256": "bf4c4c9db385017e63e7b0a9ccd8e3aab3744a02e053c135e000fa0b1dea2d6f"
+      },
+      "seconds": 5.113869618999161
+    },
+    {
+      "label": "glove25-q1-k10",
+      "status": "calibrated",
+      "entry": {
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 1,
+        "k": 10,
+        "plan": [
+          7,
+          1,
+          1
+        ],
+        "validated": true,
+        "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+      },
+      "seconds": 0.19087223799942876
+    },
+    {
+      "label": "glove25-q128-k10",
+      "status": "calibrated",
+      "entry": {
+        "database_hash": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+        "n": 1183514,
+        "d": 25,
+        "nq": 128,
+        "k": 10,
+        "plan": [
+          7,
+          1,
+          1
+        ],
+        "validated": true,
+        "query_sha256": "e639a5921f26d8aada0e36dbdc5315c1450d13213eae1ab23df5277e8d2c3087"
+      },
+      "seconds": 1.7380195309997362
+    }
+  ],
+  "setup": {
+    "sift1m": {
+      "data_seconds": 0.3032128470003954,
+      "index_seconds": 0.03220846200019878,
+      "stages": {
+        "header_mapping": 0.00010193199886998627,
+        "checksum_and_copy": 0.03131478100112872,
+        "native_bind": 0.0003207729987479979
+      },
+      "index_sha256": "f5258ab3f517e83251502f6105e447fd8f6e87592de439eab39ffc3a31006f38"
+    },
+    "glove25": {
+      "data_seconds": 0.12355514199953177,
+      "index_seconds": 0.040490642000804655,
+      "stages": {
+        "header_mapping": 0.00013227700037532486,
+        "checksum_and_copy": 0.040106323000145494,
+        "native_bind": 0.00018158900093112607
+      },
+      "index_sha256": "dbc9d08a4acc0f47db621f4327e376866cb449df468f1f728f9c976cd93d6eb9"
+    }
+  },
+  "profile_status": "missing or invalid",
+  "elapsed_seconds": 8.302550627000528
+}

@@ -1,0 +1,123 @@
+{
+  "dataset": "glove25",
+  "nq": 1,
+  "k": 10,
+  "threads": 8,
+  "best_plan": "v4:7:1:8",
+  "best_seconds": 0.0016419509997831483,
+  "best_faiss": "faiss_blas",
+  "gain": 2.695115749966455,
+  "medians": {
+    "v4:7:1:8": 0.0016419509997831483,
+    "v4:121:1:8": 0.0017755479998413648,
+    "faiss_flat": 0.004580400000122609,
+    "faiss_direct": 0.0045716459999312065,
+    "faiss_blas": 0.004425248000188731
+  },
+  "raw": [
+    {
+      "method": "faiss_direct",
+      "repeat": 0,
+      "seconds": 0.004471860000194283
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 0,
+      "seconds": 0.004580400000122609
+    },
+    {
+      "method": "v4:121:1:8",
+      "repeat": 0,
+      "seconds": 0.0017755479998413648
+    },
+    {
+      "method": "v4:7:1:8",
+      "repeat": 0,
+      "seconds": 0.0016242360002252099
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 0,
+      "seconds": 0.004425248000188731
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 1,
+      "seconds": 0.0045716459999312065
+    },
+    {
+      "method": "v4:7:1:8",
+      "repeat": 1,
+      "seconds": 0.0016419509997831483
+    },
+    {
+      "method": "v4:121:1:8",
+      "repeat": 1,
+      "seconds": 0.0017128430004049733
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 1,
+      "seconds": 0.004569660000015574
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 1,
+      "seconds": 0.004370833999928436
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 2,
+      "seconds": 0.004578795000270475
+    },
+    {
+      "method": "v4:121:1:8",
+      "repeat": 2,
+      "seconds": 0.0018823499999598425
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 2,
+      "seconds": 0.004972223000095255
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 2,
+      "seconds": 0.004705983999883756
+    },
+    {
+      "method": "v4:7:1:8",
+      "repeat": 2,
+      "seconds": 0.0017938080000021728
+    }
+  ],
+  "checks": {
+    "v4:7:1:8": {
+      "correct": true,
+      "max_rank_gap": 5.551115123125783e-17
+    },
+    "v4:121:1:8": {
+      "correct": true,
+      "max_rank_gap": 5.551115123125783e-17
+    },
+    "faiss_flat": {
+      "correct": true,
+      "max_rank_gap": 5.551115123125783e-17
+    },
+    "faiss_direct": {
+      "correct": true,
+      "max_rank_gap": 5.551115123125783e-17
+    },
+    "faiss_blas": {
+      "correct": true,
+      "max_rank_gap": 5.551115123125783e-17
+    }
+  },
+  "oracle": {
+    "cache_hits": 1,
+    "queries": 1,
+    "database_sha256": "5fa93a28637080fc8340965ebc678a99db3440b3fdafae43e4a3bd9041f22d25",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  }
+}

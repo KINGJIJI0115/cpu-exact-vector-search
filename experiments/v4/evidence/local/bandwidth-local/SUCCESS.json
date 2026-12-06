@@ -1,0 +1,434 @@
+{
+  "status": "passed",
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-mavx2",
+    "-ffp-contract=off",
+    "-pthread"
+  ],
+  "rows": [
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.014528539,
+        0.013033729,
+        0.013394171,
+        0.012860892,
+        0.012966294,
+        0.014550459,
+        0.013109301
+      ],
+      "cpus": [
+        0
+      ],
+      "median_seconds": 0.013109301,
+      "logical_gbps": 30.715076570444147
+    },
+    {
+      "threads": 2,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.009996485,
+        0.010058865,
+        0.009977004,
+        0.009894308,
+        0.01029811,
+        0.009881864,
+        0.009957662
+      ],
+      "cpus": [
+        0,
+        1
+      ],
+      "median_seconds": 0.009977004,
+      "logical_gbps": 40.358125946426405
+    },
+    {
+      "threads": 4,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.00774201,
+        0.007602553,
+        0.007728087,
+        0.007841956,
+        0.007571876,
+        0.007565428,
+        0.007541786
+      ],
+      "cpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "median_seconds": 0.007602553,
+      "logical_gbps": 52.96289075525024
+    },
+    {
+      "threads": 8,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.007382869,
+        0.007250579,
+        0.007213685,
+        0.007067446,
+        0.007384493,
+        0.007526435,
+        0.007523388
+      ],
+      "cpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "median_seconds": 0.007382869,
+      "logical_gbps": 54.538849869881204
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.014347841,
+        0.01579533,
+        0.013399051,
+        0.013692282,
+        0.013046224,
+        0.012977426,
+        0.012883455
+      ],
+      "cpus": [
+        1
+      ],
+      "median_seconds": 0.013399051,
+      "logical_gbps": 30.050873304385508
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.015021693,
+        0.012983888,
+        0.013357473,
+        0.012698563,
+        0.014686313,
+        0.014727053,
+        0.01302316
+      ],
+      "cpus": [
+        2
+      ],
+      "median_seconds": 0.013357473,
+      "logical_gbps": 30.144413093704177
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.014060144,
+        0.012706854,
+        0.013185902,
+        0.014930824,
+        0.013730692,
+        0.012968513,
+        0.012694558
+      ],
+      "cpus": [
+        3
+      ],
+      "median_seconds": 0.013185902,
+      "logical_gbps": 30.536643151147338
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.015885422,
+        0.015351651,
+        0.015386237,
+        0.015163813,
+        0.013099958,
+        0.014818017,
+        0.01554697
+      ],
+      "cpus": [
+        4
+      ],
+      "median_seconds": 0.015351651,
+      "logical_gbps": 26.22865670930117
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.014720236,
+        0.014011167,
+        0.014272306,
+        0.014253585,
+        0.013336002,
+        0.013864836,
+        0.012812497
+      ],
+      "cpus": [
+        5
+      ],
+      "median_seconds": 0.014011167,
+      "logical_gbps": 28.73801903867108
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.015888034,
+        0.012991473,
+        0.014640876,
+        0.014315687,
+        0.013766876,
+        0.012886658,
+        0.013203233
+      ],
+      "cpus": [
+        6
+      ],
+      "median_seconds": 0.013766876,
+      "logical_gbps": 29.24797056354688
+    },
+    {
+      "threads": 1,
+      "array_bytes": 134217728,
+      "logical_bytes_per_repeat": 402653184,
+      "checksum": 102376,
+      "seconds": [
+        0.012917394,
+        0.01483009,
+        0.015171175,
+        0.015591885,
+        0.015575491,
+        0.015828774,
+        0.01307941
+      ],
+      "cpus": [
+        7
+      ],
+      "median_seconds": 0.015171175,
+      "logical_gbps": 26.54067229466406
+    }
+  ],
+  "topology": {
+    "lscpu": [
+      {
+        "field": "Architecture:",
+        "data": "x86_64"
+      },
+      {
+        "field": "CPU op-mode(s):",
+        "data": "32-bit, 64-bit"
+      },
+      {
+        "field": "Address sizes:",
+        "data": "42 bits physical, 48 bits virtual"
+      },
+      {
+        "field": "Byte Order:",
+        "data": "Little Endian"
+      },
+      {
+        "field": "CPU(s):",
+        "data": "24"
+      },
+      {
+        "field": "On-line CPU(s) list:",
+        "data": "0-23"
+      },
+      {
+        "field": "Vendor ID:",
+        "data": "GenuineIntel"
+      },
+      {
+        "field": "Model name:",
+        "data": "Intel(R) Core(TM) Ultra 9 275HX"
+      },
+      {
+        "field": "CPU family:",
+        "data": "6"
+      },
+      {
+        "field": "Model:",
+        "data": "198"
+      },
+      {
+        "field": "Thread(s) per core:",
+        "data": "1"
+      },
+      {
+        "field": "Core(s) per socket:",
+        "data": "24"
+      },
+      {
+        "field": "Socket(s):",
+        "data": "1"
+      },
+      {
+        "field": "Stepping:",
+        "data": "2"
+      },
+      {
+        "field": "BogoMIPS:",
+        "data": "6144.00"
+      },
+      {
+        "field": "Flags:",
+        "data": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities"
+      },
+      {
+        "field": "Virtualization:",
+        "data": "VT-x"
+      },
+      {
+        "field": "Hypervisor vendor:",
+        "data": "Microsoft"
+      },
+      {
+        "field": "Virtualization type:",
+        "data": "full"
+      },
+      {
+        "field": "L1d cache:",
+        "data": "1.1 MiB (24 instances)"
+      },
+      {
+        "field": "L1i cache:",
+        "data": "1.5 MiB (24 instances)"
+      },
+      {
+        "field": "L2 cache:",
+        "data": "72 MiB (24 instances)"
+      },
+      {
+        "field": "L3 cache:",
+        "data": "36 MiB (1 instance)"
+      },
+      {
+        "field": "NUMA node(s):",
+        "data": "1"
+      },
+      {
+        "field": "NUMA node0 CPU(s):",
+        "data": "0-23"
+      },
+      {
+        "field": "Vulnerability Gather data sampling:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Ghostwrite:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Indirect target selection:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Itlb multihit:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability L1tf:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Mds:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Meltdown:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Mmio stale data:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Old microcode:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Reg file data sampling:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Retbleed:",
+        "data": "Mitigation; Enhanced IBRS"
+      },
+      {
+        "field": "Vulnerability Spec rstack overflow:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Spec store bypass:",
+        "data": "Mitigation; Speculative Store Bypass disabled via prctl"
+      },
+      {
+        "field": "Vulnerability Spectre v1:",
+        "data": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization"
+      },
+      {
+        "field": "Vulnerability Spectre v2:",
+        "data": "Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S"
+      },
+      {
+        "field": "Vulnerability Srbds:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Tsa:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Tsx async abort:",
+        "data": "Not affected"
+      },
+      {
+        "field": "Vulnerability Vmscape:",
+        "data": "Not affected"
+      }
+    ]
+  },
+  "scope": "Three 128 MiB arrays, seven timed repeats after warmup. 2 reads + 1 write logical volume; write allocate/cache effects are not hardware measured."
+}

@@ -1,0 +1,76 @@
+{
+  "system": "Linux",
+  "machine": "x86_64",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python_version": [
+    3,
+    10,
+    12
+  ],
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "cpu_model": "Intel(R) Core(TM) Ultra 9 275HX",
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "selected_cpu": 0,
+  "memory": {
+    "MemTotal": "16092844 kB",
+    "MemAvailable": "15287576 kB"
+  },
+  "free_disk_bytes": 902933204992,
+  "tested_environment": "Ubuntu 22.04 x86-64 / Python 3.10 / AVX2+FMA; other compatible Linux systems are not guaranteed tested",
+  "scope": "Compatibility preflight only; does not guarantee performance or successful dependency installation.",
+  "errors": [],
+  "status": "passed"
+}
+Looking in links: /mnt/d/系统优化/tmp/v4-wheelhouse
+Processing /mnt/d/系统优化/tmp/v4-wheelhouse/faiss_cpu-1.15.1-cp310-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing /mnt/d/系统优化/tmp/v4-wheelhouse/numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Processing /mnt/d/系统优化/tmp/v4-wheelhouse/packaging-26.3-py3-none-any.whl
+Processing /mnt/d/系统优化/tmp/v4-wheelhouse/threadpoolctl-3.8.0-py3-none-any.whl
+Processing /mnt/d/系统优化/tmp/v4-wheelhouse/h5py-3.12.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Installing collected packages: threadpoolctl, packaging, numpy, h5py, faiss-cpu
+Successfully installed faiss-cpu-1.15.1 h5py-3.12.1 numpy-2.2.6 packaging-26.3 threadpoolctl-3.8.0
+RUN verify_bundle
+RUN verify_workloads
+RUN environment
+RUN build
+RUN native_audit
+RUN index_tests
+RUN selection_tests
+RUN formal_v4
+RUN asan_ubsan
+RUN tsan
+RUN formal_verify.py
+RUN formal_verify_byte.py
+RUN formal_dot
+RUN formal_compact
+RUN formal_avx512
+RUN formal_registry
+RUN prepare_siftsmall
+RUN siftsmall
+RUN render_report
+{"status": "passed", "out": "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick"}

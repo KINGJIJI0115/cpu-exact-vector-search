@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "steps": [
+    {
+      "name": "native-audit-server",
+      "seconds": 0.07410100102424622,
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/audit_native.py",
+        "--out",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/native-audit-server.json"
+      ]
+    },
+    {
+      "name": "bandwidth-final-server",
+      "seconds": 8.415812719613314,
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/bandwidth.py",
+        "--cpus",
+        "19,18,17,16,15,14,13,12",
+        "--out",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/bandwidth-final-server"
+      ]
+    },
+    {
+      "name": "decompose-server-t4",
+      "seconds": 17.732438270002604,
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/decompose.py",
+        "--data",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/baseline/data",
+        "--indexes",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/indexes",
+        "--profile",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/profile-server-t4.json",
+        "--cpus",
+        "16,17,18,19",
+        "--out",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/decompose-server-t4.json"
+      ]
+    },
+    {
+      "name": "decompose-server-t8",
+      "seconds": 12.460566353052855,
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/decompose.py",
+        "--data",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/baseline/data",
+        "--indexes",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/indexes",
+        "--profile",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/profile-server-t8.json",
+        "--cpus",
+        "12,13,14,15,16,17,18,19",
+        "--out",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/decompose-server-t8.json"
+      ]
+    },
+    {
+      "name": "calibration-comparison-server",
+      "seconds": 505.6507591288537,
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/calibration_comparison.py",
+        "--data",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/baseline/data",
+        "--cache",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/.oracle_cache",
+        "--indexes",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/indexes",
+        "--out",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/calibration-comparison-server",
+        "--cpu",
+        "19"
+      ]
+    },
+    {
+      "name": "single-thread-recheck-server",
+      "seconds": 12.338287472724915,
+      "command": [
+        "/usr/bin/python3",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/check_single_thread.py",
+        "--data",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/baseline/data",
+        "--indexes",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/indexes",
+        "--profile",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/profile-server-t1.json",
+        "--v3-profile",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/v3-profile.json",
+        "--cpu",
+        "19",
+        "--out",
+        "/home/ubuntu/hdd2/zxz/vector-search-v4-course-20261206-01/experiments/v4/runs/single-thread-recheck-server.json"
+      ]
+    }
+  ]
+}

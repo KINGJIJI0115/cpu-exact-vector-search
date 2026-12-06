@@ -1,0 +1,207 @@
+[
+  {
+    "name": "verify_bundle",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/verify_bundle.py"
+    ],
+    "seconds": 0.29569328100114944,
+    "exit_code": 0
+  },
+  {
+    "name": "verify_workloads",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/tools/verify_workloads.py"
+    ],
+    "seconds": 0.10115535899967654,
+    "exit_code": 0
+  },
+  {
+    "name": "environment",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/baseline/check_environment.py",
+      "--json",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/environment.json"
+    ],
+    "seconds": 0.1073964570005046,
+    "exit_code": 0
+  },
+  {
+    "name": "build",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/build.py"
+    ],
+    "seconds": 15.545045081998978,
+    "exit_code": 0
+  },
+  {
+    "name": "native_audit",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/audit_native.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/native-audit.json"
+    ],
+    "seconds": 0.02268737600024906,
+    "exit_code": 0
+  },
+  {
+    "name": "index_tests",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/test_index.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/index-tests.json"
+    ],
+    "seconds": 0.548728124000263,
+    "exit_code": 0
+  },
+  {
+    "name": "selection_tests",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/test_selection.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/selection-tests.json"
+    ],
+    "seconds": 0.12120878899986565,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_v4",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/formal.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal-v4"
+    ],
+    "seconds": 0.9635519700004807,
+    "exit_code": 0
+  },
+  {
+    "name": "asan_ubsan",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/sanitizers.py",
+      "--kind",
+      "address",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/asan-ubsan"
+    ],
+    "seconds": 10.286821458999839,
+    "exit_code": 0
+  },
+  {
+    "name": "tsan",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/sanitizers.py",
+      "--kind",
+      "thread",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/tsan"
+    ],
+    "seconds": 3.6372115180001856,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_verify.py",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal-v1/formal_verify.py"
+    ],
+    "seconds": 6.216349233000074,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_verify_byte.py",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal-v1/formal_verify_byte.py"
+    ],
+    "seconds": 0.44338602800053195,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_dot",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v2/formal_dot.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal_dot"
+    ],
+    "seconds": 0.3657791290006571,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_compact",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v3/formal_compact.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal_compact"
+    ],
+    "seconds": 0.2969003900016105,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_avx512",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v3/formal_avx512.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal_avx512.json"
+    ],
+    "seconds": 0.3083304869996937,
+    "exit_code": 0
+  },
+  {
+    "name": "formal_registry",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v3/formal_registry.py",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/formal_registry"
+    ],
+    "seconds": 0.3384566360000463,
+    "exit_code": 0
+  },
+  {
+    "name": "prepare_siftsmall",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/baseline/prepare_data.py"
+    ],
+    "seconds": 0.11207822399956058,
+    "exit_code": 0
+  },
+  {
+    "name": "siftsmall",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/test_siftsmall.py",
+      "--data",
+      "/tmp/v4-entry-preflight-20261206-01/baseline/data",
+      "--cache",
+      "/tmp/v4-entry-preflight-20261206-01/experiments/v4/runs/.oracle_cache",
+      "--cpus",
+      "0,1,2,3",
+      "--out",
+      "/tmp/v4-entry-preflight-20261206-01/results/preflight-quick/siftsmall.json"
+    ],
+    "seconds": 1.1087254319991189,
+    "exit_code": 0
+  },
+  {
+    "name": "render_report",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/v4-entry-preflight-20261206-01/packaging/render_report.py"
+    ],
+    "seconds": 0.529565797000032,
+    "exit_code": 0
+  }
+]

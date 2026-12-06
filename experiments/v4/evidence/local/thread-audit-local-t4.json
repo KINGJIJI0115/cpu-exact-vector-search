@@ -1,0 +1,1105 @@
+{
+  "status": "passed",
+  "cpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "default_threshold": 128000,
+  "rows": [
+    {
+      "nq": 1,
+      "method": "v4",
+      "measurement": {
+        "calls": 196,
+        "wall_seconds": 0.5019899789999727,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32319,
+            "cpu_seconds": 0.43,
+            "cpus": [
+              1
+            ]
+          },
+          {
+            "tid": 32320,
+            "cpu_seconds": 0.42,
+            "cpus": [
+              2
+            ]
+          },
+          {
+            "tid": 32321,
+            "cpu_seconds": 0.46,
+            "cpus": [
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.7799999999999998
+      }
+    },
+    {
+      "nq": 1,
+      "method": "faiss_flat",
+      "measurement": {
+        "calls": 21,
+        "wall_seconds": 0.5197227589997055,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.01
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 1,
+      "method": "faiss_direct",
+      "measurement": {
+        "calls": 21,
+        "wall_seconds": 0.5029648909999196,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.94
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 1000000000
+    },
+    {
+      "nq": 1,
+      "method": "faiss_blas",
+      "measurement": {
+        "calls": 21,
+        "wall_seconds": 0.5058336250003777,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.95
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 0
+    },
+    {
+      "nq": 1,
+      "method": "faiss_sq8",
+      "measurement": {
+        "calls": 43,
+        "wall_seconds": 0.51159128900008,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 0.5
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 8,
+      "method": "v4",
+      "measurement": {
+        "calls": 135,
+        "wall_seconds": 0.5033673449997877,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32319,
+            "cpu_seconds": 0.45,
+            "cpus": [
+              1
+            ]
+          },
+          {
+            "tid": 32320,
+            "cpu_seconds": 0.43,
+            "cpus": [
+              2
+            ]
+          },
+          {
+            "tid": 32321,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.8199999999999998
+      }
+    },
+    {
+      "nq": 8,
+      "method": "faiss_flat",
+      "measurement": {
+        "calls": 9,
+        "wall_seconds": 0.5262209679999614,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.53,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.09
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 8,
+      "method": "faiss_direct",
+      "measurement": {
+        "calls": 9,
+        "wall_seconds": 0.5277923519997785,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.54,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.09
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 1000000000
+    },
+    {
+      "nq": 8,
+      "method": "faiss_blas",
+      "measurement": {
+        "calls": 5,
+        "wall_seconds": 0.5945395570001892,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.28,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.27,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.24,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.25,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.04
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 0
+    },
+    {
+      "nq": 8,
+      "method": "faiss_sq8",
+      "measurement": {
+        "calls": 20,
+        "wall_seconds": 0.5235790950000592,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.53,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.09
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 128,
+      "method": "v4",
+      "measurement": {
+        "calls": 11,
+        "wall_seconds": 0.5299637519997304,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32319,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              1
+            ]
+          },
+          {
+            "tid": 32320,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              2
+            ]
+          },
+          {
+            "tid": 32321,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.08
+      }
+    },
+    {
+      "nq": 128,
+      "method": "faiss_flat",
+      "measurement": {
+        "calls": 1,
+        "wall_seconds": 0.9253740809999726,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.92,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.93,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.92,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.92,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 3.69
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 128,
+      "method": "faiss_direct",
+      "measurement": {
+        "calls": 1,
+        "wall_seconds": 0.9315814889996545,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.93,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.93,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.93,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.93,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 3.72
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 1000000000
+    },
+    {
+      "nq": 128,
+      "method": "faiss_blas",
+      "measurement": {
+        "calls": 2,
+        "wall_seconds": 0.5457986349997554,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.41,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.35,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.36,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.36,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.48
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 0
+    },
+    {
+      "nq": 128,
+      "method": "faiss_sq8",
+      "measurement": {
+        "calls": 2,
+        "wall_seconds": 0.8309849689999282,
+        "active_tasks": [
+          {
+            "tid": 32278,
+            "cpu_seconds": 0.83,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32325,
+            "cpu_seconds": 0.83,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32326,
+            "cpu_seconds": 0.83,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "tid": 32327,
+            "cpu_seconds": 0.83,
+            "cpus": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "total_cpu_seconds": 3.32
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    }
+  ],
+  "notes": "Task CPU ticks quantify actual active workers; short idle/sleeping runtime threads excluded. No nested active OpenMP teams."
+}

@@ -1,0 +1,6 @@
+(set-option :produce-models true)
+(declare-const off (_ BitVec 64))
+(declare-const len (_ BitVec 64))
+(declare-const size (_ BitVec 64))
+(assert (= (bvand off (_ bv4095 64)) (_ bv0 64)))(assert (not (= (bvand off (_ bv63 64)) (_ bv0 64))))
+(check-sat)

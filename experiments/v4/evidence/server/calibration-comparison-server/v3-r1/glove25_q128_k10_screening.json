@@ -1,0 +1,21 @@
+{
+  "label": "glove25_q128_k10",
+  "all_modes": [
+    7,
+    120
+  ],
+  "kept": [
+    7,
+    120
+  ],
+  "strategy": "direct_fine",
+  "reason": "candidate_count_within_fine_budget",
+  "parameters": {
+    "name": "halving_cross_k_v2",
+    "coarse_repeats": 2,
+    "coarse_ratio": 1.1,
+    "fine_total_candidates": 3,
+    "prior_candidates": 2,
+    "small_set_policy": "all_direct_to_fine"
+  }
+}

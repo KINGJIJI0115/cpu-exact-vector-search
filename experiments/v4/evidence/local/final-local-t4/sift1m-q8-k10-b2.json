@@ -1,0 +1,388 @@
+{
+  "summary": {
+    "dataset": "sift1m",
+    "nq": 8,
+    "k": 10,
+    "batch": 2,
+    "threads": 4,
+    "plan": [
+      202,
+      1,
+      4
+    ],
+    "seconds": 0.0032653480002409196,
+    "best_faiss": "faiss_sq8",
+    "faiss_seconds": 0.022511135000058857,
+    "gain": 6.8939466783932275,
+    "faster_or_equal": true,
+    "correct": true,
+    "v3_seconds": null,
+    "gain_vs_v3": null
+  },
+  "raw": [
+    {
+      "method": "faiss_sq8",
+      "repeat": 0,
+      "seconds": 0.022243860000344284
+    },
+    {
+      "method": "v4",
+      "repeat": 0,
+      "seconds": 0.0031530149999525747
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 0,
+      "seconds": 0.05715653500010376
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 0,
+      "seconds": 0.05615377800040733
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 0,
+      "seconds": 0.11756154300019261
+    },
+    {
+      "method": "v4",
+      "repeat": 1,
+      "seconds": 0.003190240000549238
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 1,
+      "seconds": 0.05568240699994931
+    },
+    {
+      "method": "faiss_sq8",
+      "repeat": 1,
+      "seconds": 0.02591905500048597
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 1,
+      "seconds": 0.05617555599928892
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 1,
+      "seconds": 0.1082963489998292
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 2,
+      "seconds": 0.05595020999953704
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 2,
+      "seconds": 0.12239787300040916
+    },
+    {
+      "method": "faiss_sq8",
+      "repeat": 2,
+      "seconds": 0.021638014000018302
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 2,
+      "seconds": 0.055777441999453004
+    },
+    {
+      "method": "v4",
+      "repeat": 2,
+      "seconds": 0.003420869000365201
+    },
+    {
+      "method": "v4",
+      "repeat": 3,
+      "seconds": 0.0029952089998914744
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 3,
+      "seconds": 0.056036351999864564
+    },
+    {
+      "method": "faiss_sq8",
+      "repeat": 3,
+      "seconds": 0.020709495000119205
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 3,
+      "seconds": 0.112070698000025
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 3,
+      "seconds": 0.056785642999784613
+    },
+    {
+      "method": "v4",
+      "repeat": 4,
+      "seconds": 0.0033893939998961287
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 4,
+      "seconds": 0.10751312800039159
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 4,
+      "seconds": 0.056331880000470846
+    },
+    {
+      "method": "faiss_sq8",
+      "repeat": 4,
+      "seconds": 0.030130711999845516
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 4,
+      "seconds": 0.05601442699935433
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 5,
+      "seconds": 0.11670589500045025
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 5,
+      "seconds": 0.05614067500027886
+    },
+    {
+      "method": "faiss_sq8",
+      "repeat": 5,
+      "seconds": 0.022511135000058857
+    },
+    {
+      "method": "v4",
+      "repeat": 5,
+      "seconds": 0.003443837000304484
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 5,
+      "seconds": 0.05628378599976713
+    },
+    {
+      "method": "faiss_direct",
+      "repeat": 6,
+      "seconds": 0.056322976000046765
+    },
+    {
+      "method": "v4",
+      "repeat": 6,
+      "seconds": 0.0032653480002409196
+    },
+    {
+      "method": "faiss_blas",
+      "repeat": 6,
+      "seconds": 0.11098803500044596
+    },
+    {
+      "method": "faiss_sq8",
+      "repeat": 6,
+      "seconds": 0.024946666999312583
+    },
+    {
+      "method": "faiss_flat",
+      "repeat": 6,
+      "seconds": 0.05686157499985711
+    }
+  ],
+  "medians": {
+    "v4": 0.0032653480002409196,
+    "faiss_flat": 0.05615377800040733,
+    "faiss_direct": 0.05617555599928892,
+    "faiss_blas": 0.112070698000025,
+    "faiss_sq8": 0.022511135000058857
+  },
+  "checks": {
+    "v4": {
+      "correct": true,
+      "max_rank_gap": 0.0
+    },
+    "faiss_flat": {
+      "correct": true,
+      "max_rank_gap": 0.0
+    },
+    "faiss_direct": {
+      "correct": true,
+      "max_rank_gap": 0.0
+    },
+    "faiss_blas": {
+      "correct": true,
+      "max_rank_gap": 0.0
+    },
+    "faiss_sq8": {
+      "correct": true,
+      "max_rank_gap": 0.0
+    }
+  },
+  "thread_settings": {
+    "faiss_flat": {
+      "omp": 4,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        }
+      ],
+      "threshold": 128000
+    },
+    "faiss_direct": {
+      "omp": 4,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        }
+      ],
+      "threshold": 1000000000
+    },
+    "faiss_blas": {
+      "omp": 4,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        }
+      ],
+      "threshold": 0
+    },
+    "faiss_sq8": {
+      "omp": 4,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/tmp/v3-course-independent-20261206-01/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "Prescott"
+        }
+      ],
+      "threshold": 128000
+    }
+  },
+  "query_indices": [
+    8104,
+    1126,
+    5396,
+    9308,
+    7463,
+    1830,
+    2999,
+    5830
+  ],
+  "oracle": {
+    "cache_hits": 8,
+    "queries": 8,
+    "database_sha256": "ac8e11ed111b09e882bcf0ef1a77ebdd36c89f495bce8fd596603f69c35148e6",
+    "algorithm_sha256": "e49dda995443394c8f4384fe6b05a8a8b2ff3870bdef51c855f5820558aded28",
+    "scope": "Untimed independent exhaustive float64 reference; data/content-addressed. Search methods always execute."
+  },
+  "native_stages": {
+    "scan_max": 0.00289184,
+    "scan_sum": 0.011527104,
+    "merge": 3.834e-06
+  }
+}

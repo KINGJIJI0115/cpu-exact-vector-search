@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "solver": "4.8.12",
+  "proofs": 9,
+  "mutation_counterexamples": 3,
+  "checks": [
+    {
+      "name": "header_bounds",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "header_alignment",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "mutant_header_addition",
+      "expected": "sat",
+      "result": "sat"
+    },
+    {
+      "name": "partition_nonempty",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "partition_bounds",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "partition_endpoints",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "mutant_partition_tail",
+      "expected": "sat",
+      "result": "sat"
+    },
+    {
+      "name": "partition_disjoint",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "block_tail_coverage",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "cartesian_unique",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "local_topk_covers_global",
+      "expected": "unsat",
+      "result": "unsat"
+    },
+    {
+      "name": "mutant_topk_ties",
+      "expected": "sat",
+      "result": "sat"
+    }
+  ],
+  "scope": "Parser bitvector guards; integer partition lemmas; 6-element real-key ordered Top-K model. Native code additionally tested by sanitizers and exhaustive references."
+}

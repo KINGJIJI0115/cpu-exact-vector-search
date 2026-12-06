@@ -1,0 +1,1115 @@
+{
+  "status": "passed",
+  "cpus": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "default_threshold": 128000,
+  "rows": [
+    {
+      "nq": 1,
+      "method": "v4",
+      "measurement": {
+        "calls": 117,
+        "wall_seconds": 0.5007921885699034,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943263,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              17
+            ]
+          },
+          {
+            "tid": 2943264,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              18
+            ]
+          },
+          {
+            "tid": 2943265,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.91
+      }
+    },
+    {
+      "nq": 1,
+      "method": "faiss_flat",
+      "measurement": {
+        "calls": 8,
+        "wall_seconds": 0.5784051846712828,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.44,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.92
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 1,
+      "method": "faiss_direct",
+      "measurement": {
+        "calls": 8,
+        "wall_seconds": 0.5101427044719458,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.39,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.44,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.43,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.77
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 1000000000
+    },
+    {
+      "nq": 1,
+      "method": "faiss_blas",
+      "measurement": {
+        "calls": 10,
+        "wall_seconds": 0.5498468689620495,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.55,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.54,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.54,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.12
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 0
+    },
+    {
+      "nq": 1,
+      "method": "faiss_sq8",
+      "measurement": {
+        "calls": 32,
+        "wall_seconds": 0.5034529119729996,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.01,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 0.51
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 8,
+      "method": "v4",
+      "measurement": {
+        "calls": 30,
+        "wall_seconds": 0.504135824739933,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943263,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              17
+            ]
+          },
+          {
+            "tid": 2943264,
+            "cpu_seconds": 0.44,
+            "cpus": [
+              18
+            ]
+          },
+          {
+            "tid": 2943265,
+            "cpu_seconds": 0.46,
+            "cpus": [
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.89
+      }
+    },
+    {
+      "nq": 8,
+      "method": "faiss_flat",
+      "measurement": {
+        "calls": 6,
+        "wall_seconds": 0.5677290614694357,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.56,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.2699999999999996
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 8,
+      "method": "faiss_direct",
+      "measurement": {
+        "calls": 6,
+        "wall_seconds": 0.5685385931283236,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.55,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.26
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 1000000000
+    },
+    {
+      "nq": 8,
+      "method": "faiss_blas",
+      "measurement": {
+        "calls": 5,
+        "wall_seconds": 0.5763408653438091,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.48,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.95
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 0
+    },
+    {
+      "nq": 8,
+      "method": "faiss_sq8",
+      "measurement": {
+        "calls": 15,
+        "wall_seconds": 0.5040050391107798,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.47,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 1.97
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 128,
+      "method": "v4",
+      "measurement": {
+        "calls": 2,
+        "wall_seconds": 0.5073787681758404,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943263,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              17
+            ]
+          },
+          {
+            "tid": 2943264,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              18
+            ]
+          },
+          {
+            "tid": 2943265,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.0300000000000002
+      }
+    },
+    {
+      "nq": 128,
+      "method": "faiss_flat",
+      "measurement": {
+        "calls": 1,
+        "wall_seconds": 1.559398828074336,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 1.54,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 1.55,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 1.56,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 1.57,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 6.220000000000001
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    },
+    {
+      "nq": 128,
+      "method": "faiss_direct",
+      "measurement": {
+        "calls": 1,
+        "wall_seconds": 1.7403532173484564,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 1.72,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 1.7,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 1.73,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 1.75,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 6.9
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 1000000000
+    },
+    {
+      "nq": 128,
+      "method": "faiss_blas",
+      "measurement": {
+        "calls": 2,
+        "wall_seconds": 0.6884798239916563,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.64,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.49,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.51,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.15
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 0
+    },
+    {
+      "nq": 128,
+      "method": "faiss_sq8",
+      "measurement": {
+        "calls": 1,
+        "wall_seconds": 0.5161941312253475,
+        "active_tasks": [
+          {
+            "tid": 2943260,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943269,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943270,
+            "cpu_seconds": 0.5,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "tid": 2943271,
+            "cpu_seconds": 0.52,
+            "cpus": [
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ],
+        "total_cpu_seconds": 2.04
+      },
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libopenblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+          "version": "0.3.15",
+          "threading_layer": "openmp",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 4,
+          "prefix": "libgomp",
+          "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+          "version": null
+        }
+      ],
+      "omp": 4,
+      "threshold": 128000
+    }
+  ],
+  "notes": "Task CPU ticks quantify actual active workers; short idle/sleeping runtime threads excluded. No nested active OpenMP teams."
+}

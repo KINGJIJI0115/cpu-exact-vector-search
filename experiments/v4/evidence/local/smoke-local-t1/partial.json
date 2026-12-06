@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "glove25",
+    "nq": 1,
+    "k": 10,
+    "batch": 0,
+    "threads": 1,
+    "plan": [
+      7,
+      1,
+      1
+    ],
+    "seconds": 0.004478110000036395,
+    "best_faiss": "faiss_direct",
+    "faiss_seconds": 0.006896486999721674,
+    "gain": 1.5400441256837425,
+    "faster_or_equal": true,
+    "correct": true,
+    "v3_seconds": 0.004535825999937515,
+    "gain_vs_v3": 1.0128884730166634
+  },
+  {
+    "dataset": "sift1m",
+    "nq": 1,
+    "k": 10,
+    "batch": 0,
+    "threads": 1,
+    "plan": [
+      7,
+      1,
+      1
+    ],
+    "seconds": 0.00508252600002379,
+    "best_faiss": "faiss_sq8",
+    "faiss_seconds": 0.008061027999701764,
+    "gain": 1.586027892363764,
+    "faster_or_equal": true,
+    "correct": true,
+    "v3_seconds": 0.00576576200001,
+    "gain_vs_v3": 1.1344284318433415
+  }
+]

@@ -1,6 +1,6 @@
 # 基准数据来源与第三方依赖说明
 
-本 v3 完整课程包附带SIFTsmall、SIFT1M、GloVe25三份原始负载，存放在baseline/data/。解压后无需另行下载数据集，大小与SHA256见DATA_MANIFEST.json。
+本 v4 完整课程包附带SIFTsmall、SIFT1M、GloVe25三份原始负载，存放在baseline/data/。解压后无需另行下载数据集，大小与SHA256见DATA_MANIFEST.json。
 
 ## 数据来源与预处理
 

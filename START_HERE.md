@@ -1,19 +1,21 @@
-# 课程评审快速指引（v3）
+# 课程评审快速指引（v4）
 
 姓名：赵信喆　学号：51295903131　课程：软件系统优化
 
-研究题目：面向精确向量检索的紧凑索引与低开销跨机器自动校准。
+研究题目：**面向多核 CPU 的精确向量检索并行化与索引加载优化**。
 
-## 先阅读
+本版继续使用自研 AVX2/AVX-512 检索内核，新增索引文件复用、只读映射、原生多核调度和预算校准，研究启动成本与完整请求处理时间。
 
-1. [课程报告](report/51295903131_赵信喆_系统优化课程报告.pdf)：完整说明本轮研究。
-2. [课程要求对照](COURSE_CHECKLIST.md)：查找源码、环境、原始数据和三个加分项。
-3. [复现指南](REPRODUCE.md)：执行条件、完整/快速模式和输出位置。
-4. [证据索引](docs/V3_EVIDENCE_INDEX.md)：按图表与结论定位原始记录。
+## 阅读顺序
+
+1. [课程报告 PDF](report/51295903131_赵信喆_系统优化课程报告.pdf)：研究意义、方法、实验与相关工作对比。
+2. [课程要求与材料对照](COURSE_CHECKLIST.md)：定位源码、环境、数据、自动化、AI 与形式化材料。
+3. [v4 复现指南](REPRODUCE_V4.md)：运行条件、命令与输出解释。
+4. [实验方法](experiments/v4/METHOD.md)和 [v4 证据索引](docs/V4_EVIDENCE_INDEX.md)：对应原始数据和各组结论。
 
 ## 下载和执行
 
-请使用 Release 中的 `cpu-exact-vector-search-v3.0-course-full.zip`。包内包含全部三份负载，首次安装软件依赖后即可在本地完成数据准备与复现。
+请下载 Release 附件 `cpu-exact-vector-search-v4.0-course-full.zip`，其中包含三份完整原始负载。
 
 ```bash
 python3 verify_bundle.py
@@ -23,8 +25,8 @@ bash reproduce.sh --quick
 bash reproduce.sh
 ```
 
-`reproduce.sh` 默认调用 v3；`reproduce_v2.sh` 保留旧版入口。`--quick` 检查功能及输出链路，默认完整模式测量当前机器的 78 项 Faiss 对照；加 `--both-blas` 再测 Haswell 组。新机器自行校准，归档的历史选择用于核查原实验。
+根目录默认运行 v4。快速模式检查完整输出链路；完整模式在本机校准，再按实际可用的 1/4/8 线程组进行 Faiss 对照。选择其他核心或只跑部分线程组，可使用 `--cpus` 和 `--threads`；增加 `--extended` 可运行应用总时间实验。
 
-结果在 `results/v3_<时间>/`。先看 `report/reproduction_report.pdf`，再按 `steps.json`、`profile.json`、`default78/summary.csv` 和 `default78/raw.csv` 核对。快速模式的性能状态为 `not_evaluated`；完整模式将执行成功与性能目标分别记录。
+运行结束先阅读 `results/v4_<时间>/report/reproduction_report.pdf`，再按 `steps.json`、各 `confirm-t*/summary.csv` 和逐项 JSON 核对。`SUCCESS.json` 分别记录执行状态、正确性和性能结果。
 
-源码、报告和各轮证据随包提供。原有 v1/v2 代码与报告也保留，导航见 [history/VERSIONS.md](history/VERSIONS.md)。
+v1–v3 的源码和记录继续保留。v3 的原始主文档与报告在 `history/v3-course/`，实际历史执行入口为根目录 `reproduce_v3.sh`。
