@@ -1,0 +1,43 @@
+{
+  "system": "Linux",
+  "machine": "x86_64",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python_version": [
+    3,
+    10,
+    12
+  ],
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "cpu_model": "Intel(R) Core(TM) Ultra 9 275HX",
+  "allowed_cpus": [
+    0
+  ],
+  "selected_cpu": 0,
+  "memory": {
+    "MemTotal": "16092836 kB",
+    "MemAvailable": "15366056 kB"
+  },
+  "free_disk_bytes": 909125193728,
+  "tested_environment": "Ubuntu 22.04 x86-64 / Python 3.10 / AVX2+FMA; other compatible Linux systems are not guaranteed tested",
+  "scope": "Compatibility preflight only; does not guarantee performance or successful dependency installation.",
+  "tools": {
+    "g++": "/usr/bin/g++",
+    "nm": "/usr/bin/nm",
+    "objdump": "/usr/bin/objdump",
+    "ldd": "/usr/bin/ldd"
+  },
+  "system_modules": {
+    "z3": true,
+    "matplotlib": true,
+    "reportlab": true
+  },
+  "benchmark_packages": {
+    "faiss-cpu": "1.15.1",
+    "numpy": "2.2.6",
+    "packaging": "26.3",
+    "threadpoolctl": "3.8.0",
+    "h5py": "3.12.1"
+  },
+  "errors": [],
+  "status": "passed"
+}

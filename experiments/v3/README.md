@@ -16,6 +16,10 @@
 
 第五轮双机四组对照已完成，312 项正确性全部通过、311 项领先。唯一一项 GloVe 落后记录保留原值，三次独立进程的补充复查为 18/18 项领先。完整统计、校准开销和内核选择见 [ROUND5_RESULTS.md](ROUND5_RESULTS.md)。运行 `python3 experiments/v3/audit_round5.py` 可重新核对归档记录并生成该文档。
 
+当前课程成果整合为 [v3 研究报告](V3_RESEARCH_REPORT.pdf)，交付清单见 [COURSE_DELIVERY.md](COURSE_DELIVERY.md)。最新版的首次使用、连续请求和回收点结果见 [ROUND6_RESULTS.md](ROUND6_RESULTS.md)，方法见 [ROUND6_METHOD.md](ROUND6_METHOD.md)。
+
+新增独立入口 `bash reproduce_v3.sh`，默认完成构建、验证、26 配置准备和默认库下的 78 项 Faiss 对照。`--quick` 进行短流程功能验收，`--both-blas` 增加 Haswell 完整对照。说明见 [REPRODUCE_V3.md](REPRODUCE_V3.md)。本机独立源码副本已实际跑通快速入口；包含全部负载的新 v3 提交包与最终 ZIP 解压验收留在交付阶段完成。
+
 ## 第一阶段工具
 
 - `blas_gate.py`：固定 Haswell 与默认 BLAS 分别用新进程运行，保存实际 threadpool 库与架构名称。重放对应机器的 v2 选择，检查数据库键和生成内核源码哈希。三个 SIFT 大批量配置，加可选 SIFT 小批量与 GloVe 控制项；每项做独立 float64 答案校验和三轮随机交错计时。属于前置摸底，不替代正式 78 项确认。
@@ -101,7 +105,7 @@ ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 \
 
 `--oracle-cache /path/to/new-cache` 可以显式隔离参考答案缓存。目录为空时现场计算答案；已有内容时验证后复用。将此路径与所选配置一起保存，区分冷启动、参考答案缓存和内核选择缓存。
 
-完整校准与快速校准使用不同 profile 文件，紧凑索引具有独立的布局/构建身份；当前实验代码不自动替换根目录的 v2 复现入口。
+完整校准与快速校准使用不同 profile 文件，紧凑索引具有独立的布局/构建身份。根目录的 `reproduce.sh` 继续运行 v2，`reproduce_v3.sh` 明确运行 v3。
 
 ## 后续实现约束
 

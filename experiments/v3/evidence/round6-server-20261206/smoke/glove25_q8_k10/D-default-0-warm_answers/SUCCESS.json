@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "method": "D",
+  "state": "warm_answers",
+  "dataset": "glove25",
+  "nq": 8,
+  "k": 10,
+  "cpu": 19,
+  "mode": 7,
+  "stages_seconds": {
+    "process_startup": 0.03650847,
+    "explicit_preparation": 4.448335334,
+    "imports": 0.074260444,
+    "input_load": 0.115005355,
+    "index_build_and_choice_load": 0.6270848,
+    "input_release": 0.005119388
+  },
+  "ready_seconds": 5.306406689,
+  "bookkeeping_before_ready_seconds": 9.289800000011894e-05,
+  "checkpoints": [
+    {
+      "requests": 1,
+      "vectors": 8,
+      "total_seconds": 5.333595961,
+      "query_loop_seconds": 0.027189272,
+      "search_call_seconds": 0.027144543
+    },
+    {
+      "requests": 10,
+      "vectors": 80,
+      "total_seconds": 5.572590944,
+      "query_loop_seconds": 0.266184255,
+      "search_call_seconds": 0.266035188
+    }
+  ],
+  "raw": [
+    {
+      "request": 1,
+      "batch": 0,
+      "seconds": 0.027144543
+    },
+    {
+      "request": 2,
+      "batch": 1,
+      "seconds": 0.026275938
+    },
+    {
+      "request": 3,
+      "batch": 2,
+      "seconds": 0.026573016
+    },
+    {
+      "request": 4,
+      "batch": 0,
+      "seconds": 0.026845174
+    },
+    {
+      "request": 5,
+      "batch": 1,
+      "seconds": 0.026226248
+    },
+    {
+      "request": 6,
+      "batch": 2,
+      "seconds": 0.02743105
+    },
+    {
+      "request": 7,
+      "batch": 0,
+      "seconds": 0.026542777
+    },
+    {
+      "request": 8,
+      "batch": 1,
+      "seconds": 0.026395116
+    },
+    {
+      "request": 9,
+      "batch": 2,
+      "seconds": 0.026510389
+    },
+    {
+      "request": 10,
+      "batch": 0,
+      "seconds": 0.026090937
+    }
+  ],
+  "checksum": 5370233.344728857,
+  "checks": [
+    {
+      "batch": 0,
+      "correct": true,
+      "max_rank_distance_gap": 1.1102230246251565e-16
+    },
+    {
+      "batch": 1,
+      "correct": true,
+      "max_rank_distance_gap": 1.1102230246251565e-16
+    },
+    {
+      "batch": 2,
+      "correct": true,
+      "max_rank_distance_gap": 5.551115123125783e-17
+    }
+  ],
+  "profile_sha256": "01d73598c58057fadfb8de8de2822a202ce9d9076dc83b6e65605c9db9d084d4",
+  "payload_bytes": 118352064,
+  "owned_float_bytes": 118351400,
+  "rss_kib": 265324,
+  "peak_rss_kib": 437792,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "blas_setting": "default",
+  "faiss_version": null,
+  "faiss_threshold": null,
+  "source_sha256": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+  "query_indices": [
+    [
+      2508,
+      4318,
+      2627,
+      4058,
+      3373,
+      2897,
+      1269,
+      1564
+    ],
+    [
+      2602,
+      9209,
+      3690,
+      4624,
+      2429,
+      1584,
+      3402,
+      3965
+    ],
+    [
+      8104,
+      1126,
+      5396,
+      9308,
+      7463,
+      1830,
+      2999,
+      5830
+    ]
+  ],
+  "answers_sha256": "d4845ef7f03cd5eb7c7137fb87f4d87874f1d335fed97c0447baecdfd22a8db8",
+  "calibration_elapsed_seconds": 4.302157700061798,
+  "scope": "Installed dependencies and compiled libraries; process launch through measured checkpoint. Explicit prepare CLI included for first use, then separate application index construction. Three frozen independent query batches cycled; no search answer caching. Correctness/diagnostic overhead after final checkpoint excluded. OS caches not cleared."
+}

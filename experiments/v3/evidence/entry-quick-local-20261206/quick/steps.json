@@ -1,0 +1,174 @@
+[
+  {
+    "name": "environment",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/baseline/check_environment.py",
+      "--json",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/environment.json"
+    ],
+    "seconds": 0.11313558300000182,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "build",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/integrated_build.py"
+    ],
+    "seconds": 11.662823649999993,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "integrated_tests",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/test_integrated.py",
+      "--cpu",
+      "0",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/integrated-tests.json"
+    ],
+    "seconds": 0.32853858699999705,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "dispatch_tests",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/test_avx512_dispatch.py",
+      "--cpu",
+      "0",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/dispatch-tests.json"
+    ],
+    "seconds": 0.08047770100000662,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "formal_verify.py",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/formal/formal_verify.py"
+    ],
+    "seconds": 6.139067952999994,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "formal_verify_byte.py",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/formal/formal_verify_byte.py"
+    ],
+    "seconds": 0.3917563620000095,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "formal_dot",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v2/formal_dot.py",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/formal-dot"
+    ],
+    "seconds": 0.3072497380000101,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "formal_compact",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/formal_compact.py",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/formal-compact"
+    ],
+    "seconds": 0.24580264600000135,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "formal_avx512",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/formal_avx512.py",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/formal-avx512.json"
+    ],
+    "seconds": 0.2640481960000045,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "formal_registry",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/formal_registry.py",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/formal-registry"
+    ],
+    "seconds": 0.28306084700000156,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "prepare_siftsmall",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/baseline/prepare_data.py"
+    ],
+    "seconds": 0.11582803500000693,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "quick_empty_profile",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/create_quick_profile.py",
+      "--cpu",
+      "0",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/quick-empty-selection.json"
+    ],
+    "seconds": 0.059289437000003886,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "siftsmall_tests",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/test_integrated_small.py",
+      "--data",
+      "/tmp/vector-v3-entry-20261206-01/baseline/data",
+      "--profile",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/quick-empty-selection.json",
+      "--cache",
+      "/tmp/vector-v3-entry-20261206-01/experiments/v3/runs/.oracle_cache",
+      "--cpu",
+      "0",
+      "--out",
+      "/tmp/vector-v3-entry-20261206-01/quick-complete/siftsmall.json"
+    ],
+    "seconds": 0.7315900989999875,
+    "exit_code": 0,
+    "blas_setting": "default"
+  },
+  {
+    "name": "render_report",
+    "command": [
+      "/usr/bin/python3",
+      "/tmp/vector-v3-entry-20261206-01/packaging/render_report.py"
+    ],
+    "seconds": 0.3909195140000037,
+    "exit_code": 0,
+    "blas_setting": "default"
+  }
+]

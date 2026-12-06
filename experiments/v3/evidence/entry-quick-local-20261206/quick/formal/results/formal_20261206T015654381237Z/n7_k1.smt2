@@ -1,0 +1,23 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun x6 () Real)
+(declare-fun x5 () Real)
+(declare-fun x4 () Real)
+(declare-fun x3 () Real)
+(declare-fun x2 () Real)
+(declare-fun x1 () Real)
+(declare-fun x0 () Real)
+(assert
+ (and (distinct x0 x1 x2 x3 x4 x5 x6) true))
+(assert
+ (let ((?x40 (ite (< x1 x0) x1 x0)))
+ (let ((?x107 (ite (< x2 ?x40) x2 ?x40)))
+ (let ((?x208 (ite (< x3 ?x107) x3 ?x107)))
+ (let ((?x274 (ite (< x4 ?x208) x4 ?x208)))
+ (let ((?x178 (ite (< x5 ?x274) x5 ?x274)))
+ (let ((?x943 (ite (< x6 ?x178) x6 ?x178)))
+ (let ((?x435 (+ (ite (< x0 ?x943) 1 0) (ite (< x1 ?x943) 1 0) (ite (< x2 ?x943) 1 0) (ite (< x3 ?x943) 1 0) (ite (< x4 ?x943) 1 0) (ite (< x5 ?x943) 1 0) (ite (< x6 ?x943) 1 0))))
+ (let (($x971 (= ?x435 0)))
+ (let (($x947 (or (= ?x943 x0) (= ?x943 x1) (= ?x943 x2) (= ?x943 x3) (= ?x943 x4) (= ?x943 x5) (= ?x943 x6))))
+ (not (and $x947 $x971))))))))))))
+(check-sat)

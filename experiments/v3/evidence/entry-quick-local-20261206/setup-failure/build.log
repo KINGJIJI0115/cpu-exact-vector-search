@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/vector-v3-entry-20261206-01/experiments/v3/integrated_build.py", line 62, in <module>
+    print(json.dumps(ensure_build(), indent=2))
+  File "/tmp/vector-v3-entry-20261206-01/experiments/v3/integrated_build.py", line 50, in ensure_build
+    build_legacy()
+  File "/tmp/vector-v3-entry-20261206-01/autotune_v2/build_kernels.py", line 11, in build
+    shutil.copy2(folder/'generated/candidate.cpp',ROOT/'src/autotune_kernels.cpp')
+  File "/usr/lib/python3.10/shutil.py", line 434, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "/usr/lib/python3.10/shutil.py", line 256, in copyfile
+    with open(dst, 'wb') as fdst:
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/vector-v3-entry-20261206-01/autotune_v2/src/autotune_kernels.cpp'

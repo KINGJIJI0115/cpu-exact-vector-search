@@ -1,0 +1,180 @@
+{
+  "status": "passed",
+  "method": "faiss_direct",
+  "state": "reuse",
+  "dataset": "glove25",
+  "nq": 8,
+  "k": 10,
+  "cpu": 19,
+  "mode": null,
+  "stages_seconds": {
+    "process_startup": 0.035953217,
+    "explicit_preparation": 2.95e-07,
+    "imports": 0.106977738,
+    "input_load": 0.108285292,
+    "index_build_and_choice_load": 0.129202165,
+    "input_release": 0.006242431
+  },
+  "ready_seconds": 0.386741798,
+  "bookkeeping_before_ready_seconds": 8.066000000001017e-05,
+  "checkpoints": [
+    {
+      "requests": 1,
+      "vectors": 8,
+      "total_seconds": 0.503299096,
+      "query_loop_seconds": 0.116557298,
+      "search_call_seconds": 0.116519138
+    },
+    {
+      "requests": 10,
+      "vectors": 80,
+      "total_seconds": 1.553011795,
+      "query_loop_seconds": 1.166269997,
+      "search_call_seconds": 1.16614624
+    }
+  ],
+  "raw": [
+    {
+      "request": 1,
+      "batch": 0,
+      "seconds": 0.116519138
+    },
+    {
+      "request": 2,
+      "batch": 1,
+      "seconds": 0.116187581
+    },
+    {
+      "request": 3,
+      "batch": 2,
+      "seconds": 0.117420426
+    },
+    {
+      "request": 4,
+      "batch": 0,
+      "seconds": 0.116469186
+    },
+    {
+      "request": 5,
+      "batch": 1,
+      "seconds": 0.116237573
+    },
+    {
+      "request": 6,
+      "batch": 2,
+      "seconds": 0.11725014
+    },
+    {
+      "request": 7,
+      "batch": 0,
+      "seconds": 0.116509742
+    },
+    {
+      "request": 8,
+      "batch": 1,
+      "seconds": 0.115920785
+    },
+    {
+      "request": 9,
+      "batch": 2,
+      "seconds": 0.116922242
+    },
+    {
+      "request": 10,
+      "batch": 0,
+      "seconds": 0.116709427
+    }
+  ],
+  "checksum": 5370233.344728813,
+  "checks": [
+    {
+      "batch": 0,
+      "correct": true,
+      "max_rank_distance_gap": 1.1102230246251565e-16
+    },
+    {
+      "batch": 1,
+      "correct": true,
+      "max_rank_distance_gap": 1.1102230246251565e-16
+    },
+    {
+      "batch": 2,
+      "correct": true,
+      "max_rank_distance_gap": 5.551115123125783e-17
+    }
+  ],
+  "profile_sha256": null,
+  "payload_bytes": 118351400,
+  "owned_float_bytes": 118351400,
+  "rss_kib": 163784,
+  "peak_rss_kib": 281468,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+      "version": "0.3.15",
+      "threading_layer": "openmp",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/home/ubuntu/hdd2/zxz/vector-search-repro-20261124-01/project/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    }
+  ],
+  "blas_setting": "default",
+  "faiss_version": "1.15.1",
+  "faiss_threshold": 1000000000,
+  "source_sha256": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+  "query_indices": [
+    [
+      2508,
+      4318,
+      2627,
+      4058,
+      3373,
+      2897,
+      1269,
+      1564
+    ],
+    [
+      2602,
+      9209,
+      3690,
+      4624,
+      2429,
+      1584,
+      3402,
+      3965
+    ],
+    [
+      8104,
+      1126,
+      5396,
+      9308,
+      7463,
+      1830,
+      2999,
+      5830
+    ]
+  ],
+  "answers_sha256": "d4845ef7f03cd5eb7c7137fb87f4d87874f1d335fed97c0447baecdfd22a8db8",
+  "calibration_elapsed_seconds": null,
+  "scope": "Installed dependencies and compiled libraries; process launch through measured checkpoint. Explicit prepare CLI included for first use, then separate application index construction. Three frozen independent query batches cycled; no search answer caching. Correctness/diagnostic overhead after final checkpoint excluded. OS caches not cleared."
+}

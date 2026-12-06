@@ -1,0 +1,28 @@
+{
+  "status": "failed",
+  "error": "build failed; see /tmp/vector-v3-entry-20261206-01/quick/build.log",
+  "steps": [
+    {
+      "name": "environment",
+      "command": [
+        "/usr/bin/python3",
+        "/tmp/vector-v3-entry-20261206-01/baseline/check_environment.py",
+        "--json",
+        "/tmp/vector-v3-entry-20261206-01/quick/environment.json"
+      ],
+      "seconds": 0.10852415600000143,
+      "exit_code": 0,
+      "blas_setting": "default"
+    },
+    {
+      "name": "build",
+      "command": [
+        "/usr/bin/python3",
+        "/tmp/vector-v3-entry-20261206-01/experiments/v3/integrated_build.py"
+      ],
+      "seconds": 3.92873788899999,
+      "exit_code": 1,
+      "blas_setting": "default"
+    }
+  ]
+}

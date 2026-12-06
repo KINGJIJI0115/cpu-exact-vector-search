@@ -1,0 +1,797 @@
+{
+  "status": "passed",
+  "method": "faiss_blas",
+  "state": "reuse",
+  "dataset": "sift1m",
+  "nq": 128,
+  "k": 100,
+  "cpu": 0,
+  "mode": null,
+  "stages_seconds": {
+    "process_startup": 0.017509516,
+    "explicit_preparation": 2.22e-07,
+    "imports": 0.03982392,
+    "input_load": 0.168599903,
+    "index_build_and_choice_load": 0.2396175,
+    "input_release": 0.004750288
+  },
+  "ready_seconds": 0.470482814,
+  "bookkeeping_before_ready_seconds": 0.00018146500000004728,
+  "checkpoints": [
+    {
+      "requests": 1,
+      "vectors": 128,
+      "total_seconds": 1.094208137,
+      "query_loop_seconds": 0.623725323,
+      "search_call_seconds": 0.623684891
+    },
+    {
+      "requests": 36,
+      "vectors": 4608,
+      "total_seconds": 21.104052885,
+      "query_loop_seconds": 20.633570071,
+      "search_call_seconds": 20.632718891
+    },
+    {
+      "requests": 60,
+      "vectors": 7680,
+      "total_seconds": 34.881624197,
+      "query_loop_seconds": 34.411141383,
+      "search_call_seconds": 34.409454511999996
+    }
+  ],
+  "raw": [
+    {
+      "request": 1,
+      "batch": 0,
+      "seconds": 0.623684891
+    },
+    {
+      "request": 2,
+      "batch": 1,
+      "seconds": 0.578156831
+    },
+    {
+      "request": 3,
+      "batch": 2,
+      "seconds": 0.573195223
+    },
+    {
+      "request": 4,
+      "batch": 0,
+      "seconds": 0.574919191
+    },
+    {
+      "request": 5,
+      "batch": 1,
+      "seconds": 0.569634958
+    },
+    {
+      "request": 6,
+      "batch": 2,
+      "seconds": 0.569558268
+    },
+    {
+      "request": 7,
+      "batch": 0,
+      "seconds": 0.569731557
+    },
+    {
+      "request": 8,
+      "batch": 1,
+      "seconds": 0.574897524
+    },
+    {
+      "request": 9,
+      "batch": 2,
+      "seconds": 0.570751015
+    },
+    {
+      "request": 10,
+      "batch": 0,
+      "seconds": 0.568587388
+    },
+    {
+      "request": 11,
+      "batch": 1,
+      "seconds": 0.571273163
+    },
+    {
+      "request": 12,
+      "batch": 2,
+      "seconds": 0.57187261
+    },
+    {
+      "request": 13,
+      "batch": 0,
+      "seconds": 0.570001163
+    },
+    {
+      "request": 14,
+      "batch": 1,
+      "seconds": 0.56841715
+    },
+    {
+      "request": 15,
+      "batch": 2,
+      "seconds": 0.5726373
+    },
+    {
+      "request": 16,
+      "batch": 0,
+      "seconds": 0.570157713
+    },
+    {
+      "request": 17,
+      "batch": 1,
+      "seconds": 0.570894052
+    },
+    {
+      "request": 18,
+      "batch": 2,
+      "seconds": 0.573297069
+    },
+    {
+      "request": 19,
+      "batch": 0,
+      "seconds": 0.568824798
+    },
+    {
+      "request": 20,
+      "batch": 1,
+      "seconds": 0.570823234
+    },
+    {
+      "request": 21,
+      "batch": 2,
+      "seconds": 0.570548608
+    },
+    {
+      "request": 22,
+      "batch": 0,
+      "seconds": 0.568536809
+    },
+    {
+      "request": 23,
+      "batch": 1,
+      "seconds": 0.57027181
+    },
+    {
+      "request": 24,
+      "batch": 2,
+      "seconds": 0.569131133
+    },
+    {
+      "request": 25,
+      "batch": 0,
+      "seconds": 0.569746151
+    },
+    {
+      "request": 26,
+      "batch": 1,
+      "seconds": 0.572807323
+    },
+    {
+      "request": 27,
+      "batch": 2,
+      "seconds": 0.569913259
+    },
+    {
+      "request": 28,
+      "batch": 0,
+      "seconds": 0.569384534
+    },
+    {
+      "request": 29,
+      "batch": 1,
+      "seconds": 0.57368588
+    },
+    {
+      "request": 30,
+      "batch": 2,
+      "seconds": 0.575665267
+    },
+    {
+      "request": 31,
+      "batch": 0,
+      "seconds": 0.570711527
+    },
+    {
+      "request": 32,
+      "batch": 1,
+      "seconds": 0.571193474
+    },
+    {
+      "request": 33,
+      "batch": 2,
+      "seconds": 0.579891204
+    },
+    {
+      "request": 34,
+      "batch": 0,
+      "seconds": 0.574395277
+    },
+    {
+      "request": 35,
+      "batch": 1,
+      "seconds": 0.571005506
+    },
+    {
+      "request": 36,
+      "batch": 2,
+      "seconds": 0.574516031
+    },
+    {
+      "request": 37,
+      "batch": 0,
+      "seconds": 0.569882332
+    },
+    {
+      "request": 38,
+      "batch": 1,
+      "seconds": 0.565860101
+    },
+    {
+      "request": 39,
+      "batch": 2,
+      "seconds": 0.570726824
+    },
+    {
+      "request": 40,
+      "batch": 0,
+      "seconds": 0.573069507
+    },
+    {
+      "request": 41,
+      "batch": 1,
+      "seconds": 0.568671709
+    },
+    {
+      "request": 42,
+      "batch": 2,
+      "seconds": 0.575285153
+    },
+    {
+      "request": 43,
+      "batch": 0,
+      "seconds": 0.572003293
+    },
+    {
+      "request": 44,
+      "batch": 1,
+      "seconds": 0.578671469
+    },
+    {
+      "request": 45,
+      "batch": 2,
+      "seconds": 0.572374196
+    },
+    {
+      "request": 46,
+      "batch": 0,
+      "seconds": 0.571483125
+    },
+    {
+      "request": 47,
+      "batch": 1,
+      "seconds": 0.574649311
+    },
+    {
+      "request": 48,
+      "batch": 2,
+      "seconds": 0.578533767
+    },
+    {
+      "request": 49,
+      "batch": 0,
+      "seconds": 0.57700761
+    },
+    {
+      "request": 50,
+      "batch": 1,
+      "seconds": 0.57483605
+    },
+    {
+      "request": 51,
+      "batch": 2,
+      "seconds": 0.573357365
+    },
+    {
+      "request": 52,
+      "batch": 0,
+      "seconds": 0.575439059
+    },
+    {
+      "request": 53,
+      "batch": 1,
+      "seconds": 0.575687509
+    },
+    {
+      "request": 54,
+      "batch": 2,
+      "seconds": 0.571948844
+    },
+    {
+      "request": 55,
+      "batch": 0,
+      "seconds": 0.575401944
+    },
+    {
+      "request": 56,
+      "batch": 1,
+      "seconds": 0.571625177
+    },
+    {
+      "request": 57,
+      "batch": 2,
+      "seconds": 0.573175381
+    },
+    {
+      "request": 58,
+      "batch": 0,
+      "seconds": 0.57583634
+    },
+    {
+      "request": 59,
+      "batch": 1,
+      "seconds": 0.580939776
+    },
+    {
+      "request": 60,
+      "batch": 2,
+      "seconds": 0.580269779
+    }
+  ],
+  "checksum": 44688680.0,
+  "checks": [
+    {
+      "batch": 0,
+      "correct": true,
+      "max_rank_distance_gap": 0.0
+    },
+    {
+      "batch": 1,
+      "correct": true,
+      "max_rank_distance_gap": 0.0
+    },
+    {
+      "batch": 2,
+      "correct": true,
+      "max_rank_distance_gap": 0.0
+    }
+  ],
+  "profile_sha256": null,
+  "payload_bytes": 512000000,
+  "owned_float_bytes": 512000000,
+  "rss_kib": 556656,
+  "peak_rss_kib": 1049056,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/tmp/v2-submission-final-20261127/baseline/.deps/faiss_cpu.libs/libopenblaso-r0-d77a1985.3.15.so",
+      "version": "0.3.15",
+      "threading_layer": "openmp",
+      "architecture": "Prescott"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/tmp/v2-submission-final-20261127/baseline/.deps/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/tmp/v2-submission-final-20261127/baseline/.deps/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    }
+  ],
+  "blas_setting": "default",
+  "faiss_version": "1.15.1",
+  "faiss_threshold": 0,
+  "source_sha256": "857d15dd08866f20302ab747672bbb5fcf52876243539e61785291a579a24955",
+  "query_indices": [
+    [
+      2508,
+      4318,
+      2627,
+      4058,
+      3373,
+      2897,
+      1269,
+      1564,
+      3991,
+      2483,
+      5555,
+      770,
+      7771,
+      3062,
+      1759,
+      5258,
+      2886,
+      9193,
+      9494,
+      5677,
+      9430,
+      4366,
+      6783,
+      7988,
+      9884,
+      9986,
+      1910,
+      8730,
+      6267,
+      9389,
+      7534,
+      591,
+      4599,
+      5373,
+      3179,
+      7268,
+      709,
+      6861,
+      5867,
+      3112,
+      5283,
+      8356,
+      2149,
+      2745,
+      8620,
+      6454,
+      5570,
+      6815,
+      3160,
+      3664,
+      8726,
+      3013,
+      4668,
+      6903,
+      7068,
+      4046,
+      9272,
+      9912,
+      2272,
+      9177,
+      4922,
+      7943,
+      896,
+      3930,
+      5420,
+      2078,
+      1451,
+      9014,
+      9594,
+      5580,
+      9055,
+      3404,
+      5724,
+      1860,
+      5654,
+      8033,
+      9773,
+      2062,
+      7586,
+      4243,
+      4418,
+      8941,
+      9775,
+      7750,
+      3685,
+      7717,
+      4135,
+      4387,
+      1864,
+      3097,
+      3555,
+      2140,
+      8329,
+      512,
+      3414,
+      7344,
+      1394,
+      1637,
+      5534,
+      5802,
+      8160,
+      9752,
+      8313,
+      5792,
+      2470,
+      3270,
+      4120,
+      1741,
+      1677,
+      4937,
+      1231,
+      9077,
+      8380,
+      5209,
+      791,
+      7654,
+      9107,
+      9108,
+      7520,
+      9083,
+      8918,
+      8272,
+      760,
+      7383,
+      3364,
+      7396,
+      4286,
+      4132
+    ],
+    [
+      2602,
+      9209,
+      3690,
+      4624,
+      2429,
+      1584,
+      3402,
+      3965,
+      2485,
+      9519,
+      6455,
+      5317,
+      4513,
+      158,
+      8230,
+      8789,
+      6896,
+      5567,
+      4837,
+      7039,
+      7655,
+      8679,
+      8596,
+      1169,
+      7429,
+      6914,
+      6725,
+      7904,
+      4603,
+      2583,
+      979,
+      8452,
+      2359,
+      5410,
+      3046,
+      6333,
+      3184,
+      9394,
+      8591,
+      8570,
+      5687,
+      7415,
+      2121,
+      6880,
+      8220,
+      3092,
+      2167,
+      3497,
+      400,
+      6386,
+      5832,
+      5186,
+      1563,
+      9068,
+      7348,
+      7595,
+      7706,
+      8603,
+      3739,
+      9728,
+      9661,
+      2425,
+      3209,
+      2302,
+      2273,
+      8413,
+      4865,
+      9756,
+      3323,
+      3416,
+      2528,
+      5515,
+      1858,
+      4280,
+      968,
+      9968,
+      7541,
+      3208,
+      194,
+      2387,
+      4650,
+      7879,
+      4314,
+      4588,
+      8503,
+      2458,
+      8301,
+      2836,
+      2189,
+      8065,
+      459,
+      6193,
+      289,
+      7098,
+      4089,
+      2480,
+      6179,
+      4098,
+      6943,
+      8963,
+      6406,
+      3121,
+      6677,
+      7680,
+      1618,
+      9206,
+      1284,
+      3669,
+      9688,
+      9498,
+      7624,
+      1921,
+      6733,
+      5705,
+      9915,
+      1857,
+      5076,
+      2294,
+      4259,
+      6572,
+      848,
+      4011,
+      9511,
+      9993,
+      5346,
+      4861,
+      4376,
+      9287
+    ],
+    [
+      8104,
+      1126,
+      5396,
+      9308,
+      7463,
+      1830,
+      2999,
+      5830,
+      4260,
+      337,
+      3526,
+      2874,
+      2102,
+      6841,
+      8995,
+      1861,
+      3940,
+      5551,
+      7634,
+      475,
+      3168,
+      9339,
+      706,
+      6631,
+      9983,
+      7126,
+      9016,
+      140,
+      2756,
+      4455,
+      9176,
+      5817,
+      3286,
+      2928,
+      2446,
+      7303,
+      4391,
+      1179,
+      1698,
+      6013,
+      1078,
+      8769,
+      1138,
+      8705,
+      9854,
+      676,
+      6913,
+      6383,
+      8523,
+      5826,
+      7232,
+      1041,
+      5153,
+      9627,
+      3100,
+      5289,
+      5793,
+      3191,
+      8743,
+      2082,
+      2966,
+      3878,
+      7197,
+      7615,
+      4481,
+      2341,
+      9101,
+      9965,
+      2390,
+      1429,
+      3459,
+      7140,
+      7786,
+      3550,
+      8037,
+      705,
+      6591,
+      6600,
+      4836,
+      919,
+      7753,
+      9402,
+      2643,
+      842,
+      1252,
+      5045,
+      8087,
+      2890,
+      3656,
+      7968,
+      2092,
+      875,
+      2067,
+      7100,
+      1096,
+      6602,
+      4997,
+      2304,
+      671,
+      7369,
+      9420,
+      3326,
+      657,
+      2759,
+      4032,
+      9978,
+      5761,
+      1766,
+      684,
+      6866,
+      3158,
+      1627,
+      617,
+      3041,
+      2475,
+      1033,
+      8421,
+      6504,
+      5736,
+      2417,
+      2493,
+      3566,
+      9264,
+      6442,
+      6949,
+      3489,
+      185,
+      7212
+    ]
+  ],
+  "answers_sha256": "cc2083c8d4c447919600200768303c5c33e2d7d44461bfd0af4877d3529f0d02",
+  "calibration_elapsed_seconds": null,
+  "scope": "Installed dependencies and compiled libraries; process launch through measured checkpoint. Explicit prepare CLI included for first use, then separate application index construction. Three frozen independent query batches cycled; no search answer caching. Correctness/diagnostic overhead after final checkpoint excluded. OS caches not cleared."
+}
