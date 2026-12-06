@@ -32,13 +32,18 @@ def main() -> None:
     expected_workloads = {}
     if local_data_manifest.is_file():
         dm = json.loads(local_data_manifest.read_text(encoding='utf-8'))
-        for item in dm.get('files', []):
-            if isinstance(item, dict) and 'path' in item and 'sha256' in item:
-                expected_workloads[item['path']] = item['sha256']
+        entries = dm.get('files', {})
+        if isinstance(entries, dict):
+            expected_workloads = {name: item['sha256'] for name, item in entries.items()}
+        elif isinstance(entries, list):
+            expected_workloads = {item['path']: item['sha256'] for item in entries}
+        else:
+            raise SystemExit('Unsupported DATA_MANIFEST schema')
 
     with zipfile.ZipFile(a.archive) as z:
         manifest = json.loads(z.read('MANIFEST.json'))['files']
         count = 0
+        verified = []
         for info in z.infolist():
             if not info.filename.startswith('baseline/data/') or info.is_dir():
                 continue
@@ -53,8 +58,15 @@ def main() -> None:
                 raise SystemExit(f'Payload checksum mismatch vs local DATA_MANIFEST: {info.filename}')
             if dest.exists() and digest_file(dest) != digest:
                 raise SystemExit(f'Refusing to overwrite different local file: {dest}')
+            verified.append(info.filename)
+        missing = set(expected_workloads) - set(verified)
+        if missing:
+            raise SystemExit(f'Missing workload files: {sorted(missing)}')
+        # Validate the complete input set before creating any destination file.
+        for name in verified:
+            dest = root / name
             dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(payload)
+            dest.write_bytes(z.read(name))
             count += 1
     if count == 0:
         raise SystemExit('No workload files found under baseline/data/ in archive')

@@ -1,12 +1,12 @@
 # 基准数据来源与第三方依赖说明
 
-本v2完整课程包附带SIFTsmall、SIFT1M、GloVe25三份原始负载，存放在baseline/data/。解压后无需另行下载数据集，大小与SHA256见DATA_MANIFEST.json。
+本 v3 完整课程包附带SIFTsmall、SIFT1M、GloVe25三份原始负载，存放在baseline/data/。解压后无需另行下载数据集，大小与SHA256见DATA_MANIFEST.json。
 
 ## 数据来源与预处理
 
 | 负载 | 公开来源与版本 | 规模与用途 |
 |---|---|---|
-| SIFTsmall | [vecdata/siftsmall](https://huggingface.co/datasets/vecdata/siftsmall)（版本 `3106e1b83049c44713b1ce06942d0ab474bbdfb6`，原始来源 TEXMEX） | 10,000 × 128 图像局部描述子；用于阶段剖析与分层消融 |
+| SIFTsmall | [vecdata/siftsmall](https://huggingface.co/datasets/vecdata/siftsmall)（版本 `3106e1b83049c44713b1ce06942d0ab474bbdfb6`，原始来源 TEXMEX） | 10,000 × 128 图像局部描述子；用于早期剖析、换库与候选正确性回归 |
 | SIFT1M | [zjd2000/ANN_SIFT](https://huggingface.co/datasets/zjd2000/ANN_SIFT/tree/main)（版本 `8956d7e088e0b79b6901c234632e801fa37d731d`，原始来源 TEXMEX） | 1,000,000 × 128 图像局部描述子；主性能基准 |
 | GloVe25 | [ANN-Benchmarks](https://github.com/erikbern/ann-benchmarks/blob/main/README.md) 提供的 `glove-25-angular.hdf5`（原始来源 Stanford GloVe Twitter 27B） | 1,183,514 × 25 词向量及 10,000 条查询；主性能基准 |
 
