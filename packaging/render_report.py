@@ -19,7 +19,14 @@ from reportlab.platypus import (
     Spacer,
     Table,
     TableStyle,
+    paragraph as _rl_paragraph,
 )
+
+# ReportLab 3.6.x ALL_CANNOT_START includes Japanese punctuation but omits Simplified Chinese
+# full-width comma/semicolon/colon/quotes; extend it natively so punctuation never starts a line.
+for _ch in '，；：！？》”’·…':
+    if _ch not in _rl_paragraph.ALL_CANNOT_START:
+        _rl_paragraph.ALL_CANNOT_START += _ch
 
 # Resolve paths (works both standalone and inside submission package)
 root = Path(__file__).resolve().parent
@@ -175,7 +182,8 @@ def format_inline(t: str) -> str:
     safe = safe.replace('d_i^2', 'd<sub>i</sub><sup>2</sup>')
     safe = safe.replace('d_i', 'd<sub>i</sub>').replace('x_i', 'x<sub>i</sub>').replace('q_i', 'q<sub>i</sub>')
     safe = safe.replace('w_i', 'w<sub>i</sub>').replace('Δt_i', 'Δt<sub>i</sub>')
-    safe = safe.replace('y_r', 'y<sub>r</sub>').replace('Q_batch', 'Q<sub>batch</sub>')
+    safe = safe.replace('y_r', 'y<sub>r</sub>').replace('Q_batch', 'Q<sub>batch</sub>').replace('Q_sub', 'Q<sub>sub</sub>')
+    safe = safe.replace('T_q', 'T<sub>q</sub>').replace('T_n', 'T<sub>n</sub>')
     safe = safe.replace('&lt;=', '≤').replace('&gt;=', '≥')
     safe = safe.replace('1e-5', '10<sup>-5</sup>').replace('1e-4', '10<sup>-4</sup>').replace('1e-6', '10<sup>-6</sup>')
     safe = safe.replace('1.63e-7', '1.63×10<sup>-7</sup>').replace('2.22e-16', '2.22×10<sup>-16</sup>')

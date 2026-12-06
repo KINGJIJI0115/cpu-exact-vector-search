@@ -22,7 +22,7 @@
 | 一键或分步复现 | 一条入口完成环境准备、构建、检查、数据准备、校准、Faiss 对照、统计和本机 PDF | reproduce.sh、reproduce_v4.py、REPRODUCE_V4.md |
 | 加分：全自动化执行 | 快速、完整和扩展模式；阶段失败退出并保留日志；成功生成 SUCCESS.json | 一键入口和独立解压验收记录 |
 | 加分：AI 辅助 | 保留修订方案、实现与问题修正过程，测量结果由原始数据核对 | AI_ASSISTANCE_FINAL.md、PLAN.md、METHOD.md |
-| 加分：形式化验证 | 原六组模型继续执行；新增文件头边界、分片覆盖、局部 Top-K 合并三组规约及变异反例 | FORMAL.md、formal.py、各 formal-* 结果 |
+| 加分：形式化验证 | 累计 9 组共 73 项 Z3 证明与 7 项变异反例（原六组 64 项继续执行；v4 新增文件头边界、2D 分片覆盖、局部 Top-K 合并三组 9 项及 3 项反例） | FORMAL.md、formal.py、各 formal-* 结果 |
 | 原生实现检查 | API 边界、持久化往返、实际负载、缓存失效、ASan/UBSan、TSan 与库依赖审计 | test_*.py、sanitizers.py、audit_native.py |
 | 最终完整性 | 文件清单、数据 SHA256、最终 ZIP 独立解压、全新依赖和选择验证 | MANIFEST.json、Release 验收记录与 SHA256SUMS.txt |
 
